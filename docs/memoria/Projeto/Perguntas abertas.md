@@ -26,7 +26,7 @@ Esta nota junta, num lugar só, o que a memória ainda não sabe e o que o proje
 
 ## As que esperam o Yan ou a liderança
 
-1. **O meio-termo da troca.** Até a escala ser publicada, troca direta; depois de publicada, aprovação da liderança. "Ainda falta o Yan confirmar." O protótipo versão 4 já usa esse meio-termo (proposta, a confirmar). [[Escalas]], [[Staff]], [[Decisões]]
+1. **O meio-termo da troca.** Até a escala ser publicada, troca direta; depois de publicada, aprovação da liderança. "Ainda falta o Yan confirmar." O protótipo usa esse meio-termo desde a versão 4 (proposta, a confirmar). [[Escalas]], [[Staff]], [[Decisões]]
 2. **O substituto da mesma equipe.** "quem serve no altar substitui no altar"? Proposta, a confirmar. [[Escalas]], [[Escala do altar]], [[Líder de ministério]]
 3. **O Epicentro trava ou só avisa** a entrada nas escalas? Recomendação: "no lançamento, só avisar e marcar de uma vez quem já serve hoje" (proposta, a confirmar). [[06 Epicentro]], [[Escalas]], [[Escala do altar]], [[Ministérios]], [[Líder de ministério]], [[Jornada BN]], [[Vocabulário BN]]
 4. **O nome do cargo** de quem cuida dos líderes de ministério. "o Yan vai buscar essa informação" (registro de 25/11/2026). [[Modelo Jetro]], [[Líder de ministério]], [[Ministérios]], [[Staff]], [[Escalas]], [[Hierarquia da rede]], [[Vocabulário BN]]
@@ -221,6 +221,6 @@ As perguntas de decisão do Yan (troca, substituto, Epicentro, perguntas 3 e 4, 
 
 - As seções de perguntas de todas as notas de `docs/memoria/` escritas até 25/11/2026: "Aberto", "Em aberto", "O que falta", "O que ainda falta saber", "O que ainda falta decidir", "O que as fontes não dizem", "O que a apostila não diz", "Pontos de atenção" e "Discordâncias", além das linhas marcadas "Aberto" dentro do texto.
 - `docs/_trabalho/registro-25-11-2026.md`: "Ainda abertas" (perguntas 3 e 4, nome do cargo, altar, secretário, Epicentro) e "Proposta do Staff para as escalas" (o meio-termo, "Ainda falta o Yan confirmar").
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta): linha 1383, plano de construção, com o que "A liderança decide antes" de cada fase; linhas 1017, 1018 e 1742, o meio-termo da troca.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta): versão 5, linha 1483, plano de construção, com o que "A liderança decide antes" de cada fase; linhas 1076, 1077 e 1857, o meio-termo da troca.
 - `docs/marca/referencia-visual-boas-novas.html`: parte sobre o app que já existe ("confirme com a igreja se o plano contratado já inclui escalas").
 - Lista geral das fontes: [[Fontes]].

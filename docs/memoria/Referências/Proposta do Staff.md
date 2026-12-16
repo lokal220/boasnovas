@@ -18,7 +18,7 @@ fontes:
 
 # Proposta do Staff
 
-Em 25/11/2026 o Yan recebeu da equipe do Ministério Staff a "PROPOSTA DE MELHORIAS NO SISTEMA DE ESCALAS DO STAFF", com 105 pedidos numerados, e a guardou sem alteração. O objetivo, nas palavras da equipe: "Melhorar a organização das escalas, a distribuição dos voluntários, o controle de disponibilidade, a comunicação e o acompanhamento das lideranças do Ministério STAFF." A proposta mostra como o Staff se organiza e responde a perguntas que estavam abertas, mas conflita com uma decisão do Yan: ela quer que a liderança aprove as trocas, e o Yan decidiu que a troca é direta por enquanto. O meio-termo ainda é proposta, a confirmar. Nada disso foi construído: "Ainda não construir nada." (registro de 25/11/2026)
+Em 25/11/2026 o Yan recebeu da equipe do Ministério Staff a "PROPOSTA DE MELHORIAS NO SISTEMA DE ESCALAS DO STAFF", com 105 pedidos numerados, e a guardou sem alteração. O objetivo, nas palavras da equipe: "Melhorar a organização das escalas, a distribuição dos voluntários, o controle de disponibilidade, a comunicação e o acompanhamento das lideranças do Ministério STAFF." A proposta mostra como o Staff se organiza e responde a perguntas que estavam abertas, mas conflita com uma decisão do Yan: ela quer que a liderança aprove as trocas, e o Yan decidiu que a troca é direta por enquanto. O meio-termo ainda é proposta, a confirmar, embora o protótipo já o mostre: as telas de escala do protótipo partem desta proposta. Nada disso foi construído: "Ainda não construir nada." (registro de 25/11/2026)
 
 ## Os pedidos, por tema
 
@@ -117,9 +117,21 @@ Os números são os itens da proposta. Os 10 blocos são os da própria equipe.
   - "Ainda falta o Yan confirmar."
 - **Onde os dois lados já combinam:** mostrar só quem está disponível e habilitado (58) bate com a proposta de o substituto ser da mesma equipe ("quem serve no altar substitui no altar"), que também é proposta, a confirmar. Guardar o histórico (62) e avisar quem está envolvido (61) valem nos dois desenhos.
 
+## No protótipo (proposta, a confirmar)
+
+Desde a versão guardada no commit 6ca5779, e mantida na versão 5, as telas de escala partem desta proposta. A etapa "montar a escala" diz: "Base: a proposta de 105 itens do Staff. Isto é a fase 1; a parte inteligente completa vem depois."
+- **Quem serve:** "marca no calendário do mês os dias e os turnos em que pode servir e bloqueia as datas em que não pode, até o prazo"; "A escala nunca coloca alguém numa data bloqueada ou que ele não marcou. Esse era um dos problemas da ferramenta de hoje."
+- **As respostas:** "Confirmar presença", "Não consigo dessa vez" e "Pedir substituição", que lista "Quem está habilitado na recepção e marcou esse dia como livre".
+- **O líder:** vê quem marcou a disponibilidade, lembra quem falta, toca em "Sugerir escala", revisa e publica; "Depois de publicada, a escala trava: troca só com aprovação, e toda mudança fica registrada com quem fez."
+- **A troca:** "Troca: antes de a escala ser publicada, é direta; depois de publicada, a liderança aprova." É o meio-termo, que o protótipo já mostra embora o Yan ainda não o tenha confirmado.
+- **A frequência:** "Frequência do mês sem ranking: o painel mostra quem precisa de atenção."
+- **Vaga aberta:** continua o cartão "quero servir mais", com "3 cultos com vaga na recepção neste mês".
+- Os exemplos são da recepção na BN Estoril; os nomes e números são de exemplo. Ver [[Protótipo]] e [[Escalas]].
+
 ## Onde ela difere do protótipo e das recomendações
 
-- **Quem escolhe o dia.** No protótipo, quem serve tem "quero servir mais", com o botão "Quero servir" nos cultos onde falta gente. Na proposta, a pessoa marca a disponibilidade e a liderança monta (1 a 9 e 75 a 82). Ver [[Escalas]] e [[Protótipo]].
+- **Quem escolhe o dia.** Na proposta, a pessoa marca a disponibilidade e a liderança monta (1 a 9 e 75 a 82). O protótipo faz isso e também deixa a pessoa pegar uma vaga aberta em "quero servir mais". A pergunta da vaga aberta segue com o Yan.
+- **A sugestão automática.** O registro põe a "sugestão automática com rodízio" na fase 2; o protótipo já mostra "Sugerir escala", com rodízio, na fase 1 (no mapa dos processos: "App sugere a escala", "só dias marcados, com rodízio").
 - **Metas e frequência.** Os itens 21 a 26, 50 e 51 medem quanto cada um serve. O cuidado recomendado: "nada de ranking público de frequência: o painel mostra 'quem precisa de atenção'" (proposta, a confirmar).
 - **Acompanhamento pastoral.** O item 105 pede acompanhar quem precisa de cuidado. A recomendação: ele "não guarda anotações sensíveis no app: ele liga a pessoa ao líder que cuida dela" (proposta, a confirmar).
 - **Homens e mulheres.** Os itens 13 e 84 pedem o gênero no cadastro. A recomendação é deixá-lo "visível só para a liderança" (proposta, a confirmar).
@@ -160,7 +172,7 @@ Do registro de 25/11/2026. Os números entre parênteses são leitura nossa, par
 
 ## Aberto
 
-1. Se o Yan aceita o meio-termo da troca.
+1. Se o Yan aceita o meio-termo da troca, que o protótipo já mostra.
 2. Se a escala nasce da disponibilidade (proposta do Staff) ou se a pessoa também pega vaga aberta (protótipo).
 3. Por onde vão os lembretes: app, WhatsApp, e-mail.
 4. Se a "liderança geral do STAFF" é a Uleica ou outra pessoa.
@@ -183,5 +195,5 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: título, objetivo, os 105 itens (citados pelo número), "Resultado esperado" e o parágrafo final.
 - `docs/_trabalho/registro-25-11-2026.md`: "Decisões do Yan (25/11/2026)" (troca direta, pedido de substituição, substituto da mesma equipe, "Ainda não construir nada"); "Proposta do Staff para as escalas" (o que ela responde ou muda, o meio-termo, os lembretes, a estrutura do Staff, a recomendação de fases e os cuidados); "Voluts" (os itens 86 a 92).
 - `docs/_trabalho/contexto-da-conversa.md`: "Escalas: respostas do Yan (25/11)".
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta): telas de quem serve ("quero servir mais"), como descritas em [[Escalas]].
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão do commit 6ca5779 (proposta): etapas "minha escala" e "montar a escala" (linhas 1017-1018); telas de quem serve, da disponibilidade, das vagas e do líder (linhas 1197-1255); raia "escalas" do mapa dos processos (linha 1371); folha "pedir substituição" (linhas 1742-1744). Na versão 5 (commit 7b32031), a tela "montar a escala" diz: "Esta tela partiu da proposta de 105 pedidos que a equipe do Staff mandou em 25/11."
 - Lista geral das fontes: [[Fontes]].

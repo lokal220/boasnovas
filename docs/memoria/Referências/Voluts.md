@@ -72,6 +72,8 @@ Do registro de 25/11/2026 (proposta, a confirmar):
 - "cada marcação é gravada na hora";
 - "toda mudança fica registrada com quem fez".
 
+**No protótipo** (versão do commit 6ca5779, proposta, a confirmar): "A escala nunca coloca alguém numa data bloqueada ou que ele não marcou. Esse era um dos problemas da ferramenta de hoje." e "toda mudança fica registrada com quem fez". Ver [[Proposta do Staff]].
+
 **O que fica fora por enquanto:** "a parte musical (cifras e ensaios). Se o louvor precisar, ela vira um assunto à parte." (registro)
 
 ## O Voluts, o pedido do Staff e as decisões do Yan
@@ -115,5 +117,6 @@ Essas perguntas também estão em [[Perguntas abertas]].
 
 - `docs/_trabalho/registro-25-11-2026.md`: seção "Voluts: a ferramenta de escala que o Staff usa hoje" inteira (quem faz, o que o site afirma, o que não mostra, as três regras, o que fica fora); seção "Proposta do Staff para as escalas" ("Problemas da ferramenta atual", "Lembretes", "Cuidados" e a recomendação de fases); seção "Decisões do Yan" (troca direta).
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: itens 21, 22, 42, 53, 59, 75, 76, 82 e 86 a 92.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão do commit 6ca5779 (proposta): etapas "minha escala" e "montar a escala" (linhas 1017-1018).
 - Site público do Voluts, lido em 25/11/2026. Só o resumo do registro está no repositório.
 - Lista geral das fontes: [[Fontes]].

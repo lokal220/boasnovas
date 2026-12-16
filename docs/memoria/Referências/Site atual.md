@@ -45,9 +45,9 @@ O menu do arquivo (linhas 191-256), agrupado por assunto:
 | Contribua | as formas de contribuir acima; contribuição única ou mensal; "Minhas contribuições" |
 | Conta | "Entrar" com e-mail e senha ou "Entre com facebook" (linhas 263-270); "Registre-se", com o campo "Igreja local"; o perfil pede nome, e-mail, Igreja Local, celular, endereço, gênero, datas de nascimento, casamento e batismo, e CPF (linhas 166-183) |
 | Células | o "Buscador", com filtros de localização, turno, categoria, distância, rede e dia da semana; os botões "Quero participar" e "Quero visitar", que mandam um e-mail com "Nome, E-mail e celular" (linhas 924-979). Ver [[Home churches]] |
-| Grupos | "Grupos", com "Participar" e "Sair" (linhas 1070-1080) |
+| Grupos | "Grupos", com "Participar" e "Sair" (linhas 1068-1080) |
 | Igreja | "Onde nos encontrar" ("Busque por uma comunidade local"), "Fale conosco" (com o rótulo "sede") e "Seja membro" (só o nome do menu). Ver [[Unidades]] |
-| Aceitar Jesus | um formulário na página da transmissão: "Parabéns! É a melhor decisão das nossas vidas." e "Pronto! A igreja entrará em contato com você para te guiar nessa nova jornada." (linhas 362-368) |
+| Aceitar Jesus | um formulário na página da transmissão: "Parabéns! É a melhor decisão das nossas vidas." e "Pronto! A igreja entrará em contato com você para te guiar nessa nova jornada." (linhas 361-368) |
 | Da plataforma | "Guia" e "Anúncios e cupons" ("Apresente seu negócio para mais de mil igrejas conectadas ao Guia.", linha 778), "Currículos", "Loja" e "Fórum" |
 | Rodapé | "Acesso admin", política de privacidade, termos de uso e cookies (linhas 54-58) |
 
@@ -67,13 +67,13 @@ O menu do arquivo (linhas 191-256), agrupado por assunto:
 - **Duas versões:** o protótipo publicado é a "versão 2, já com o site"; a versão local tem "missão, visão, valores e chamado no 'quem somos' do site" e "ainda não foi publicada" (registro de 25/11/2026).
 - Ver [[Site Boas Novas]] e [[Protótipo]].
 
-## Discordâncias
+## Discordâncias e diferenças
 
 1. **Duas visões na mesma seção.** No "quem somos" da versão local do protótipo, o parágrafo do site atual ("Nossa visão é mover através de uma nova cultura...") vem logo antes de um bloco "visão" com o texto da apresentação CULTURA BN ("Ser uma igreja internacional, formada de pessoas de impacto, que estabelecem o Reino e transformam cidades."). A mesma seção mostra duas visões diferentes. Proposta, a confirmar: ficar com uma só. Ver [[Missão, visão e valores]].
 2. **BN School paga ou gratuita.** O site usa "BN School" para planos de assinatura, mas a apostila diz que o Fundamentos BN e o Ekballo são gratuitos. Ver [[BN School]].
 3. **O login.** O site atual entra com e-mail e senha ou Facebook. O app novo terá "Um login só para todos: e-mail e WhatsApp, com código no WhatsApp." (contexto da conversa)
 4. **Os motivos do pedido de oração.** O site atual e o site do protótipo usam 8 motivos; o app do protótipo usa 5. Ver [[Intercessão]].
-5. **Visitante para participante.** O botão "Quero visitar" do site manda um e-mail com pedido de contato; a apostila pede a troca de "Visitante" para "Participante" no app depois de 3 visitas seguidas. Ver [[Regras das home churches]] e [[Consolidação]].
+5. **O caminho do visitante.** O botão "Quero visitar" do site manda um e-mail com pedido de contato; a apostila pede a troca de "Visitante" para "Participante" no app depois de 3 visitas seguidas. Ver [[Regras das home churches]] e [[Consolidação]].
 
 ## O que as fontes não dizem
 
@@ -101,7 +101,7 @@ Essas perguntas também estão em [[Perguntas abertas]].
 
 ## Fontes
 
-- `docs/_trabalho/site-atual/textos-pt.txt`: linhas 1, 3, 5 e 7 (valor mínimo, taxa, anônimo, ingresso por CPF); 51-67 (entrada, rodapé, motivos de oração); 88-91 (título, descrição, "Quem é"); 104-111 (dízimos e "Atitude"); 117-131 (sobras e "Baixe o aplicativo"); 137 (ao vivo); 151-154 ("Tribe"); 166-183 (perfil); 191-256 (menu); 263-292 (login e cadastro); 362-368 ("Aceitar Jesus"); 380 (planos de leitura); 778 (Guia); 860-867 (pedido de oração); 924-979 (buscador de células); 1021-1050 (onde nos encontrar e fale conosco); 1070-1080 (grupos); 1092-1112 (contribua); 233 e 1171 (BN School).
+- `docs/_trabalho/site-atual/textos-pt.txt`: linhas 1, 3, 5 e 7 (valor mínimo, taxa, anônimo, ingresso por CPF); 51-67 (entrada, rodapé, motivos de oração); 88-91 (título, descrição, "Quem é"); 104-111 (dízimos e "Atitude"); 117-131 (sobras e "Baixe o aplicativo"); 137 (ao vivo); 151-154 ("Tribe"); 166-183 (perfil); 191-256 (menu); 263-292 (login e cadastro); 361-368 ("Aceitar Jesus"); 380 (planos de leitura); 778 (Guia); 860-867 (pedido de oração); 924-979 (buscador de células); 1020-1052 (onde nos encontrar e fale conosco); 1068-1080 (grupos); 1092-1112 (contribua); 233 e 1163-1171 (BN School).
 - `docs/_trabalho/registro-25-11-2026.md`: "Onde está cada coisa" (textos do site e sobras; protótipo publicado e versão local).
 - `docs/_trabalho/contexto-da-conversa.md`: "Quem e o quê" (o site da igreja entre os módulos); "Decisões de produto" (login).
 - `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão do commit 6ca5779 (proposta): etapa "o site" (linha 1010); comentário "De onde vem cada texto" (linhas 1395-1407); `SITE_NAV` (linha 1418); "quem somos" e `siteCultura` (linhas 1474-1489); menu do site (linha 1635).

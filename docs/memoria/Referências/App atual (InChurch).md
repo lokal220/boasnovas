@@ -67,14 +67,14 @@ A barra de baixo tem **Palavras, Agenda, Home, Contribua e Mais** (print `06-hom
 
 | Hoje no App BNC | No app novo |
 |---|---|
-| Palavras e Agenda | fase "Agenda, palavras e eventos pagos": "Cultos, cursos, pregações e inscrição paga por Pix, com ingresso no app." |
+| Palavras, Agenda e Ao vivo | fase "Agenda, palavras e eventos pagos": "Cultos, cursos, pregações e inscrição paga por Pix, com ingresso no app." No menu do protótipo, "Ao vivo" leva para Palavras. |
 | Meus Tickets | o ingresso com QR dos eventos pagos ("Pix confirmado pelo banco, ingresso com QR", contexto da conversa) |
 | Contribua | o Pix da igreja; "Nesta primeira fase, nenhum pagamento passa pelo app" (etapa "contribua") |
 | Home Church | fase "Home churches": mapa, pedido com aprovação do líder e check-in |
 | Pedidos de oração e Testemunhos | fase "Pedidos de oração": "Pedido com ou sem nome, fila da intercessão, 'orei' e testemunhos." |
 | Kids | fase "Kids": "Família, check-in, etiquetas impressas, código de retirada, balcão e registro de entrega." |
-| Trilhas, BN Culture, Ao vivo e o resto | última fase, "Unidades, contribua e o resto do app atual": "Unidades no mapa, Pix da igreja, trilhas, leituras, bíblia, BN Culture e o que mais existe hoje." No menu do protótipo, esses itens avisam: "mesma função do app atual, com a nova identidade." |
-| (não existe hoje) | escalas, Jornada BN, unidades e a moderação |
+| Trilhas, BN Culture e o resto | última fase, "Unidades, contribua e o resto do app atual": "Unidades no mapa, Pix da igreja, trilhas, leituras, bíblia, BN Culture e o que mais existe hoje." No menu do protótipo, os itens sem tela própria, como Trilhas e BN Culture, avisam: "mesma função do app atual, com a nova identidade." |
+| (nenhum item nos prints) | escalas, Jornada BN e a moderação que liga funções nas contas; as fontes não dizem se o app atual tem uma tela de unidades |
 
 Antes da última fase, a liderança decide "Quando o app novo substitui o atual." Ver [[App Boas Novas]] e [[Protótipo]].
 
