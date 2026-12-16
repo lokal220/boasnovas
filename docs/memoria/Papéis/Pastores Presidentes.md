@@ -7,13 +7,13 @@ tags:
   - rede
   - moderacao
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 23 impressa"
   - "apostila Ekballo 2026-1, p. 21 e 24 impressas (desenhos)"
   - "apostila Ekballo 2026-1, p. 3, 5-7, 9, 27-28, 42-43 e 59 impressas"
   - "registro-25-11-2026 e contexto-da-conversa"
-  - "protótipo, etapas moderação e acessos"
+  - "protótipo publicado, versão 5 de 16/12/2026 (etapas moderação e acessos e capa)"
 ---
 
 # Pastores Presidentes
@@ -85,6 +85,7 @@ Nos compromissos do Líder de Home Church:
 - "Ninguém tira a moderação dos pastores presidentes, e o app nunca fica sem moderador."
 - "Toda mudança de acesso fica registrada."
 - Sobre os pedidos de oração: "Só a equipe de intercessão e os pastores leem."
+- Na versão 5 (16/12/2026), o perfil se chama "pastores (moderação)", e a capa, em "quem é quem no app", diz: "Os pastores presidentes e quem eles autorizarem, como um secretário. Ligam e desligam funções e acompanham tudo pelo computador."
 
 Na VAI DE LOKAL, que o Yan pediu como modelo de hierarquia, o papel equivalente é o Administrador: "o dono e quem ele autorizar". Os detalhes estão em [[Moderação do app]], [[Perfis e permissões]] e [[VAI DE LOKAL - mapa por perfil]].
 
@@ -98,7 +99,7 @@ Na VAI DE LOKAL, que o Yan pediu como modelo de hierarquia, o papel equivalente 
 
 1. **Kelle ou Kelly:** vale Kelle, das apostilas (decisão do Yan em 25/11/2026).
 2. **Singular ou plural:** nas p. 5-7 impressas a apostila fala de "o pastor presidente"; na p. 23 impressa, de "Pastores Presidentes", que são os dois. Não é contradição, mas vale saber ao citar.
-3. **Uma conta ou duas:** no protótipo, a moderação aparece como uma conta só, "Moderação", com a legenda "pastores presidentes". A lição da VAI DE LOKAL é que "ninguém divide login". Cada pastor ter a própria conta de moderação é proposta, a confirmar.
+3. **Uma conta ou duas:** no protótipo, a moderação aparece como uma conta só, "Moderação", com a legenda "pastores presidentes"; na versão 5, o perfil se chama "pastores (moderação)". A lição da VAI DE LOKAL é que "ninguém divide login". Cada pastor ter a própria conta de moderação é proposta, a confirmar.
 
 ## Aberto
 
@@ -140,6 +141,6 @@ Essas perguntas também estão em [[Perguntas abertas]].
   - p. 59 impressa: assinatura "Com carinho, Pr. Pedro Daniel e Pra Kelle Gripp."
 - `docs/_trabalho/registro-25-11-2026.md`: grafia Kelle e a frase do Yan sobre as apostilas; moderação e secretário; "Fica em branco" (Ainda abertas, item 4).
 - `docs/_trabalho/contexto-da-conversa.md`: dois níveis de acesso; pastores presidentes como moderação; "quem manda em tudo" nas escalas.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: etapas moderação e acessos (linhas 1017-1018); pedidos de oração (linha 1014); conta "Moderação" com a legenda "pastores presidentes" (linha 1296).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapas "moderação" e "funções e acessos"; etapa "pedidos de oração"; conta "Moderação" com a legenda "pastores presidentes", no menu da moderação no computador; o perfil "pastores (moderação)" e o "quem é quem no app", na capa.
 - Mapa da VAI DE LOKAL por perfil (arquivo enviado pelo Yan, fora do repositório): seção 3, o Administrador ("o dono e quem ele autorizar"); seção 4, "ninguém divide login". Resumo em [[VAI DE LOKAL - mapa por perfil]].
 - `docs/_trabalho/workflows/wf_bb305543-d07-journal.jsonl`: rascunhos antigos de perfis, ainda com a grafia "Kelly".

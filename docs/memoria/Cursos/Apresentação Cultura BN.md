@@ -7,10 +7,11 @@ tags:
   - valores
   - doutrina
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apresentação CULTURA BN, p. 1 a 56 (transcrição completa)"
   - "registro-25-11-2026 (onde está cada coisa)"
+  - "protótipo, versão 5 de 16/12/2026 ('quem somos' do site)"
 ---
 
 # Apresentação Cultura BN
@@ -89,7 +90,7 @@ fontes:
 
 ## No projeto
 
-- A versão local do protótipo usa a missão, a visão, os valores e o chamado da apresentação no "quem somos" do site. Essa versão ainda não foi publicada (registro de 25/11/2026). Proposta, a confirmar. Ver [[Site Boas Novas]] e [[Protótipo]].
+- O protótipo usa a missão, a visão, os valores e o chamado da apresentação no "quem somos" do site. Em 25/11/2026 isso estava só na versão local (registro de 25/11/2026); foi publicado na versão 4 e continua na versão 5, publicada em 16/12/2026. Proposta, a confirmar. Ver [[Site Boas Novas]] e [[Protótipo]].
 - O app atual tem um item "BN Culture" no menu, mas os prints não mostram o que tem dentro. Ver [[App atual (InChurch)]].
 
 ## Ligações
@@ -109,4 +110,5 @@ fontes:
   - parte "organizado": resumo geral (ordem, formato, data e o que o documento não traz), estrutura da igreja e Pastores de Rede (ausência de hierarquia), nomes de pessoas e lista de dúvidas.
 - **PDF original:** upload `056402f2-CULTURA_BN.pdf`, fora do repositório (conferência da p. 7).
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md`, "Onde está cada coisa" (a transcrição e a versão local do protótipo com o "quem somos").
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "o site", seção "quem somos" (função `siteCultura` e listas `SITE_VALORES` e `SITE_CHAMADO`). A publicação desde a versão 4 (commit 6ca5779) está em [[Protótipo]] (as versões).
 - **Prints do app atual:** `docs/referencias/app-bnc/01-menu-mais.jpg` e `02-menu-mais-perfil.jpg` (item "BN Culture").

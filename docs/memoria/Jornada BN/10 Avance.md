@@ -6,13 +6,13 @@ tags:
   - avance
   - lideranca
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7 (e dúvidas da transcrição)"
   - "apostila Ekballo 2026-1, p. 18 impressa"
   - "registro-25-11-2026 e contexto-da-conversa"
-  - "protótipo (quadro da moderação e mapa dos processos)"
+  - "protótipo, versão 5 de 16/12/2026 (quadro da moderação e mapa dos processos)"
 ---
 
 # 10 Avance
@@ -63,4 +63,4 @@ O que cada fonte diz:
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 18 impressa (requisitos do Líder de Home Church). A página do PDF é a impressa + 1.
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md`, "Decisões do Yan" (líder de cada ministério e quem cuida dele).
 - **Contexto da conversa:** `docs/_trabalho/contexto-da-conversa.md`, "Decisões de produto", item Escala ("(Nome líder)").
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1314 (quadro da moderação) e linha 1328 (mapa dos processos).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): tela "Jornada BN" da moderação, no menu do painel da etapa "moderação" (coluna "Rumo à liderança"), e tela "mapa dos processos" (processo "jornada bn").

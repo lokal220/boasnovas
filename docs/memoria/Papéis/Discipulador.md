@@ -8,7 +8,7 @@ tags:
   - relatorios
   - home-church
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 21-22 impressas"
   - "apostila Ekballo 2026-1, p. 24 impressa (organograma)"
@@ -107,4 +107,4 @@ No aconselhamento: "Se perceber que a situação está se prolongando ou se torn
   - p. 28 impressa: "Compromisso com o Discipulador";
   - p. 43 impressa: aconselhamento que se prolonga.
 - `docs/_trabalho/cultura/cultura-bn-transcricao.json`, slide p. 7 (Jornada BN), e a arte da Jornada BN enviada pelo Yan (imagem fora do repositório): passo 11.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1003: o Ekballo "libera a função de líder de home church".
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "jornada bn", onde o Ekballo "libera a função de líder de home church".

@@ -15,13 +15,13 @@ fontes:
   - "SPEC.md (primeiro desenho, anterior às decisões de 25/11/2026)"
   - "referência visual oficial, coleta de 23/11/2026 (sobre o app que já existe)"
   - "protótipo, versão 4 (commit 6ca5779): fase 1 das escalas"
-  - "protótipo, versão 5 (commit 7b32031, 16/12/2026): 3 visitas seguidas"
+  - "protótipo, versão 5 (commit 7b32031, 16/12/2026) e os ajustes do mesmo dia (commits ea9ff7f e 90cec68): 3 visitas seguidas"
   - "notas da memória que citam decisões (Escalas, Staff, Escala do altar, Pastores Presidentes, Regras das home churches)"
 ---
 
 # Decisões
 
-Esta nota junta, em ordem de data, tudo o que o Yan decidiu no projeto. O Yan é o dono do projeto: "líder de home church" que "serve no altar da Boas Novas Church (BN Estoril, Belo Horizonte)" e "não é programador" (contexto da conversa). Quase todas as decisões com data são de 25/11/2026. As do começo do projeto não têm data exata: o contexto da conversa as resume "até 25/11/2026". Cinco decisões substituíram outras: as 3 visitas no lugar de 2, a grafia Kelle no lugar de "Kelly", as apostilas no lugar do que o Yan escreveu de memória, as escalas dentro do app no lugar de uma ferramenta à parte e a troca direta no lugar do primeiro desenho. Depois de 25/11/2026 as fontes não registram decisão nova. O meio-termo da troca, que o protótipo mostra desde a versão 4, ainda é proposta, a confirmar.
+Esta nota junta, em ordem de data, tudo o que o Yan decidiu no projeto. O Yan é o dono do projeto: "líder de home church" que "serve no altar da Boas Novas Church" (BN Estoril, Belo Horizonte) e "não é programador" (contexto da conversa). Quase todas as decisões com data são de 25/11/2026. As do começo do projeto não têm data exata: o contexto da conversa as resume "até 25/11/2026". Cinco decisões substituíram outras: as 3 visitas no lugar de 2, a grafia Kelle no lugar de "Kelly", as apostilas no lugar do que o Yan escreveu de memória, as escalas dentro do app no lugar de uma ferramenta à parte e a troca direta no lugar do primeiro desenho. Depois de 25/11/2026 as fontes não registram decisão nova. O meio-termo da troca, que o protótipo mostra desde a versão 4, ainda é proposta, a confirmar.
 
 ## Como ler esta nota
 
@@ -53,7 +53,7 @@ Esta nota junta, em ordem de data, tudo o que o Yan decidiu no projeto. O Yan é
 - "O projeto começou como a escala dos homens que servem no altar, que hoje é uma lista no WhatsApp." (contexto da conversa) Ver [[Escala do altar]].
 - A referência visual, coletada em 23/11/2026, sugeria um caminho: "o sistema de escala como ferramenta de bastidor para voluntários e líderes (app web instalável), com um atalho 'servir' no App BNC". **Substituída** em 25/11/2026: "tudo fica dentro do app". Ver [[Escalas]].
 
-**O primeiro desenho do código (`SPEC.md`).** Não é uma decisão registrada do Yan: é o "Contrato do projeto para todo mundo que mexe no código", primeiro arquivo do repositório (commit aa60890). Ali:
+**O primeiro desenho do código (`SPEC.md`).** Não é uma decisão registrada do Yan: é o "Contrato do projeto para todo mundo que mexe no código", primeiro arquivo do repositório (commit aa60890, que o git data de 25/11/2026, de manhã, antes dos commits das decisões do dia). Ali:
 - o produto era só o "Sistema de escalas de voluntários", e ficava "Fora: notificações automáticas (push/WhatsApp API), pagamentos, integração com o App BNC (InChurch)";
 - o voluntário entrava "sem senha", pelo "link do grupo" do ministério ou pelo "link pessoal";
 - o altar era um ministério: "Homens que servem no altar", com 3 vagas por culto;
@@ -116,7 +116,7 @@ Na ordem dos commits do dia.
 - **Vale.** Responde à parte da troca da pergunta 4; o resto dela continua aberto.
 - "Ainda é proposta, a confirmar: o substituto ser da mesma equipe (quem serve no altar substitui no altar)."
 
-**6. O contexto da conversa é guardado** (commit 6f79ee4, "Guarda o contexto da conversa para outras sessões"). Não traz decisão nova: junta as anteriores "para quem não viu a conversa (outras sessões, agentes, outra IA)".
+**6. O contexto da conversa é guardado** (commit 6f79ee4, "Guarda o contexto da conversa para outras sessões"). Não traz decisão nova: junta as anteriores "para quem não viu a conversa (outras sessões, agentes, outra IA)" (abertura do contexto da conversa).
 
 **7. A proposta do Staff chega e conflita com a troca direta** (commit 48b8902).
 - A equipe pede "que a liderança aprove ou recuse a troca (item 59)" e que "nada mude depois de fechada a escala sem autorização (item 9)". O registro anota: "Isso conflita com a troca direta que o Yan decidiu."
@@ -132,10 +132,11 @@ Na ordem dos commits do dia.
 
 **9. Protótipo versão 4 e a pausa** (commit 6ca5779, "Memória: mais notas e o protótipo com as escalas (pausa)").
 - O commit guarda "a versão 4 do protótipo, com a fase 1 das escalas do Staff".
-- **O protótipo já usa o meio-termo da troca** (proposta, a confirmar), nestas frases, que continuam na versão 5 (`docs/_trabalho/prototipo/prototipo-boasnovas.html`, linhas da versão 5):
-  - "Troca: antes de a escala ser publicada, é direta; depois de publicada, a liderança aprova." (linha 1076)
-  - "Depois de publicada, a escala trava: troca só com aprovação, e toda mudança fica registrada com quem fez." (linha 1077)
-  - "Esta escala já foi publicada: a troca vai para a liderança aprovar." (linha 1857)
+- **O protótipo já usa o meio-termo da troca** (proposta, a confirmar), nestas frases, que continuam na versão 5 (`docs/_trabalho/prototipo/prototipo-boasnovas.html`):
+  - "Troca: antes de a escala ser publicada, é direta; depois de publicada, a liderança aprova." (etapa "minha escala")
+  - "Depois de publicada, a escala trava: troca só com aprovação, e toda mudança fica registrada com quem fez." (etapa "montar a escala")
+  - "Esta escala já foi publicada: a troca vai para a liderança aprovar." (folha "pedir substituição" da etapa "minha escala")
+  - "Troca", "direta antes de publicar; aprovação depois" (tela "mapa dos processos")
 - Isso não muda a decisão: até o Yan confirmar, **vale a troca direta**.
 - **A pausa:** "Pausado a pedido do Yan para não passar do limite de uso". Ver [[Protótipo]] e [[Método de trabalho]].
 
@@ -145,7 +146,8 @@ Na ordem dos commits do dia.
 
 - As fontes não registram nenhuma decisão nova até 16/12/2026.
 - Em 16/12/2026 o trabalho foi retomado para terminar esta memória.
-- No mesmo dia, o protótipo chegou à versão 5 (commit 7b32031, "Protótipo v5: capa de apresentação e para que serve cada tela"), feita "Para apresentar à liderança sem precisar explicar o jeito de usar". Ela aplica uma decisão antiga: "home church passa a usar a regra das 3 visitas seguidas (25/11)". Não traz decisão nova. Ver [[Protótipo]].
+- No mesmo dia, o protótipo chegou à versão 5 (commit 7b32031, "Protótipo v5: capa de apresentação e para que serve cada tela"), feita "Para apresentar à liderança sem precisar explicar o jeito de usar", e foi publicada no mesmo link, aberto a qualquer pessoa que o tenha. Ela aplica uma decisão antiga: "home church passa a usar a regra das 3 visitas seguidas (25/11)". Não traz decisão nova. Ver [[Protótipo]].
+- Ainda em 16/12/2026, dois ajustes no protótipo (commits ea9ff7f e 90cec68): a regra das 3 visitas seguidas em todas as telas de home church; o cadastro descrito em 4 passos (e-mail, WhatsApp, o código e como a pessoa chegou na igreja), que as telas já tinham; e, ao aprovar um pedido, a mensagem "Pedido de [nome] aprovado. Depois de 3 visitas seguidas, vira participante da HC Buritis.". Também não trazem decisão nova.
 
 ## O que foi substituído
 
@@ -161,7 +163,7 @@ Na ordem dos commits do dia.
 | troca aceita por outro voluntário e resolvida pelo líder | troca direta por enquanto, com pedido de substituição | 25/11/2026 | `SPEC.md` e registro |
 | código começado (commits "WIP"; a parte dos agentes ficou na branch `wip/escalas-agentes`, "para reaproveitar depois, se o plano novo pedir") | "Ainda não construir nada" | 25/11/2026 | git e registro |
 
-**Ainda falta aplicar.** A versão 5 do protótipo passou o plano de construção e parte das telas para "3 visitas seguidas", mas algumas telas de home church ainda dizem "2 visitas" (por exemplo, "Quem é novo passa pela aprovação do líder. Depois de 2 visitas, o check-in é direto." e "Depois de 2 visitas confirmadas, a pessoa faz check-in direto."). Juntar o check-in direto e a virada para participante na 3ª visita é proposta, a confirmar. Ver [[Regras das home churches]] e [[Home churches no app]].
+**Já aplicado no protótipo.** A versão 5 passou o plano de construção e parte das telas para "3 visitas seguidas", e o ajuste do mesmo dia (commit ea9ff7f) trocou as frases que ainda diziam "2 visitas" (por exemplo, "Quem é novo passa pela aprovação do líder. Depois de 2 visitas, o check-in é direto." virou "Quem é novo passa pela aprovação do líder. Depois de 3 visitas seguidas, o check-in é direto."). Juntar o check-in direto e a virada para participante na 3ª visita, como a lista de presença agora mostra ("Depois de 3 visitas seguidas confirmadas, a pessoa vira participante e faz check-in direto."), é proposta, a confirmar. O mapa dos processos ainda diz "Check-in direto", "a partir da 3ª visita", enquanto as outras telas liberam o check-in direto depois da 3ª. Ver [[Regras das home churches]] e [[Home churches no app]].
 
 ## O que ainda espera o Yan
 
@@ -171,6 +173,7 @@ Na ordem dos commits do dia.
 - O que o secretário dos pastores pode fazer.
 - Em qual ministério fica a escala do altar.
 - As perguntas 3 e 4 das escalas.
+- O que a liderança decidir ao ver a versão 5 do protótipo, feita "Para apresentar à liderança": entra aqui com data e palavras de quem decidiu.
 - A lista completa, por tema, está em [[Perguntas abertas]].
 
 ## Ligações
@@ -194,7 +197,8 @@ Na ordem dos commits do dia.
 - Histórico do git (`git log --all`), mensagens dos commits aa60890, f718cb6, fe54cbb, 5e4c61e, c10c959 ("guarde isso aí, mas ainda não construa nada"), 7eb528b, 066cb72, 6f79ee4, 48b8902, be1ca97 e 6ca5779. A primeira versão do registro (commit c10c959) ainda trazia a troca como pergunta.
 - `SPEC.md`: seção 1 (produto, pessoas e escopo; "Fora: ...") e seção 3 (troca e dados iniciais do altar).
 - `docs/marca/referencia-visual-boas-novas.html`: o "Caminho sugerido" na parte sobre o app que já existe (coleta de 23/11/2026).
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (versão 5, proposta): linhas 1076, 1077 e 1857 (troca); linha 1483 (plano, já com "3 visitas seguidas"); linhas 1255, 1262, 1265 e 1284 (telas de home church que ainda dizem "2 visitas").
-- Mensagem do commit 7b32031 (versão 5 do protótipo, 16/12/2026).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (versão 5 com os ajustes de 16/12/2026, proposta): etapas "minha escala" e "montar a escala", folha "pedir substituição" e tela "mapa dos processos" (troca); tela "ordem de construção" (plano, com "3 visitas seguidas"); telas de home church (3 visitas seguidas).
+- Mensagens dos commits 7b32031 (versão 5 do protótipo), ea9ff7f e 90cec68 (ajustes), todos de 16/12/2026; diferenças entre a versão 4 (commit 6ca5779) e a atual.
+- Consulta ao artefato publicado em 16/12/2026: o link está aberto a qualquer pessoa que o tenha.
 - `docs/_trabalho/workflows/wf_bb305543-d07-journal.jsonl`: rascunhos de perfis ainda com "Kelly".
 - Lista geral das fontes: [[Fontes]].

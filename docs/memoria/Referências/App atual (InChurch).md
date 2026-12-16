@@ -14,7 +14,7 @@ fontes:
   - "prints do app atual 01 a 06 (docs/referencias/app-bnc), como as outras notas os citam"
   - "apostila Ekballo 2026-1, p. 29 e 57 impressas"
   - "site atual, textos-pt.txt (home.components.get-app)"
-  - "protótipo, etapas 'contribua' e 'mais e funções' e plano de construção (proposta)"
+  - "protótipo, versão 5 de 16/12/2026: etapas 'contribua', 'mais e funções' e 'ordem de construção', e a capa ('o que muda para a igreja') (proposta)"
 ---
 
 # App atual (InChurch)
@@ -52,7 +52,7 @@ A barra de baixo tem **Palavras, Agenda, Home, Contribua e Mais** (print `06-hom
 - "S.O.S - SOCORRO, ORAÇÃO, SABEDORIA", "08/01 (Qui), 09:00".
 - Detalhes em [[Cultos e agenda]] e [[Sub-marcas e eventos]].
 
-**O que os prints não mostram:** o que há dentro de Home Church, Trilhas, BN Culture, Kids, Testemunhos e Contribua. Não há item "Jornada" no menu (ver [[Jornada BN]]). O protótipo afirma que o menu atual tem também "leituras" e "bíblia" ("O menu traz o que já existe no app atual: trilhas, leituras, bíblia, BN Culture, testemunhos, ao vivo e mais."), mas nenhuma nota cita um print com esses dois itens.
+**O que os prints não mostram:** o que há dentro de Home Church, Trilhas, BN Culture, Kids, Testemunhos e Contribua. Não há item "Jornada" no menu (ver [[Jornada BN]]). O protótipo afirma que o menu atual tem também "leituras" e "bíblia" ("O menu traz o que já existe no app atual: trilhas, leituras, bíblia, BN Culture, testemunhos, ao vivo e mais.", etapa "mais e funções"), e a versão 5 repete isso no "como é hoje" da mesma etapa e na capa ("O App BNC, da plataforma InChurch, tem trilhas, leituras, bíblia, BN Culture, testemunhos e ao vivo."). Nenhuma nota cita um print com esses dois itens. A bíblia tem apoio no texto do site atual sobre o app ("ler a bíblia" e "Tenha a bíblia no seu bolso.", `textos-pt.txt`, linhas 127 e 129); as leituras, não.
 
 ## O que o app atual não faz
 
@@ -61,20 +61,20 @@ A barra de baixo tem **Palavras, Agenda, Home, Contribua e Mais** (print `06-hom
 
 ## O que o app novo vai reconstruir
 
-**Decidido** (contexto da conversa): a reconstrução de todas as abas, mais estes módulos: hierarquia e acessos; escalas; Kids, com check-in, controle dos pais e retirada; home churches, com mapa e check-in; agenda e palavras; pedidos de oração; unidades; contribua; eventos pagos; Jornada BN; e o site da igreja. Também ficou decidido "um login só para todos: e-mail e WhatsApp, com código no WhatsApp".
+**Decidido** (contexto da conversa): a reconstrução de todas as abas, mais estes módulos: hierarquia e acessos; escalas; Kids, com check-in, controle dos pais e retirada; home churches, com mapa e check-in; agenda e palavras; pedidos de oração; unidades; contribua; eventos pagos; Jornada BN; e o site da igreja. Também ficou decidido: "Um login só para todos: e-mail e WhatsApp, com código no WhatsApp." No protótipo (versão 5, etapa "entrar no app"), o cadastro tem 4 passos: e-mail, WhatsApp, o código que chega no WhatsApp e como a pessoa chegou na igreja.
 
-**Como cada parte do app atual aparece no plano do protótipo** (proposta, a confirmar):
+**Como cada parte do app atual aparece na etapa "ordem de construção" do protótipo** (proposta, a confirmar):
 
 | Hoje no App BNC | No app novo |
 |---|---|
 | Palavras, Agenda e Ao vivo | fase "Agenda, palavras e eventos pagos": "Cultos, cursos, pregações e inscrição paga por Pix, com ingresso no app." No menu do protótipo, "Ao vivo" leva para Palavras. |
 | Meus Tickets | o ingresso com QR dos eventos pagos ("Pix confirmado pelo banco, ingresso com QR", contexto da conversa) |
 | Contribua | o Pix da igreja; "Nesta primeira fase, nenhum pagamento passa pelo app" (etapa "contribua") |
-| Home Church | fase "Home churches": mapa, pedido com aprovação do líder e check-in |
+| Home Church | fase "Home churches": "Mapa, pedido com aprovação do líder, check-in direto depois de 3 visitas seguidas, anfitriões e números para a moderação." Até a versão 4, dizia "depois de 2 visitas". |
 | Pedidos de oração e Testemunhos | fase "Pedidos de oração": "Pedido com ou sem nome, fila da intercessão, 'orei' e testemunhos." |
 | Kids | fase "Kids": "Família, check-in, etiquetas impressas, código de retirada, balcão e registro de entrega." |
 | Trilhas, BN Culture e o resto | última fase, "Unidades, contribua e o resto do app atual": "Unidades no mapa, Pix da igreja, trilhas, leituras, bíblia, BN Culture e o que mais existe hoje." No menu do protótipo, os itens sem tela própria, como Trilhas e BN Culture, avisam: "mesma função do app atual, com a nova identidade." |
-| (nenhum item nos prints) | escalas, Jornada BN e a moderação que liga funções nas contas; as fontes não dizem se o app atual tem uma tela de unidades |
+| (nenhum item nos prints) | escalas, Jornada BN e os pastores (moderação), que ligam funções nas contas; as fontes não dizem se o app atual tem uma tela de unidades |
 
 Antes da última fase, a liderança decide "Quando o app novo substitui o atual." Ver [[App Boas Novas]] e [[Protótipo]].
 
@@ -113,6 +113,6 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/marca/referencia-visual-boas-novas.html`: seção "Marca e tom", painel "ecossistema" (App BNC e plataforma InChurch); seção "Sistema de escala", painel "sobre o app que já existe".
 - **Prints do app atual** (`docs/referencias/app-bnc/`, fora do repositório nesta data), como citados em [[Boas Novas Church]] (barra de baixo), [[Cultos e agenda]] (home e agenda), [[Unidades]] (selo "BN ESTORIL"), [[Sub-marcas e eventos]] (eventos), [[Ministério S.O.S]] (evento do S.O.S.), [[Intercessão]], [[Kids]], [[Home churches]], [[Regras das home churches]] e [[Jornada BN]] (itens do menu).
 - `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`: p. 29 impressa (aplicativo oficial nos avisos) e p. 57 impressa (regra das 3 visitas e "App Boas Novas Church"). A página do PDF é a impressa + 1.
-- `docs/_trabalho/site-atual/textos-pt.txt`: linhas 126-131 (`home.components.get-app`).
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão do commit 6ca5779 (proposta): etapa "contribua" (linha 1025), etapa "mais e funções" (linha 1026), menu da tela "mais" (linha 1329) e plano de construção (linhas 1382-1384).
+- `docs/_trabalho/site-atual/textos-pt.txt`: linhas 126-131 (`home.components.get-app`; a bíblia nas linhas 127 e 129).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): capa ("o que muda para a igreja", item "App da igreja"); etapa "entrar no app" (cadastro em 4 passos); etapa "contribua"; etapa "mais e funções" (notas, "como é hoje" e o menu da tela "mais"); etapa "ordem de construção" (as fases e o que a liderança decide antes de cada uma). A versão 4 (commit 6ca5779) dizia "depois de 2 visitas" na fase "Home churches".
 - Lista geral das fontes: [[Fontes]].

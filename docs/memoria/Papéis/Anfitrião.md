@@ -6,12 +6,12 @@ tags:
   - home-church
   - hospitalidade
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 19-20 impressas"
   - "apostila Ekballo 2026-1, p. 11, 17 e 61 impressas"
   - "contexto-da-conversa"
-  - "protótipo, tela editar home church"
+  - "protótipo publicado, versão 5 de 16/12/2026 (tela editar home church)"
 ---
 
 # Anfitrião
@@ -91,4 +91,4 @@ Ver [[Home churches no app]] e [[Perguntas abertas]].
   - p. 20 impressa: "parceiro estratégico" e os requisitos;
   - p. 61 impressa: "Preparar a casa (limpeza e ordem)".
 - `docs/_trabalho/contexto-da-conversa.md`: "pode ter Líder e Anfitrião"; o endereço vira um pino no mapa.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linhas 1177-1185: tela de editar a home church ("Casa de anfitrião", lista de presença dos anfitriões, endereço só para aprovados).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): tela editar home church, aberta pela etapa "líder de home church" ("Casa de anfitrião", lista de presença dos anfitriões, endereço só para aprovados).

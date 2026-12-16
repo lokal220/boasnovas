@@ -7,12 +7,12 @@ tags:
   - bn-estoril
   - ministerios
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "lista do WhatsApp do altar, nov-dez 2026 (só o formato)"
   - "contexto-da-conversa (quem e o quê; escala)"
   - "registro-25-11-2026 (Ministérios e Ainda abertas)"
-  - "protótipo, escala do altar (líder de escala)"
+  - "protótipo publicado, versão 5 de 16/12/2026, escala do altar (líder de escala)"
   - "SPEC.md (primeiro desenho, anterior a 25/11/2026)"
 ---
 
@@ -103,6 +103,7 @@ Noite: [nome] / [nome] / [nome]
 - "quem serve no altar substitui no altar" ainda é proposta, a confirmar.
 
 **A tela do líder** (função "Líder de escala", área "Altar"):
+- desde a versão 4, a tela começa pelo painel "escala de dezembro": quantos marcaram a disponibilidade, "Sugerir escala", "Revisar e publicar", o pedido de troca para aprovar depois de publicada e a frequência do mês, sem ranking (detalhes em [[Escalas]]);
 - o título "escala do altar" e um resumo com as "vagas abertas nas próximas 2 semanas" e as "pessoas ainda não responderam";
 - um bloco por culto, com dia, hora, turno, "X de Y confirmados", os nomes (o líder com "· líder") e as vagas abertas;
 - ao tocar num culto: "Toque para colocar ou tirar da escala. Quem entra recebe o convite no app.";
@@ -111,6 +112,8 @@ Noite: [nome] / [nome] / [nome]
 - "Importar lista": "Cole a lista do WhatsApp e o app entende os nomes e as datas."
 
 **Outros pontos do protótipo:**
+- A troca: o protótipo mostra o meio-termo, direta antes de a escala ser publicada e com aprovação da liderança depois. Isso ainda vai contra a decisão registrada ("troca direta, sem aprovação do líder") até o Yan confirmar. Ver [[Escalas]].
+- O "como é hoje" da etapa "minha escala", na versão 5, diz o mesmo que esta nota: "A escala do altar é uma lista no WhatsApp: cada um copia a mensagem, põe o nome e cola de volta."
 - O painel da moderação mostra a pendência "Altar: 2 vagas no domingo, 17h", com "A escala ainda não está completa".
 - As vagas por culto (4 ou 5) são exemplo. O plano pede que a liderança decida antes "Quantas pessoas por culto em cada ministério."
 - O plano diz que a fase das escalas "Começa pelo altar".
@@ -158,12 +161,13 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `seed/lista-whatsapp-nov-dez-2026.txt`: o formato da lista (título, pedido, blocos por data, turnos de domingo, dias especiais, líder do culto, a regra do fim) e as contagens de turnos. Nenhum nome foi copiado.
 - `docs/_trabalho/contexto-da-conversa.md`: "Quem e o quê" (o começo pelo altar; o Yan serve no altar); "Decisões de produto" (formato, regra da véspera, "(Nome líder)", "a escala do altar é um pedaço só").
 - `docs/_trabalho/registro-25-11-2026.md`: "Decisões do Yan" (troca direta, pedido de substituição, substituto da mesma equipe); "Ministérios (escalas)" (equipe dentro do ministério); "Ainda abertas" (o ministério do altar, a pergunta 4 e o Epicentro).
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta):
-  - linhas 958-960 e 976-984: a função "Líder de escala" e os cultos de exemplo do altar;
-  - linhas 1205-1213: a tela "escala do altar";
-  - linha 1299: a pendência do altar no painel da moderação;
-  - linha 1342: o plano ("Começa pelo altar");
-  - linhas 1697-1702: tocar num culto, lembrar pendentes e texto para o grupo.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta; a tela do altar não mudou desde a versão 4, commit 6ca5779):
+  - a lista de funções (função "Líder de escala", área "Altar") e os cultos de exemplo do altar;
+  - o "como é hoje" da etapa "minha escala" e o quadro "o que muda para a igreja", na capa;
+  - a tela "escala do altar", aberta pela etapa "montar a escala";
+  - a pendência do altar no painel da moderação (etapa "moderação");
+  - a tela "ordem de construção" ("Começa pelo altar");
+  - o que cada botão faz: tocar num culto, lembrar pendentes e texto para o grupo.
 - `seed/esperado.json`: o resultado esperado da leitura da lista e as suposições a confirmar.
 - `SPEC.md` (raiz do repositório, primeiro desenho do sistema, anterior às decisões de 25/11/2026): seção 1 (dias do altar, pessoas, troca) e seção 3 (culto extra, dados iniciais do ministério do altar).
 - Lista geral das fontes: [[Fontes]].

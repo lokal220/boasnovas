@@ -14,6 +14,7 @@ fontes:
   - "registro-25-11-2026 (Voluts: 'a mesma empresa do My Kids')"
   - "contexto-da-conversa (Decisões de produto: Kids)"
   - "site público do My Kids, appmykids.com.br, lido em 25/11/2026 (resumo guardado no registro)"
+  - "protótipo, versão 5 de 16/12/2026: capa ('o que muda para a igreja', item Kids) e etapas 'kids · família' e 'kids · balcão' (proposta)"
 ---
 
 # My Kids
@@ -72,12 +73,12 @@ Lido em appmykids.com.br em 25/11/2026 e resumido no registro do mesmo dia:
 
 ## O que o protótipo já tem
 
-Segundo o registro de 25/11/2026 (proposta, a confirmar): check-in feito pelos pais no app; código de retirada; alergias que aparecem para a equipe na entrada; duas etiquetas com o mesmo código, uma na criança e outra com o responsável; conferência do código na saída; e registro de cada entrega, que não pode ser apagado. O detalhe tela por tela está em [[Kids no app]].
+Segundo o registro de 25/11/2026 (proposta, a confirmar): check-in feito pelos pais no app; código de retirada; alergias que aparecem para a equipe na entrada; duas etiquetas com o mesmo código, uma na criança e outra com o responsável; conferência do código na saída; e registro de cada entrega, que não pode ser apagado. A versão 5 do protótipo (16/12/2026) continua com isso, nas etapas "kids · família" e "kids · balcão", e cita o My Kids no "como é hoje": "Hoje o Kids usa um app separado, o My Kids, que serviu de inspiração." Na capa, o item Kids diz: "O Kids usa um app separado, o My Kids." O detalhe tela por tela está em [[Kids no app]].
 
 ## Diferenças entre o protótipo e o que veio do My Kids
 
-- **Retirada:** no protótipo, "Só quem tem o código retira". O My Kids confere se quem retira é "um responsável autorizado", e a recomendação pede as duas coisas: o código e a lista. Ver [[Kids]].
-- **Chamar o responsável:** no protótipo, o botão abre o WhatsApp do responsável. No My Kids, o alerta chega no celular dos pais, e a recomendação segue esse caminho.
+- **Retirada:** no protótipo, "Só quem tem o código retira" (etapa "kids · família"). O My Kids confere se quem retira é "um responsável autorizado", e a recomendação pede as duas coisas: o código e a lista. Ver [[Kids]].
+- **Chamar o responsável:** no protótipo, o botão "Chamar responsável" da tela do balcão "Abre o WhatsApp do responsável cadastrado." No My Kids, o alerta chega no celular dos pais, e a recomendação segue esse caminho.
 - **Etiqueta:** o My Kids trata a etiqueta como "opcional". Para o app novo, o contexto da conversa já decidiu a "etiqueta na impressora de etiquetas".
 
 ## O que as fontes não dizem
@@ -108,5 +109,5 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/registro-25-11-2026.md`: seção "Kids: inspiração no My Kids (pedido do Yan, 25/11/2026)" inteira (uso por fora, o que o site do My Kids diz que faz, o que o protótipo já tem, a recomendação para trazer, onde ir além e o cuidado com os dados); seção "Voluts" ("Quem faz", a mesma empresa do My Kids).
 - `docs/_trabalho/contexto-da-conversa.md`: "Decisões de produto", item Kids.
 - Site público do My Kids, appmykids.com.br, lido em 25/11/2026. Só o resumo do registro está no repositório.
-- As diferenças com o protótipo seguem [[Kids]], que cita as telas do protótipo.
+- As diferenças com o protótipo seguem [[Kids]], que cita as telas do protótipo, e foram conferidas na versão 5 (16/12/2026): capa, etapas "kids · família" e "kids · balcão" e o botão "Chamar responsável".
 - Lista geral das fontes: [[Fontes]].

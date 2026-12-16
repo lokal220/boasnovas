@@ -7,7 +7,7 @@ tags:
   - voluntarios
   - escalas
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7, 14, 21 e 43"
@@ -15,7 +15,7 @@ fontes:
   - "proposta do Staff para as escalas, itens 67 e 73"
   - "contexto-da-conversa (Epicentro para quem deseja servir)"
   - "apostila Ekballo 2026-1, p. 27 impressa"
-  - "protótipo (escalas e site)"
+  - "protótipo, versão 5 de 16/12/2026 (Jornada, escalas, mapa dos processos e site)"
 ---
 
 # 06 Epicentro
@@ -50,7 +50,8 @@ A dúvida (registro de 25/11/2026, "Ainda abertas", item 5): no app novo, o Epic
 O que já aconteceu:
 - A pergunta foi explicada ao Yan em 25/11/2026.
 - **Recomendação:** "no lançamento, só avisar e marcar de uma vez quem já serve hoje". Decidir depois se vira trava. Proposta, a confirmar.
-- **Atenção ao protótipo:** ele descreve o Epicentro como o passo que "libera as escalas" ("Quem passou pelo Epicentro, o passo 6 da Jornada, pode servir nas escalas"; no mapa dos processos, o quadro "Fez o Epicentro", com a legenda "pode servir"). Isso corresponde à trava. Se a recomendação for aceita, esse texto muda.
+- **Atenção ao protótipo:** ele descreve o Epicentro como o passo que libera as escalas. Na etapa "jornada bn": "O Epicentro (passo 6) é para quem deseja servir e libera as escalas.", e o "para que serve" da mesma etapa diz que "o Epicentro abre as escalas". No mapa dos processos, o quadro "Epicentro" tem a legenda "libera servir nas escalas", marcado como decisão. Isso corresponde à trava. Se a recomendação for aceita, esses textos mudam.
+- **O que saiu na versão 4:** na versão local de 25/11/2026 (commit c10c959), a etapa "minha escala" também dizia "Quem passou pelo Epicentro, o passo 6 da Jornada, pode servir nas escalas", e o processo das escalas começava no quadro "Fez o Epicentro", com a legenda "pode servir". Desde a versão 4, a etapa "minha escala" e o processo das escalas começam pela disponibilidade que o voluntário marca e não citam o Epicentro. Ver [[Escalas]].
 
 ## O que a proposta do Staff pede sobre os voluntários
 
@@ -74,7 +75,7 @@ O registro de 25/11/2026 resume a estrutura pedida: liderança geral do Staff, l
 - Quem registra no app que a pessoa fez o Epicentro.
 - Se vale igual para todos os ministérios (por exemplo, os voluntários do Kids).
 - As perguntas das escalas que o registro de 25/11/2026 ainda lista como abertas:
-  - a pessoa pode pegar uma vaga aberta sozinha? A proposta do Staff responde: a escala nasce da disponibilidade que cada um marca;
+  - a pessoa pode pegar uma vaga aberta sozinha? A proposta do Staff responde: a escala nasce da disponibilidade que cada um marca. Mas o protótipo também mostra, na etapa "minha escala", o cartão "quero servir mais", com os cultos "onde falta gente" e o botão "Quero servir", e a pergunta segue aberta até o Yan confirmar;
   - pode servir em mais de um ministério? Continua aberta;
   - o lembrete vai pelo app, pelo WhatsApp ou pelos dois? A proposta é primeiro o aviso do app, depois o WhatsApp, com consentimento (proposta, a confirmar).
 - Ver [[Escalas]] e [[Perguntas abertas]].
@@ -98,4 +99,4 @@ O registro de 25/11/2026 resume a estrutura pedida: liderança geral do Staff, l
 - **Contexto da conversa:** `docs/_trabalho/contexto-da-conversa.md`, "Decisões de produto", item Jornada BN.
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 27 impressa (reunião mensal de Líderes, Voluntários e Cooperadores).
 - **Referência visual oficial:** `docs/marca/referencia-visual-boas-novas.html`, galeria ("voluntário em oração").
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`: linha 1003 (Epicentro "libera as escalas"), linha 1007 (roteiro da escala), linha 1330 (mapa dos processos: "Fez o Epicentro"), linhas 1504 a 1512 (seção "sirva" do site) e linhas 1584 a 1586 (texto do botão "Quero servir").
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "jornada bn" (notas e "para que serve": o Epicentro libera as escalas); tela "mapa dos processos" (processos "jornada bn" e "escalas"); etapa "minha escala" (cartão "quero servir mais" e tela "onde falta gente"); etapa "o site" (seção "sirva" e a janela do botão "Quero servir"). O texto antigo da etapa "minha escala" e o quadro "Fez o Epicentro" estão na versão local de 25/11/2026 (commit c10c959) e saíram na versão 4 (commit 6ca5779).

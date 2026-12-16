@@ -13,7 +13,7 @@ fontes:
   - "proposta do Staff para as escalas, 25/11/2026: título, objetivo, itens 1 a 105, resultado esperado e parágrafo final"
   - "registro-25-11-2026 (Decisões do Yan: troca direta e pedido de substituição; Proposta do Staff para as escalas; Voluts)"
   - "contexto-da-conversa (Escalas: respostas do Yan, 25/11)"
-  - "protótipo, etapas 'minha escala' e 'montar a escala' (proposta)"
+  - "protótipo, versões 4 e 5, etapas 'minha escala' e 'montar a escala' (proposta)"
 ---
 
 # Proposta do Staff
@@ -22,7 +22,7 @@ Em 25/11/2026 o Yan recebeu da equipe do Ministério Staff a "PROPOSTA DE MELHOR
 
 ## Os pedidos, por tema
 
-Os números são os itens da proposta. Os 10 blocos são os da própria equipe.
+Os números são os itens da proposta. Os 10 blocos são os da própria equipe, com os nomes resumidos.
 
 **1. Disponibilidade dos voluntários (itens 1 a 9)**
 - um calendário do mês com os cultos e eventos (1);
@@ -119,14 +119,14 @@ Os números são os itens da proposta. Os 10 blocos são os da própria equipe.
 
 ## No protótipo (proposta, a confirmar)
 
-Desde a versão guardada no commit 6ca5779, e mantida na versão 5, as telas de escala partem desta proposta. A etapa "montar a escala" diz: "Base: a proposta de 105 itens do Staff. Isto é a fase 1; a parte inteligente completa vem depois."
+Desde a versão 4, guardada no commit 6ca5779, e mantida na versão 5, publicada em 16/12/2026, as telas de escala partem desta proposta. Na versão 5 elas são as etapas "minha escala" e "montar a escala", da parte "escalas dos voluntários". A etapa "montar a escala" diz: "Base: a proposta de 105 itens do Staff. Isto é a fase 1; a parte inteligente completa vem depois." E, em "como é hoje": "Hoje o Staff monta a escala no Voluts. Esta tela partiu da proposta de 105 pedidos que a equipe do Staff mandou em 25/11."
 - **Quem serve:** "marca no calendário do mês os dias e os turnos em que pode servir e bloqueia as datas em que não pode, até o prazo"; "A escala nunca coloca alguém numa data bloqueada ou que ele não marcou. Esse era um dos problemas da ferramenta de hoje."
 - **As respostas:** "Confirmar presença", "Não consigo dessa vez" e "Pedir substituição", que lista "Quem está habilitado na recepção e marcou esse dia como livre".
 - **O líder:** vê quem marcou a disponibilidade, lembra quem falta, toca em "Sugerir escala", revisa e publica; "Depois de publicada, a escala trava: troca só com aprovação, e toda mudança fica registrada com quem fez."
 - **A troca:** "Troca: antes de a escala ser publicada, é direta; depois de publicada, a liderança aprova." É o meio-termo, que o protótipo já mostra embora o Yan ainda não o tenha confirmado.
 - **A frequência:** "Frequência do mês sem ranking: o painel mostra quem precisa de atenção."
 - **Vaga aberta:** continua o cartão "quero servir mais", com "3 cultos com vaga na recepção neste mês".
-- Os exemplos são da recepção na BN Estoril; os nomes e números são de exemplo. Ver [[Protótipo]] e [[Escalas]].
+- Nas telas de quem serve, os exemplos são da recepção na BN Estoril; na tela do líder, da "escala do altar". Os nomes e números são de exemplo. Ver [[Protótipo]] e [[Escalas]].
 
 ## Onde ela difere do protótipo e das recomendações
 
@@ -195,5 +195,5 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: título, objetivo, os 105 itens (citados pelo número), "Resultado esperado" e o parágrafo final.
 - `docs/_trabalho/registro-25-11-2026.md`: "Decisões do Yan (25/11/2026)" (troca direta, pedido de substituição, substituto da mesma equipe, "Ainda não construir nada"); "Proposta do Staff para as escalas" (o que ela responde ou muda, o meio-termo, os lembretes, a estrutura do Staff, a recomendação de fases e os cuidados); "Voluts" (os itens 86 a 92).
 - `docs/_trabalho/contexto-da-conversa.md`: "Escalas: respostas do Yan (25/11)".
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão do commit 6ca5779 (proposta): etapas "minha escala" e "montar a escala" (linhas 1017-1018); telas de quem serve, da disponibilidade, das vagas e do líder (linhas 1197-1255); raia "escalas" do mapa dos processos (linha 1371); folha "pedir substituição" (linhas 1742-1744). Na versão 5 (commit 7b32031), a tela "montar a escala" diz: "Esta tela partiu da proposta de 105 pedidos que a equipe do Staff mandou em 25/11."
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta), desde a versão 4 (commit 6ca5779) e na versão 5, publicada em 16/12/2026 no mesmo link: etapas "minha escala" e "montar a escala", da parte "escalas dos voluntários" ("como funciona na tela" e, na versão 5, "como é hoje"); telas "minha escala", "disponibilidade", "onde falta gente" (cultos com vaga) e "escala do altar" (a do líder); raia "escalas" da etapa "mapa dos processos"; folha "pedir substituição".
 - Lista geral das fontes: [[Fontes]].

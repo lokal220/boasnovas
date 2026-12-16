@@ -64,7 +64,7 @@ Esta nota junta duas seções seguidas do curso: "As narrativas bíblicas do Nas
 ## Dúvidas da transcrição
 
 - **"se vier a transgredir" (p. 41):** o trecho citado de 2 Samuel fala em castigo se o descendente transgredir. O slide não explica como isso se aplica a Jesus, que o próprio curso diz ser sem pecado (p. 27, 43 e 57).
-- **Isaías 7:14 em três formas:** a p. 19 anuncia a profecia sem trazer o texto; ela aparece na p. 20 (como Mateus 1:23) e na p. 40 (como Isaías 7:14), com palavras um pouco diferentes.
+- **Isaías 7:14 em três lugares:** a p. 19 anuncia a profecia sem trazer o texto; ela aparece na p. 20 (como Mateus 1:23) e na p. 40 (como Isaías 7:14), com palavras um pouco diferentes.
 
 ## Ligações
 

@@ -6,7 +6,7 @@ tags:
   - batismo
   - membresia
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7"
@@ -14,7 +14,7 @@ fontes:
   - "apostila Ekballo 2026-1, p. 18, 20 e 57 impressas"
   - "print 04-agenda-lista (Classe de Batismo - Estoril)"
   - "site atual, textos-pt.txt (perfil e menu)"
-  - "protótipo (moderação e cartão de membro)"
+  - "protótipo, versão 5 de 16/12/2026 (moderação, cartão de membro, cadastro, agenda e site)"
 ---
 
 # 04 Batismo
@@ -88,5 +88,5 @@ O quarto passo da Jornada BN é o Batismo, com a frase "Um novo nascimento". Ao 
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 18 impressa (requisitos do líder), p. 20 impressa (requisitos do anfitrião), p. 57 impressa ("membros da Home Church"). A página do PDF é a impressa + 1.
 - **Print do app atual:** `docs/referencias/app-bnc/04-agenda-lista.jpg` (Classe de Batismo - Estoril).
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt`, chaves `profile.form.labels.baptism` e `navigation.membership.label`.
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`: linha 1003 (roteiro), linha 1079 (cadastro), linhas 1115 a 1121 (cartão "para se tornar membro"), linha 1233 (agenda), linha 1299 (painel), linhas 1314 a 1316 (quadro da moderação), linha 1328 (mapa dos processos), linhas 1486 a 1491 (eventos do site), linha 1722 (mensagem de batismo confirmado).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "jornada bn" (notas da etapa e o cartão "para se tornar membro" da tela "jornada bn"); etapa "entrar no app" (cadastro, passo 4, "sua chegada"); etapa "agenda" (lista "cursos e eventos"); etapa "moderação" (painel, "3 pessoas prontas para o batismo", e tela "Jornada BN" da moderação, com "Confirmar batismo" e a mensagem de batismo confirmado); tela "mapa dos processos" (processo "jornada bn"); etapa "o site" (seção "agenda", "o que vem por aí").
 - **Calendário:** 06/08/2026 foi uma quinta-feira (conferido ao escrever esta nota).

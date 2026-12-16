@@ -6,7 +6,7 @@ tags:
   - reino
   - abundancia
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7, 13, 36 e 49"
@@ -53,4 +53,4 @@ O protótipo mostra o passo 9 só na lista dos 12 passos e no grupo "Do passo 7 
 - **Arte da Jornada BN 2026:** upload `cd5a0a73-image.jpg`, fora do repositório (bloco 09 e cor medida).
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`, p. 7 (passo 9), p. 13 (abundância e propósito), p. 36 (Reino) e p. 49 (Reino de abundância).
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 26 e 27 impressas ("Você sabia?" sobre João 10:10). A página do PDF é a impressa + 1.
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1110 (lista dos passos) e linha 1328 (mapa dos processos).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026: etapa "jornada bn" (lista dos 12 passos) e tela "mapa dos processos" (processo "jornada bn", quadro "Do passo 7 ao 12").

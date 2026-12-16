@@ -11,8 +11,9 @@ atualizado: 2026-12-16
 fontes:
   - "registro-25-11-2026 (Voluts: a ferramenta de escala que o Staff usa hoje, seção inteira)"
   - "registro-25-11-2026 (Proposta do Staff para as escalas: problemas da ferramenta atual)"
-  - "proposta do Staff para as escalas, 25/11/2026, itens 86 a 92 (e 9, 53, 59)"
+  - "proposta do Staff para as escalas, 25/11/2026, itens 86 a 92 (e 21, 22, 42, 53, 59, 75, 76 e 82)"
   - "site público do Voluts, voluts.com.br e voluts.com, lido em 25/11/2026 (resumo guardado no registro)"
+  - "protótipo, versão 5 (16/12/2026): etapas 'minha escala' e 'montar a escala' e a capa 'o que muda para a igreja' (proposta)"
 ---
 
 # Voluts
@@ -72,7 +73,9 @@ Do registro de 25/11/2026 (proposta, a confirmar):
 - "cada marcação é gravada na hora";
 - "toda mudança fica registrada com quem fez".
 
-**No protótipo** (versão do commit 6ca5779, proposta, a confirmar): "A escala nunca coloca alguém numa data bloqueada ou que ele não marcou. Esse era um dos problemas da ferramenta de hoje." e "toda mudança fica registrada com quem fez". Ver [[Proposta do Staff]].
+**No protótipo** (desde a versão 4, do commit 6ca5779, e mantido na versão 5; proposta, a confirmar): na etapa "minha escala", "A escala nunca coloca alguém numa data bloqueada ou que ele não marcou. Esse era um dos problemas da ferramenta de hoje."; na etapa "montar a escala", "toda mudança fica registrada com quem fez". Ver [[Proposta do Staff]].
+
+**O Voluts na versão 5 do protótipo** (16/12/2026), em "como é hoje": "O Staff usa uma ferramenta de fora, o Voluts." (etapa "minha escala" e capa, "o que muda para a igreja") e "Hoje o Staff monta a escala no Voluts." (etapa "montar a escala").
 
 **O que fica fora por enquanto:** "a parte musical (cifras e ensaios). Se o louvor precisar, ela vira um assunto à parte." (registro)
 
@@ -117,6 +120,6 @@ Essas perguntas também estão em [[Perguntas abertas]].
 
 - `docs/_trabalho/registro-25-11-2026.md`: seção "Voluts: a ferramenta de escala que o Staff usa hoje" inteira (quem faz, o que o site afirma, o que não mostra, as três regras, o que fica fora); seção "Proposta do Staff para as escalas" ("Problemas da ferramenta atual", "Lembretes", "Cuidados" e a recomendação de fases); seção "Decisões do Yan" (troca direta).
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: itens 21, 22, 42, 53, 59, 75, 76, 82 e 86 a 92.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão do commit 6ca5779 (proposta): etapas "minha escala" e "montar a escala" (linhas 1017-1018).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta), desde a versão 4 (commit 6ca5779) e na versão 5, publicada em 16/12/2026 no mesmo link: etapas "minha escala" e "montar a escala", da parte "escalas dos voluntários" ("como funciona na tela" e "como é hoje"); capa, "o que muda para a igreja", item Escalas.
 - Site público do Voluts, lido em 25/11/2026. Só o resumo do registro está no repositório.
 - Lista geral das fontes: [[Fontes]].

@@ -18,7 +18,7 @@ fontes:
 
 # Imersão É Tudo Sobre Ele
 
-A Imersão É Tudo Sobre Ele é o curso do passo 2 da Jornada BN, o passo que a arte de 2026 chama de "Tudo sobre Jesus" e a apresentação CULTURA BN chama de "Tudo sobre Ele" (p. 7). O material é um PDF de 149 slides enviado pelo Yan, e o fio de todo ele é que Jesus é o centro de tudo ("cristocentrismo"). A leitura estava em andamento quando esta memória começou; a transcrição completa ficou pronta no fim da tarde de 25/11/2026. Esta nota traz o que identifica o curso e o índice dos módulos; o conteúdo, com as citações e a página de cada slide, está nas dez notas da pasta "Tudo Sobre Ele", listadas logo abaixo.
+A Imersão É Tudo Sobre Ele é o curso do passo 2 da Jornada BN, o passo que a arte de 2026 chama de "Tudo sobre Jesus" e a apresentação CULTURA BN chama de "Tudo sobre Ele" (p. 7). O material é um PDF de 149 slides enviado pelo Yan, e o fio de todo ele é que Jesus é o centro de tudo ("cristocentrismo"). O registro de 25/11/2026 dizia que a leitura tinha parado no meio; a transcrição completa foi guardada no repositório no mesmo dia, 25/11/2026. Esta nota traz o que identifica o curso e o índice dos módulos; o conteúdo, com as citações e a página de cada slide, está nas dez notas da pasta "Tudo Sobre Ele", listadas logo abaixo.
 
 ## Notas do conteúdo
 
@@ -39,13 +39,13 @@ Na ordem do curso (a encarnação tem dois blocos, e a nota dela cobre os dois):
 
 - **Arquivo:** "TUDO_SOBRE_ELE_ATUALIZADO_leve.pdf", com 149 páginas (uma por slide), no formato de tela larga (16:9).
 - **Título gravado no arquivo:** "IMERSÃO É TUDO SOBRE ELE".
-- **Datas e origem:** feito no PowerPoint 2016, criado em 07/10/2025 e alterado pela última vez em 08/01/2026. O nome do arquivo traz "ATUALIZADO". O autor gravado nos dados é o mesmo do PDF da CULTURA BN.
+- **Datas e origem:** feito no PowerPoint 2016, criado em 07/10/2025 e alterado pela última vez em 08/01/2026. O nome do arquivo traz "ATUALIZADO". O autor gravado nos dados é o mesmo do PDF da CULTURA BN. Só esta nota guarda as datas e o autor: o PDF está fora do repositório e não pôde ser conferido de novo em 16/12/2026.
 - **Capa (slide 1):**
-  - "imersão", em letras pequenas e espaçadas, no alto;
+  - "IMERSÃO", em letras pequenas e espaçadas, no alto;
   - no meio, "é tudo" e "sobre Ele", separados por uma linha tracejada;
   - a imagem de Jesus com a coroa de espinhos entre um cordeiro e um leão, com palavras em hebraico (o curso não explica os símbolos);
-  - o símbolo da BN embaixo.
-- **Os slides não citam a Boas Novas Church** nem dão orientações para a igreja local (transcrição, resumo geral e lista de dúvidas). Também não falam da Jornada BN.
+  - o símbolo da BN embaixo (a transcrição o descreve como "um ícone de traços finos em forma de estrela com pontas de seta", que volta nos slides 4, 11 e 18).
+- **Os slides não citam a Boas Novas Church** nem dão orientações para a igreja local (transcrição: resumo geral, lista de dúvidas e observação final da ligação com a igreja). Também não falam da Jornada BN.
 - **A mesma frase no site atual:** "Tudo sobre Ele, nada sobre nós." está na descrição da página inicial. Ver [[Site atual]].
 
 ## Por que é o curso do passo 2
@@ -82,7 +82,7 @@ A transcrição organiza os 149 slides em 20 módulos. As páginas são as do PD
 | 20. Confirmações arqueológicas de lugares mencionados nos evangelhos | 142 a 149 |
 
 - O último slide (p. 149) é um gráfico em inglês da genealogia de Adão a Cristo.
-- A transcrição lista 24 dúvidas (grafias, referências bíblicas a conferir, números que não batem entre si e termos sem explicação). Elas estão nas notas de conteúdo, na seção "Dúvidas da transcrição" de cada uma.
+- A transcrição lista 24 dúvidas (grafias, referências bíblicas a conferir, números que não batem entre si e termos sem explicação). A primeira (os slides não citam a igreja) está nesta nota; as outras estão nas notas de conteúdo, na seção "Dúvidas da transcrição". A parte da queda (p. 11 a 17) não tem dúvida registrada, e a do impacto do nascimento (p. 115 a 130) só aparece dentro da dúvida da p. 95 (a data da p. 117).
 
 ## Ligação com outros cursos
 
@@ -112,4 +112,5 @@ A transcrição organiza os 149 slides em 20 módulos. As páginas são as do PD
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md`, "Onde está cada coisa" (a leitura que tinha parado no meio).
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt`, chave `home.meta.description`.
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 18 impressa (Fundamentos BN é uma imersão) e p. 27 impressa ("cursos e imersões oferecidos pela BN School").
-- **Print do app atual:** `docs/referencias/app-bnc/04-agenda-lista.jpg` (card do Fundamentos BN).
+- **Print do app atual:** `04-agenda-lista.jpg` (card do Fundamentos BN), enviado na conversa e fora do repositório (a pasta `docs/referencias/app-bnc/` não existe em 16/12/2026); a leitura da linha borrada segue o que dizem [[Fundamentos BN]] e [[02 Tudo sobre Jesus]].
+- **Commit `be1ca97`** (25/11/2026): quando a transcrição foi guardada no repositório.

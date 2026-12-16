@@ -10,7 +10,8 @@ status: confirmado
 atualizado: 2026-12-16
 fontes:
   - "arquivos de docs/_trabalho/, docs/marca/, docs/skills/ e seed/ (conferidos em 16/12/2026: nome, tamanho e conteúdo)"
-  - "listas de fontes (frontmatter e seção Fontes) das 63 notas escritas até 25/11/2026"
+  - "listas de fontes (frontmatter e seção Fontes) das notas da memória: as 54 guardadas até 25/11/2026 (commit 6ca5779) e as primeiras de 16/12/2026"
+  - "protótipo, versão 5 de 16/12/2026 (comentário 'De onde vem cada texto'; publicação, ver a nota Protótipo)"
   - "registro-25-11-2026 (Decisões do Yan; Onde está cada coisa)"
   - "contexto-da-conversa (regra de qual fonte vale mais; links)"
   - "histórico do git (commits que guardaram cada arquivo)"
@@ -36,12 +37,12 @@ Esta nota é o índice de tudo o que a memória usa: os arquivos de trabalho em 
 **Quando a regra não resolve:**
 - **Dois materiais da igreja que discordam entre si:** nenhuma regra diz qual vale. Exemplos: os três textos de visão (CULTURA BN, apostila Ekballo e site atual) e o nome do passo 2 ("Tudo sobre Jesus" ou "Tudo sobre Ele"). Ficam em [[Perguntas abertas]].
 - **O visual:** a referência visual oficial manda. O registro diz, sobre o refinamento do site: "a referência visual da igreja manda, e nenhum conteúdo é inventado"; o `SPEC.md` a chama de "Fonte da verdade". A exceção conhecida é o coração verde, em que a referência e o método discordam. Ver [[Identidade visual]].
-- **O protótipo, a proposta do Staff e as recomendações do registro** são sugestões, nunca decisões. Ver [[Protótipo]] e [[Proposta do Staff]].
+- **O protótipo, a proposta do Staff e as recomendações do registro** são sugestões, nunca decisões. Ver [[Protótipo]] e [[Proposta do Staff]]. Exemplo: desde a versão 4, o protótipo mostra o meio-termo da troca de escala (direta antes de publicar, com aprovação depois), mas a decisão registrada é "A troca de escala é direta por enquanto, sem aprovação do líder" (registro de 25/11/2026); falta o Yan confirmar. Ver [[Escalas]].
 - **Transcrição e original:** as transcrições da CULTURA BN e da Imersão foram feitas por leitura automática das imagens dos slides. Quando houver dúvida, conferir no PDF original (proposta, a confirmar). As notas já fizeram isso com a p. 7 da CULTURA BN.
 
 **Discordâncias já resolvidas por essa regra:**
 - "Kelly" e Kelle: vale Kelle, das apostilas. Ver [[Pastores Presidentes]].
-- 2 e 3 visitas: valem 3 visitas seguidas, da apostila (p. 57 impressa). Ver [[Regras das home churches]].
+- 2 e 3 visitas: valem 3 visitas seguidas, da apostila (p. 57 impressa). Desde 16/12/2026, todas as telas de home church do protótipo dizem 3 visitas seguidas (antes diziam 2). Ver [[Regras das home churches]].
 - As visitas do Ministro: o registro resume "o ideal é uma vez por semana"; a apostila diz "pelo menos uma visita por semana". Vale a apostila. Ver [[Ministro]].
 - As 3 faltas: o registro diz "sem justificativa e sem dar retorno ao líder"; a apostila diz "ou". Vale a apostila. Ver [[Regras das home churches]].
 
@@ -57,8 +58,8 @@ Tamanhos conferidos em 16/12/2026.
 | `cultura/cultura-bn-transcricao.json` | a apresentação CULTURA BN lida inteira: texto e descrição visual de cada uma das 56 páginas, e uma parte "organizado" com resumo, Jornada, vocabulário e dúvidas | 172 KB | leitura automática das imagens do PDF ("56 slides lidos", nenhum faltando); o PDF veio por upload na conversa; guardado em 25/11/2026 (commit c10c959) |
 | `ekballo/apostila-ekballo-2026-1.txt` | o texto da apostila "Ekballo: enviados para fora", edição 2026-1 (63 páginas) | 129 KB | tirado do PDF que veio por upload na conversa; a página impressa é a página do PDF menos 1; guardado em 25/11/2026 (commit c10c959) |
 | `tudo-sobre-ele/imersao-tudo-sobre-ele-transcricao.json` | o curso Imersão É Tudo Sobre Ele lido inteiro (149 slides), organizado por módulo, com a página de cada fato | 290 KB | leitura automática das imagens do PDF ("149 slides lidos", nenhum faltando); o PDF foi enviado pelo Yan; guardado em 25/11/2026 (commit be1ca97) |
-| `prototipo/prototipo-boasnovas.html` | o protótipo clicável do app e do site, versão local (1.952 linhas) | 558 KB | feito pela IA; a versão 4 foi guardada em 25/11/2026 (commit 6ca5779) e a versão 5 em 16/12/2026 (commit 7b32031); é proposta |
-| `site-atual/textos-pt.txt` | os textos públicos do site atual, no formato "chave = texto" (1.260 linhas) | 74 KB | o site boasnovaschurch.com, da plataforma InChurch; as fontes não dizem como foi extraído; guardado em 25/11/2026 (commit c10c959). "As entradas Projeto Vida, Joel Pereira, Tribe e Atitude são sobra de outra igreja." |
+| `prototipo/prototipo-boasnovas.html` | o protótipo clicável do app e do site, versão local, que bate com a publicada nos trechos conferidos em 16/12/2026 (1.952 linhas) | 558 KB | feito pela IA; a versão 4 foi guardada em 25/11/2026 (commit 6ca5779, 540 KB) e a versão 5 em 16/12/2026 (commit 7b32031), com dois ajustes no mesmo dia (commits ea9ff7f, as 3 visitas seguidas, e 90cec68, o cadastro em 4 passos); é proposta |
+| `site-atual/textos-pt.txt` | os textos públicos do site atual, no formato "chave = texto" (1.260 linhas) | 74 KB | o site boasnovaschurch.com, da plataforma InChurch; segundo o comentário "De onde vem cada texto" do protótipo, é o "arquivo público de textos (boasnovaschurch.com/assets/s313/i18n/pt.json)"; guardado em 25/11/2026 (commit c10c959). "As entradas Projeto Vida, Joel Pereira, Tribe e Atitude são sobra de outra igreja." |
 | `workflows/wf_bb305543-d07-journal.jsonl` | rodada de perfis e permissões, parada na pausa: desenhos "A: fiel ao mapa", "B: a igreja no domingo" e "C: o que pode dar errado", e o começo dos juízes | 151 KB | rascunho (proposta); ainda escreve "Kelly" |
 | `workflows/wf_2c3ec68f-a5e-journal.jsonl` | rodada de revisão do site ("revisar: telas" e "revisar: identidade"): só o começo | 0,4 KB | rascunho, sem resultado |
 | `workflows/wf_bdc2729b-f86-journal.jsonl` | rodada de leitura da Imersão (slides 1-19 e 20-38): só o começo | 0,4 KB | rascunho; a transcrição completa está em `tudo-sobre-ele/` |
@@ -99,13 +100,13 @@ Ver [[Ekballo]], [[Apresentação Cultura BN]], [[Jornada BN]] e [[Imersão É T
 - **Sites lidos em 25/11/2026** (o que cada empresa afirma, não o que foi testado):
   - voluts.com.br, que redireciona para voluts.com: a ferramenta de escala do Staff. Ver [[Voluts]];
   - appmykids.com.br: o app de Kids usado hoje. Ver [[My Kids]];
-  - github.com/nexu-io/open-design: as skills para refinar o site. Ver [[Open Design]].
-- **Protótipo publicado:** https://claude.ai/artifact/DnQbJ9Lq4iPqTjoezaQFvs (o registro de 25/11/2026 diz "versão 2, já com o site"). Ver [[Protótipo]].
+  - github.com/nexu-io/open-design: as skills para refinar o site; o registro cita o endereço e as skills, mas não diz em que dia o site foi lido. Ver [[Open Design]].
+- **Protótipo publicado:** https://claude.ai/artifact/DnQbJ9Lq4iPqTjoezaQFvs, aberto a qualquer pessoa que tenha o link. A versão publicada é a 5, de 16/12/2026, feita para o Yan apresentar ao pastor: capa de visão geral e 21 telas em 6 partes. Em 25/11/2026 o registro dizia "versão 2, já com o site". Ver [[Protótipo]].
 - **A conversa com o Yan:** chega à memória só pelo contexto da conversa e pelo registro de 25/11/2026.
 
 ## Quanto cada fonte aparece nas notas
 
-Contagem aproximada, feita por busca de palavras na lista de fontes do cabeçalho das 63 notas escritas até 25/11/2026 (uma nota conta uma vez por fonte):
+Contagem aproximada, feita por busca de palavras na lista de fontes do cabeçalho de 63 notas (uma nota conta uma vez por fonte). Não são só as de 25/11/2026: o histórico do git mostra 54 notas guardadas até essa data (commit 6ca5779); as outras 9 seriam das primeiras notas de 16/12/2026 (a confirmar). As notas escritas depois não entram na conta:
 
 | Fonte | Notas |
 |---|---|
@@ -151,4 +152,6 @@ As notas citam fontes que não estão no repositório. Guardar estas evitaria de
 - `docs/_trabalho/contexto-da-conversa.md`: a frase de abertura (qual fonte vale mais) e "Links".
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: o cabeçalho ("Recebida pelo Yan...").
 - `SPEC.md`: seção 6 ("Fonte da verdade"; o símbolo burst).
-- Histórico do git: commits c10c959, 7eb528b, 066cb72, 6f79ee4, 48b8902, be1ca97 e 6ca5779.
+- Histórico do git: commits c10c959, 7eb528b, 066cb72, 6f79ee4, 48b8902, be1ca97 e 6ca5779 (25/11/2026); 7b32031, ea9ff7f e 90cec68 (16/12/2026, versão 5 do protótipo e os dois ajustes).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5: comentário "De onde vem cada texto" (de onde veio o `textos-pt.txt`).
+- [[Protótipo]]: a publicação da versão 5 e quem abre o link (consulta ao artefato em 16/12/2026).

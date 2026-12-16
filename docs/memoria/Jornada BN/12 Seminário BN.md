@@ -6,12 +6,12 @@ tags:
   - seminario
   - biblia
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7"
   - "referência visual oficial (sub-marcas, arte 'seminário · turma 2027', troféu)"
-  - "protótipo (eventos e rodapé do site)"
+  - "protótipo, versão 5 de 16/12/2026 (eventos e rodapé do site)"
 ---
 
 # 12 Seminário BN
@@ -61,4 +61,4 @@ O décimo segundo e último passo da Jornada BN é o "Seminário BN", com a fras
 - **Arte da Jornada BN 2026:** upload `cd5a0a73-image.jpg`, fora do repositório (bloco 12, bandeirinha final, cor medida).
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`, p. 7 (passo 12); tema "jornada" da parte "organizado" (o slide não diz o que vem depois do passo 12).
 - **Referência visual oficial:** `docs/marca/referencia-visual-boas-novas.html`: seção "Marca e tom" (sub-marcas e caixa alta), seção de cores (sub-marca Seminário Teológico, contraste do verde) e galeria ("seminário · turma 2027" e "troféu do seminário").
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1491 (card do site) e linha 1558 (rodapé "também na bn").
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "o site", seção "agenda" ("o que vem por aí", card do Seminário Teológico) e rodapé ("também na bn").

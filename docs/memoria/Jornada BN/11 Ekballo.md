@@ -7,13 +7,13 @@ tags:
   - lideranca
   - home-church
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7 e 14"
   - "apostila Ekballo 2026-1, p. 4, 8, 9, 10, 18, 21, 51 e 59 impressas"
   - "contexto-da-conversa (Ekballo para quem deseja ser líder de célula)"
-  - "protótipo (função de líder de home church)"
+  - "protótipo, versão 5 de 16/12/2026 (função de líder de home church)"
 ---
 
 # 11 Ekballo
@@ -92,4 +92,4 @@ A lista não pede os passos 5 a 10 da Jornada (do Encontro com Deus ao Avance), 
   - p. 51 impressa: o novo líder na multiplicação urgente;
   - p. 59 impressa: parabéns pela conclusão do curso.
 - **Contexto da conversa:** `docs/_trabalho/contexto-da-conversa.md`, "Decisões de produto" (funções ligadas pela moderação; Ekballo).
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1003 (Ekballo "libera a função") e linha 1006 (função de líder de home church).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "jornada bn" (o Ekballo "libera a função de líder de home church") e etapa "líder de home church" (a função ligada pela moderação).

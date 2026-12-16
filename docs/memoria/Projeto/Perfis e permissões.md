@@ -13,7 +13,7 @@ atualizado: 2026-12-16
 fontes:
   - "contexto-da-conversa (Decisões de produto; Escalas: respostas do Yan)"
   - "registro-25-11-2026 (Decisões do Yan; Hierarquia da rede; Ministérios; Ainda abertas; Kids: cuidado com os dados)"
-  - "protótipo publicado, versão 4 (perfis, funções, área sem acesso e telas da moderação)"
+  - "protótipo publicado, versão 5 de 16/12/2026 (perfis, funções, área sem acesso, telas da moderação e capa)"
   - "workflows/wf_bb305543-d07-journal.jsonl (três desenhos de perfis, rodada parada)"
   - "SPEC.md (seções 1 e 5: o primeiro desenho)"
   - "skill metodo-lokal (Segredo e dado pessoal)"
@@ -44,7 +44,7 @@ Ver [[Moderação do app]], [[Pastores Presidentes]] e [[Decisões]].
 
 ## Os perfis no protótipo (proposta, a confirmar)
 
-O protótipo tem sete perfis de exemplo e seis funções (linhas 959-975). A "área" de cada função é um exemplo.
+O protótipo tem sete perfis de exemplo, no painel "ver o app como", e seis funções, na tela "Pessoas e funções" da moderação. A "área" de cada função é um exemplo. Na versão 5, o perfil da moderação se chama "pastores (moderação)".
 
 | Perfil | Nível | Função ligada | O que abre a mais |
 |---|---|---|---|
@@ -55,32 +55,34 @@ O protótipo tem sete perfis de exemplo e seis funções (linhas 959-975). A "á
 | Equipe do kids | conta comum | Equipe do kids · "Balcão de entrada" | o balcão de entrada e retirada das crianças |
 | Intercessão | conta comum | Intercessão · "Pedidos de oração" | a fila dos pedidos de oração |
 | (sem perfil próprio) | conta comum | Comunicação · "Agenda e palavras" | aponta para a mesma agenda que todos veem; o protótipo não tem tela própria para editar |
-| Moderação | moderação | Moderador · "Tudo do app" | o painel no computador e todas as áreas acima |
+| Pastores (moderação) | moderação | Moderador · "Tudo do app" | o painel no computador e todas as áreas acima |
 
 Como o protótipo decide:
-- A pessoa abre uma área se tem a função dela **ou** se é moderador (linha 1044).
-- Sem a função, aparece: "esta área é de quem tem a função '...'" e "A moderação liga as funções em qualquer conta. O login continua o mesmo." (linha 1050)
-- No perfil, a conta aparece como "nível moderador" ou "conta comum", e as funções vêm em "suas funções", "ligadas pela moderação" (linhas 1330-1331).
+- A pessoa abre uma área se tem a função dela **ou** se é moderador (regra que vale para todas as telas do protótipo).
+- Sem a função, aparece: "esta área é de quem tem a função '...'" e "A moderação liga as funções em qualquer conta. O login continua o mesmo." (área sem acesso)
+- No perfil, a conta aparece como "nível moderador" ou "conta comum", e as funções vêm em "suas funções", "ligadas pela moderação" (tela "Mais").
+
+Na capa da versão 5, "quem é quem no app" resume quatro papéis: "Visitante" ("Sem conta. Vê o site, os horários dos cultos e acha uma home church."), "Membro", "Funções" ("Uma conta comum ganha uma função ligada pelos pastores") e "Pastores (moderação)" ("Os pastores presidentes e quem eles autorizarem, como um secretário. Ligam e desligam funções e acompanham tudo pelo computador.").
 
 ## Quem liga o quê (protótipo, proposta)
 
-- **A moderação liga e desliga funções** em qualquer conta, na tela "Pessoas e funções". Ao ligar, o aviso diz: "Já vale no próximo acesso de [nome]." (linhas 1345-1353 e 1771)
-- **O nível moderador:** "Só os pastores presidentes dão o nível moderador." (linha 1352)
-- **A trava dos pastores:** "Ninguém tira a moderação dos pastores presidentes, e o app nunca fica sem moderador." (linha 1028)
-- **O registro:** "Toda mudança fica no registro de acessos." A tela do registro avisa: "Nada aqui pode ser apagado." (linhas 1353 e 1364)
-- **Pedidos de função:** o painel da moderação mostra "3 pedidos de função" de "Líderes pedindo acesso à área deles" (linha 1340).
-- **A Jornada abre portas:** o Epicentro (passo 6) "libera as escalas"; o Ekballo (passo 11) "libera a função de líder de home church"; e no Batismo (passo 4) "A moderação confirma: membro é decisão da liderança, não do relógio." (linha 1013). Ver [[Jornada BN]].
-- **O líder de home church:** a função é "ligada pela moderação para quem passou pelo Ekballo, o passo 11 da Jornada." (linha 1016). Ver [[Líder de Home Church]] e [[11 Ekballo]].
-- **Anfitriões:** "Os anfitriões também veem a lista de presença da casa deles." (linha 1191). Ver [[Anfitrião]].
+- **A moderação liga e desliga funções** em qualquer conta, na tela "Pessoas e funções". Ao ligar, o aviso diz: "Já vale no próximo acesso de [nome]."
+- **O nível moderador:** "Só os pastores presidentes dão o nível moderador." (tela "Pessoas e funções")
+- **A trava dos pastores:** "Ninguém tira a moderação dos pastores presidentes, e o app nunca fica sem moderador." (etapa "funções e acessos")
+- **O registro:** "Toda mudança fica no registro de acessos." A tela "registro de acessos" avisa: "Nada aqui pode ser apagado."
+- **Pedidos de função:** o painel da moderação mostra "3 pedidos de função" de "Líderes pedindo acesso à área deles".
+- **A Jornada abre portas:** o Epicentro (passo 6) "libera as escalas"; o Ekballo (passo 11) "libera a função de líder de home church"; e no Batismo (passo 4) "A moderação confirma: membro é decisão da liderança, não do relógio." (etapa "jornada bn"). Ver [[Jornada BN]].
+- **O líder de home church:** a função é "ligada pela moderação para quem passou pelo Ekballo, o passo 11 da Jornada." (etapa "líder de home church"). Ver [[Líder de Home Church]] e [[11 Ekballo]].
+- **Anfitriões:** "Os anfitriões também veem a lista de presença da casa deles." (tela em que o líder edita a home church). Ver [[Anfitrião]].
 
 ## Quem vê cada dado
 
 | Dado | Regra | De onde, e status |
 |---|---|---|
 | Escalas | "quem está no Staff vê as escalas do Staff"; nada aberto sem login | decidido (contexto e registro) |
-| Endereço da home church | "No mapa aparece só a região"; o endereço completo aparece para quem o líder aprovou; "A moderação vê o ponto exato; as pessoas veem só a região." | protótipo, linhas 1014, 1192 e 1362 (proposta) |
-| Participantes da home church | a lista mostra "o primeiro nome de cada participante" | protótipo, linha 1167 (proposta) |
-| Pedidos de oração | "Só a equipe de intercessão e os pastores leem."; "Telefone e e-mail de quem pediu nunca aparecem aqui."; o pedido pode ir sem nome | protótipo, linhas 1313 e 1319 (proposta) |
+| Endereço da home church | "No mapa aparece só a região"; o endereço completo aparece para quem o líder aprovou; "A moderação vê o ponto exato; as pessoas veem só a região." | protótipo: etapa "achar uma home church", tela de editar a home church e tela "Home churches" da moderação (proposta) |
+| Participantes da home church | a lista mostra "o primeiro nome de cada participante" | protótipo: tela "minha home church" (proposta) |
+| Pedidos de oração | "Só a equipe de intercessão e os pastores leem."; "Telefone e e-mail de quem pediu nunca aparecem aqui."; o pedido pode ir sem nome | protótipo: tela "pedidos de oração" e fila da intercessão (proposta) |
 | Dados das crianças | "dado de criança só aparece para a equipe do kids em serviço naquele culto"; "os pais veem só os próprios filhos"; "toda consulta e toda mudança ficam registradas"; "nada de dado de criança em log, em endereço de página ou em print" | registro de 25/11/2026 (recomendação) |
 | Gênero de quem serve | pedido para equilibrar homens e mulheres, "visível só para a liderança" | registro de 25/11/2026 (proposta) |
 | Dados pessoais em geral | "dados pessoais só para quem precisa (LGPD)" | registro de 25/11/2026 (proposta) |
@@ -90,7 +92,7 @@ E a regra do método para qualquer dado pessoal: "Dado pessoal fica fora de log,
 ## O servidor decide pelo login
 
 - **A decisão:** "o servidor decide o que cada um vê pelo login" (contexto da conversa). A ideia vem da VAI DE LOKAL. Ver [[VAI DE LOKAL - mapa por perfil]].
-- **No protótipo:** a função ligada "Já vale no próximo acesso" da pessoa (linha 1771).
+- **No protótipo:** a função ligada "Já vale no próximo acesso" da pessoa (aviso ao ligar uma função na tela "Pessoas e funções").
 - **Nos rascunhos** (proposta, a confirmar), o que isso quer dizer na prática:
   - "O pedaço vem sempre do login. A cada pedido, o servidor vê quem está logado e busca no banco os pedaços daquela conta [...]. Nada disso fica guardado na sessão: tirar alguém de uma equipe vale já no pedido seguinte."
   - "A tela nunca diz 'sou líder'." Ela pode pedir para ver um pedaço, mas o servidor confere se ele é daquela conta.
@@ -139,13 +141,14 @@ E a regra do método para qualquer dado pessoal: "Dado pessoal fica fora de log,
 
 ## Pontos de atenção
 
-1. **A moderação vê tudo?** No protótipo, quem tem a moderação abre todas as áreas (linha 1044). Mas o próprio protótipo diz que só a intercessão e os pastores leem os pedidos de oração, e a recomendação do Kids limita os dados das crianças à equipe em serviço. Se o secretário receber a moderação inteira, leria os dois. Ver [[Moderação do app]].
+1. **A moderação vê tudo?** No protótipo, quem tem a moderação abre todas as áreas. Na versão 5, a capa diz que a moderação são "Os pastores presidentes e quem eles autorizarem, como um secretário." Mas o próprio protótipo diz que só a intercessão e os pastores leem os pedidos de oração, e a recomendação do Kids limita os dados das crianças à equipe em serviço. Se o secretário receber a moderação inteira, leria os dois. Ver [[Moderação do app]].
 2. **Quem liga a função de quem lidera escala.** A decisão diz que a moderação liga "líder de escala". As respostas de 25/11/2026 dizem que o líder do ministério coloca as pessoas na equipe. Os rascunhos sugerem dividir: a moderação liga os poderes grandes, e o líder do ministério cuida da equipe dele (proposta, a confirmar). Ver [[Líder de ministério]].
 3. **O nome.** "Líder de escala" na lista de funções; "líder do ministério" nas respostas do Yan e no subtítulo da etapa do protótipo.
 4. **Só o Ekballo basta?** No protótipo, a função de líder de home church é ligada para quem passou pelo Ekballo. O registro de 25/11/2026 lista mais requisitos: "ser nascido de novo e batizado, com bom testemunho"; "ser membro há pelo menos 6 meses"; "ser indicado por um líder de home church"; e ter feito a imersão Fundamentos BN e o curso Ekballo.
 5. **O Epicentro trava ou só avisa?** O protótipo diz que ele "libera as escalas". A recomendação é só avisar no lançamento (registro de 25/11/2026). Ver [[06 Epicentro]].
-6. **Uma conta por pastor.** No computador, a moderação aparece como uma conta só, "Moderação", com a legenda "pastores presidentes" (linha 1337). Os rascunhos seguem a regra de que cada pessoa tem o próprio login: no caso do casal que lidera junto, "Duas contas [...] login próprio (ninguém divide login, como na VAI DE LOKAL)" (desenho A). Uma conta para cada pastor é proposta, a confirmar.
+6. **Uma conta por pastor.** No computador, a moderação aparece como uma conta só, "Moderação", com a legenda "pastores presidentes" (moldura da moderação). Os rascunhos seguem a regra de que cada pessoa tem o próprio login: no caso do casal que lidera junto, "Duas contas [...] login próprio (ninguém divide login, como na VAI DE LOKAL)" (desenho A). Uma conta para cada pastor é proposta, a confirmar.
 7. **Quem ainda não tem lugar:** Discipulador, Ministro, a Coordenação de Home Churches, o Secretário de Home Church e a Comunicação, que não tem tela própria. Ver [[Coordenação de Home Churches]] e [[Secretário de Home Church]].
+8. **Visitante com ou sem conta.** Na capa da versão 5, o "Visitante" está "Sem conta". Mas no cadastro quem escolhe "É minha primeira vez" ganha conta e "começa como visitante", e a tela "Pessoas e funções" mostra contas na etapa "visitante". A apostila Ekballo também trata visitante como uma situação dentro do app: "alterar no app de Visitantes para Participantes" (p. 57 impressa). Falta dizer se visitante é quem não tem conta ou uma etapa da conta (proposta, a confirmar).
 
 ## Aberto
 
@@ -157,6 +160,7 @@ E a regra do método para qualquer dado pessoal: "Dado pessoal fica fora de log,
 6. Pergunta 3 das escalas: existe quem só ajuda, marcando presença sem montar a escala? Resposta do Yan: "não sei ainda".
 7. Como entram no app os níveis da rede acima do Líder de Home Church e a Coordenação.
 8. O que a função Comunicação faz de fato.
+9. Se "visitante" é quem ainda não tem conta ou uma etapa da conta, como na apostila Ekballo.
 
 Essas perguntas também estão em [[Perguntas abertas]].
 
@@ -177,14 +181,13 @@ Essas perguntas também estão em [[Perguntas abertas]].
 
 - `docs/_trabalho/contexto-da-conversa.md`: "Decisões de produto" (login, níveis, funções, pastores presidentes, VAI DE LOKAL); "Escalas: respostas do Yan (25/11)".
 - `docs/_trabalho/registro-25-11-2026.md`: "Decisões do Yan" (Pra. Kelle; Pastores de Rede só na rede); "Hierarquia da rede" (requisitos do líder); "Ministérios (escalas)" (moderação, líder, quem serve); "Ainda abertas" (pergunta 3, secretário, Epicentro); "Proposta do Staff" (gênero, LGPD); "Kids" (cuidado com os dados).
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta):
-  - linhas 959-975: perfis e funções;
-  - linha 1044: quem abre cada área; linha 1050: área sem acesso;
-  - linhas 1013, 1016 e 1028: etapas da Jornada, do líder de home church e dos acessos;
-  - linhas 1167, 1191, 1192, 1313, 1319 e 1362: quem vê cada dado;
-  - linhas 1330-1331: perfil e funções no "Mais";
-  - linhas 1337-1353 e 1364: painel, pessoas e funções, registro de acessos;
-  - linha 1771: "Já vale no próximo acesso".
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 (proposta):
+  - painel "ver o app como" e capa ("quem é quem no app"): perfis de exemplo;
+  - regra de quem abre cada área e a tela de área sem acesso;
+  - etapas "jornada bn", "líder de home church" e "funções e acessos";
+  - quem vê cada dado: etapa "achar uma home church", telas "minha home church", editar a home church, "pedidos de oração", fila da intercessão e "Home churches" da moderação;
+  - tela "Mais": perfil e funções;
+  - moldura da moderação, painel, "Pessoas e funções" (com o aviso "Já vale no próximo acesso") e "registro de acessos".
 - `docs/_trabalho/workflows/wf_bb305543-d07-journal.jsonl`: desenhos A, B e C (resumo, papéis, regras de escopo, quadro, privacidade e conflitos); os juízes sem resultado.
 - `SPEC.md`: seção 1 (pessoas) e seção 5 (segurança).
 - `.claude/skills/metodo-lokal/SKILL.md`: seção "Segredo e dado pessoal".

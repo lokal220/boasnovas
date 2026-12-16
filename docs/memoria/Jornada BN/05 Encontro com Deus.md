@@ -7,14 +7,14 @@ tags:
   - eventos
   - inscricoes
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7"
   - "prints 04-agenda-lista e 05-agenda-destaque (app atual)"
   - "referência visual oficial (destaques e reels do Instagram)"
   - "contexto-da-conversa (eventos pagos)"
-  - "protótipo (agenda, eventos pagos e site)"
+  - "protótipo, versão 5 de 16/12/2026 (home, avisos, agenda, eventos pagos e site)"
 ---
 
 # 05 Encontro com Deus
@@ -74,5 +74,5 @@ O quinto passo da Jornada BN é o Encontro com Deus, com a frase "Tenha um encon
 - **Prints do app atual:** `docs/referencias/app-bnc/05-agenda-destaque.jpg` (destaque do Encontro) e `04-agenda-lista.jpg` (card "ENCONTRO COM DEUS - 12/2026").
 - **Referência visual oficial:** `docs/marca/referencia-visual-boas-novas.html`, seção "Marca e tom" (destaques do perfil) e galeria (reel "encontro com Deus").
 - **Contexto da conversa:** `docs/_trabalho/contexto-da-conversa.md`, "Decisões de produto" (eventos pagos).
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`: linha 1101 (destaque na home), linha 1104 (aviso), linha 1012 (roteiro de eventos pagos, com o valor de exemplo), linhas 1233 e 1235 (agenda), linhas 1486 a 1488 (card do site).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "home" (destaque na tela "home" e o aviso na tela "avisos", aberta pelo sino); etapa "eventos pagos" (notas da etapa, com o valor de exemplo); etapa "agenda" (destaque e lista "cursos e eventos"); etapa "o site" (seção "agenda", card do Encontro com Deus).
 - **Calendário:** 04/12/2026 é sexta-feira e 06/12/2026 é domingo (conferido ao escrever esta nota).

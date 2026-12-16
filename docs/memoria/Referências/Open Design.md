@@ -13,12 +13,12 @@ fontes:
   - "docs/skills/brand-extract.SKILL.md e docs/skills/frontend-design.SKILL.md (cópias das duas skills já usadas)"
   - "workflows/wf_2c3ec68f-a5e-journal.jsonl (rodada de revisão do site, parada)"
   - "skill metodo-lokal: SKILL.md (orçamento de uso; ciclo de cada entrega) e references/tela-e-identidade.md, seção 3"
-  - "orientação repassada nesta sessão, 16/12/2026: refinamento pausado"
+  - "orientação repassada na sessão de 16/12/2026 que escreveu esta nota, fora dos arquivos de trabalho: refinamento pausado (a confirmar)"
 ---
 
 # Open Design
 
-O open-design (github.com/nexu-io/open-design) é um conjunto de skills de design, isto é, de instruções prontas que a IA segue para desenhar telas. Em 25/11/2026 o Yan decidiu: "Para refinar o site, usar as skills do open-design". Duas já tinham sido usadas, a brand-extract e a frontend-design, e o registro do mesmo dia recomendou mais quatro, numa ordem, sempre dentro da referência visual da igreja. Em 16/12/2026 o refinamento está pausado: só volta se o Yan pedir, porque ele quer manter o site simples. Por isso esta nota está como aberta.
+O open-design (github.com/nexu-io/open-design) é um conjunto de skills de design, isto é, de instruções prontas que a IA segue para desenhar telas. Em 25/11/2026 o Yan decidiu: "Para refinar o site, usar as skills do open-design". Duas já tinham sido usadas, a brand-extract e a frontend-design, e o registro do mesmo dia recomendou mais quatro, numa ordem, sempre dentro da referência visual da igreja. Em 16/12/2026 o refinamento está pausado: só volta se o Yan pedir, porque ele quer manter o site simples (a confirmar: a orientação não está escrita em nenhum arquivo do repositório). Por isso esta nota está como aberta.
 
 ## A decisão (25/11/2026)
 
@@ -45,7 +45,7 @@ Essas quatro não estão copiadas no repositório; só as duas já usadas estão
 
 ## A situação hoje: pausado
 
-- **Pausado em 16/12/2026:** o refinamento só volta se o Yan pedir; ele quer manter o site simples. Esta orientação foi repassada nesta sessão e não está escrita nos arquivos de trabalho.
+- **Pausado em 16/12/2026:** o refinamento só volta se o Yan pedir; ele quer manter o site simples. Esta orientação foi repassada na sessão que escreveu esta nota e não está escrita nos arquivos de trabalho (a confirmar com o Yan).
 - **A rodada de revisão do site** parou na pausa de 25/11/2026. O registro lista, entre "os resultados parciais das rodadas paradas na pausa", a "revisão do site". O diário dela (`wf_2c3ec68f-a5e-journal.jsonl`) só mostra duas etapas começadas, "revisar: telas" e "revisar: identidade", sem nenhum resultado.
 - **O que isso conversa com o método do Yan:**
   - "Workflow ou vários agentes só se ele pedir, porque o limite semanal é dividido com outras tarefas." (SKILL.md, "Orçamento de uso")
@@ -77,5 +77,5 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/workflows/wf_2c3ec68f-a5e-journal.jsonl`: etapas "revisar: telas" e "revisar: identidade", sem resultado.
 - `.claude/skills/metodo-lokal/SKILL.md`: "Orçamento de uso" e "O ciclo de cada entrega", passo 3.
 - `.claude/skills/metodo-lokal/references/tela-e-identidade.md`: seção 3, "Mudar só o que foi pedido".
-- Orientação repassada nesta sessão (16/12/2026): o refinamento está pausado e só volta se o Yan pedir.
+- Orientação repassada na sessão de 16/12/2026 que escreveu esta nota, sem registro nos arquivos de trabalho: o refinamento está pausado e só volta se o Yan pedir (a confirmar).
 - Lista geral das fontes: [[Fontes]].

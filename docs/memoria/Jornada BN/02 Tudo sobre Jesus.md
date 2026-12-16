@@ -65,7 +65,7 @@ O segundo passo da Jornada BN é "Tudo sobre Jesus", com a frase "Conheça profu
 - [[Jornada BN]]: os 12 passos; o anterior é [[01 Home Church]] e o próximo é [[03 Cultura BN]].
 - [[Imersão É Tudo Sobre Ele]]: o curso deste passo.
 - [[Fundamentos BN]] e [[BN School]]: a imersão que a apostila liga à Jornada.
-- [[Doutrina]]: o que a igreja ensina sobre a graça e o Reino, enquanto o curso não é lido.
+- [[Doutrina]]: o que a igreja ensina sobre a graça e o Reino.
 - [[Vocabulário BN]]: "Tudo sobre Ele" e outros nomes próprios da igreja.
 - [[Site atual]]: a frase "Tudo sobre Ele, nada sobre nós".
 
@@ -79,4 +79,4 @@ O segundo passo da Jornada BN é "Tudo sobre Jesus", com a frase "Conheça profu
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 18 impressa (Fundamentos BN na Jornada).
 - **Print do app atual:** `docs/referencias/app-bnc/04-agenda-lista.jpg` (card do Fundamentos BN, com a linha borrada).
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md`, "Onde está cada coisa" (a leitura do curso que tinha parado no meio).
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1110 (nome "Tudo sobre Jesus"), linha 1314 (quadro da moderação) e linha 1328 (mapa dos processos).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "jornada bn" (lista dos 12 passos, com o nome "Tudo sobre Jesus"); tela "Jornada BN" da moderação, no menu do painel da etapa "moderação" (coluna "Começando · passos 1 a 3"); tela "mapa dos processos" (processo "jornada bn").

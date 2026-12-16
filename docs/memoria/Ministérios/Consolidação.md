@@ -7,13 +7,13 @@ tags:
   - visitantes
   - home-church
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "registro-25-11-2026 (Ministérios e Kids)"
   - "apostila Ekballo 2026-1, anexo I, p. 61 impressa"
   - "apostila Ekballo 2026-1, p. 33, 49 e 57 impressas"
   - "site atual, textos-pt.txt (detalhe da célula)"
-  - "protótipo, seção sirva do site e cadastro"
+  - "protótipo publicado, versão 5 de 16/12/2026 (seção sirva do site e cadastro)"
 ---
 
 # Consolidação
@@ -57,7 +57,7 @@ Os dois trechos combinam com o trabalho da Consolidação, mas a apostila não o
 - **Na home church:** o visitante vira participante depois de 3 visitas seguidas (p. 57 impressa). Essa regra substituiu as 2 visitas combinadas antes (registro de 25/11/2026).
 - **No site atual:** a página de detalhe de cada célula tem os botões "Quero participar" e "Quero visitar". O formulário do "Quero visitar" envia por e-mail os dados da pessoa ("Nome, E-mail e celular") "com um pedido de contato". O texto não mostra para quem vai o e-mail, e esse caminho não passa pela Consolidação. Ver [[Site atual]].
 - **No protótipo** (proposta, a confirmar):
-  - quem cria a conta e escolhe "É minha primeira vez" começa como visitante;
+  - quem cria a conta e escolhe "É minha primeira vez" começa como visitante (é o 4º passo do cadastro, como a pessoa chegou na igreja);
   - no site, "Planeje sua visita" pede nome e WhatsApp e responde "te esperamos";
   - nos dois casos, o protótipo não diz quem recebe o aviso, e não há tela da Consolidação.
 - **No My Kids** (site dele, lido em 25/11/2026): ele "Manda boas-vindas ao visitante pelo WhatsApp". A recomendação é trazer isso para o app novo "com consentimento, seguindo as regras de mensagem automática do método" (proposta, a confirmar). Ver [[My Kids]].
@@ -111,6 +111,6 @@ Essas perguntas também estão em [[Perguntas abertas]].
   - p. 49 impressa: "Consolidação gera estabilidade";
   - p. 33 impressa: o novo convertido inserido na vida da igreja.
 - `docs/_trabalho/site-atual/textos-pt.txt`: chaves `cell-details.participate`, `cell-details.visit-btn` e `cell-details.modal.text1` a `text3` (linhas 963 e 971-974).
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: seção "sirva" do site (linha 1505, a única com "Consolidação"); cadastro "É minha primeira vez" (linha 1079); "Planeje sua visita" (linhas 1564-1577).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): seção "sirva" do site, na etapa "o site" (o único lugar com "Consolidação"); o 4º passo do cadastro, "É minha primeira vez", na etapa "entrar no app"; a folha "Planeje sua visita" do site.
 - `.claude/skills/metodo-lokal/SKILL.md`: seção "Mensagem automática".
 - Lista geral das fontes: [[Fontes]].

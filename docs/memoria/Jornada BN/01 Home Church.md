@@ -7,13 +7,13 @@ tags:
   - membresia
   - visitantes
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 6 e 7"
   - "apostila Ekballo 2026-1, p. 9, 11, 12, 15, 25, 57 e 61 impressas"
   - "registro-25-11-2026 e contexto-da-conversa"
-  - "protótipo (roteiro e fluxos)"
+  - "protótipo, versão 5 de 16/12/2026 (etapas de home church e mapa dos processos)"
 ---
 
 # 01 Home Church
@@ -62,7 +62,8 @@ A arte e a CULTURA BN não explicam a frase. Os trechos abaixo, da apostila Ekba
 ## No protótipo (proposta, a confirmar)
 
 - Qualquer pessoa acha a home church mais perto pela localização; o mapa mostra só a região, porque a reunião acontece na casa de alguém; quem é novo pede para participar e o líder aprova.
-- O protótipo publicado ainda usa a regra antiga de 2 visitas: "Nas 2 primeiras visitas, a presença vai para o líder confirmar" e "Depois de 2 visitas, o 'Estou aqui' é direto". Precisa ser atualizado para as 3 visitas seguidas.
+- **3 visitas seguidas:** desde os ajustes de 16/12/2026 à versão 5, todas as telas de home church usam a regra da apostila: "Nas 3 primeiras visitas, a presença vai para o líder confirmar." e "Depois de 3 visitas seguidas, a pessoa vira participante (regra da apostila Ekballo) e o “Estou aqui” fica direto, sem esperar o líder." Quando o líder aprova um pedido, a mensagem diz: "Depois de 3 visitas seguidas, vira participante da HC Buritis." Até a versão 4, o protótipo ainda usava a regra antiga de 2 visitas ("Nas 2 primeiras visitas, a presença vai para o líder confirmar").
+- No mapa dos processos, o processo "home church" termina em "1ª a 3ª visitas" ("o líder confirma a presença") e "Check-in direto", com a legenda "a partir da 3ª visita". As outras telas dizem que o check-in fica direto depois de 3 visitas seguidas; a legenda do mapa pode ser lida como se ele já valesse na 3ª visita (a confirmar).
 - No mapa dos processos, a linha da Jornada começa pelo quadro "Home Church", com a legenda "passo 1".
 - Ver [[Protótipo]].
 
@@ -98,4 +99,4 @@ A arte e a CULTURA BN não explicam a frase. Os trechos abaixo, da apostila Ekba
   - p. 61 impressa: contatos enviados pela Consolidação.
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md` (3 visitas no lugar de 2; Consolidação; "participante").
 - **Contexto da conversa:** `docs/_trabalho/contexto-da-conversa.md`, "Decisões de produto", item Home church.
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linhas 1004 e 1005 (roteiro: achar e participar, com a regra antiga de 2 visitas) e linhas 1327 a 1329 (mapa dos processos).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 com os ajustes do mesmo dia (proposta): etapas "achar uma home church" e "participar e marcar presença", da parte "home churches" (3 visitas seguidas); etapa "líder de home church" (mensagem ao aprovar um pedido); tela "mapa dos processos" (processos "jornada bn" e "home church"). A regra antiga de 2 visitas está na versão 4 (commit 6ca5779).

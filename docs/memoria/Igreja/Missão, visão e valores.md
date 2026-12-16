@@ -7,7 +7,7 @@ tags:
   - valores
   - cultura-bn
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apresentação CULTURA BN, p. 2, 3, 4, 8 e 15 a 27"
   - "apostila Ekballo 2026-1, p. 9 e 10 impressas"
@@ -50,7 +50,7 @@ Cada fonte traz um texto diferente:
 - Os três textos não se contradizem, mas não são iguais, e nenhuma fonte diz qual é o oficial.
 - Pela regra desta memória, as apostilas valem mais do que o que o Yan escreveu de memória. Aqui, porém, as três fontes são da própria igreja, então a regra não resolve.
 - Datas: a apostila é a edição 2026-1; a apresentação CULTURA BN foi gerada em 10/10/2025 (dado interno do arquivo PDF, não aparece nos slides); o texto do site atual não tem data.
-- O protótipo usa a visão da CULTURA BN no "quem somos" do site (proposta, a confirmar).
+- O "quem somos" do site no protótipo mostra o parágrafo do site atual ("Nossa visão é mover...") e, logo depois, o bloco "visão" da CULTURA BN. Falta decidir qual das duas fica (proposta, a confirmar; ver [[Perguntas abertas]]).
 - Ver [[Perguntas abertas]].
 
 ## Estratégia: ganhar, discipular, servir, reinar

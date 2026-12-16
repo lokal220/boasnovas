@@ -7,7 +7,7 @@ tags:
   - reuniao
   - igreja-em-celulas
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, cap. 1, p. 3-20 impressas"
   - "apostila Ekballo 2026-1, cap. 2, p. 25-31 impressas"
@@ -138,7 +138,7 @@ A reunião dura cerca de 2 horas, contando o lanche (p. 25 e 31 impressas). Cada
 ## No app novo
 
 - **Decidido** (contexto da conversa): uma home church por líder; o endereço vira um pino no mapa; qualquer pessoa pode pedir para participar, e o líder aprova; depois de 3 visitas seguidas a pessoa vira participante; a home church pode ter Líder e Anfitrião.
-- **No protótipo** (proposta, a confirmar): o mapa mostra só a região, e o endereço completo aparece depois que o líder aprova; a presença é marcada com "Estou aqui". O protótipo ainda usa 2 visitas e precisa passar para 3 (ver [[Regras das home churches]]).
+- **No protótipo** (proposta, a confirmar): o mapa mostra só a região, e o endereço completo aparece depois que o líder aprova; a presença é marcada com "Estou aqui". Até a versão 4, o protótipo usava 2 visitas; desde 16/12/2026, com a versão 5 e um ajuste do mesmo dia, todas as telas de home church usam 3 visitas seguidas (ver [[Regras das home churches]]).
 - Detalhes em [[Home churches no app]].
 
 ## Ligações
@@ -176,6 +176,6 @@ A reunião dura cerca de 2 horas, contando o lanche (p. 25 e 31 impressas). Cada
 - `docs/_trabalho/cultura/cultura-bn-transcricao.json` (PDF CULTURA BN): p. 2 (missão), p. 3 (visão), p. 6 ("como fazemos isso?"), p. 7 (Jornada BN), p. 14 (chamado).
 - `docs/_trabalho/registro-25-11-2026.md`: Consolidação como "quem recebe as pessoas no altar"; regra das 3 visitas.
 - `docs/_trabalho/contexto-da-conversa.md`: decisões de produto sobre home church.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: fluxos de home church (linhas 1004-1006).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026, com os ajustes do mesmo dia (proposta): etapas "achar uma home church", "participar e marcar presença" e "líder de home church", da parte "home churches".
 - `docs/_trabalho/site-atual/textos-pt.txt`: buscador de home churches (linhas 924-979).
 - `docs/referencias/app-bnc/01-menu-mais.jpg`: atalho "Home Church" no app atual.

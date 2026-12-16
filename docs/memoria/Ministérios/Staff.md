@@ -7,12 +7,12 @@ tags:
   - voluntarios
   - voluts
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "registro-25-11-2026 (Ministérios, proposta do Staff e Voluts)"
   - "contexto-da-conversa (escalas: respostas do Yan)"
   - "proposta do Staff para as escalas, 25/11/2026 (105 itens)"
-  - "protótipo, seção sirva do site"
+  - "protótipo publicado, versão 5 de 16/12/2026 (seção sirva do site e etapas das escalas)"
 ---
 
 # Staff
@@ -93,7 +93,7 @@ O Yan informou em 25/11/2026 que o Staff usa o Voluts. O registro do mesmo dia t
 
 - **Decidido:** tudo das escalas dentro do app, só com cadastro; quem está no Staff vê as escalas do Staff; o líder do ministério coloca as pessoas na equipe; a troca é direta por enquanto, com pedido de substituição (contexto da conversa e registro de 25/11/2026).
 - **O pedaço:** "o pedaço pode ser ministério e unidade juntos", então a escala do Staff pode ser montada por unidade. Ver [[Unidades]].
-- **No protótipo:** ainda não há telas próprias do Staff. As telas de escala usam o altar e a recepção como exemplos. Ver [[Protótipo]].
+- **No protótipo:** ainda não há telas próprias do Staff. As telas de escala usam o altar e a recepção como exemplos. Desde a versão 4, elas seguem a fase 1 da proposta do Staff: disponibilidade no calendário do mês, com prazo; "Sugerir escala"; revisar, publicar e travar; pedir substituição a quem está habilitado e livre; e a troca aprovada pela liderança depois de publicada, que é o meio-termo ainda a confirmar. A etapa "montar a escala" diz: "Base: a proposta de 105 itens do Staff. Isto é a fase 1; a parte inteligente completa vem depois." E o "como é hoje" da versão 5: "Hoje o Staff monta a escala no Voluts. Esta tela partiu da proposta de 105 pedidos que a equipe do Staff mandou em 25/11." Ver [[Escalas]] e [[Protótipo]].
 - **Ainda não construir:** "Por enquanto, só recomendar como tudo vai ser construído." (registro de 25/11/2026)
 
 ## Aberto
@@ -129,5 +129,5 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/contexto-da-conversa.md`: "Escalas: respostas do Yan (25/11)"; "Ministérios citados".
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: título, objetivo, os 105 itens (citados pelo número) e o parágrafo final.
 - `docs/marca/referencia-visual-boas-novas.html`: seção "Sistema de escala" (exemplos de posição, só ilustrativos).
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: seção "sirva" do site (linhas 1504-1512); telas de escala (linhas 1187-1213).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): seção "sirva" do site, na etapa "o site"; etapas "minha escala" e "montar a escala" (notas, "quem usa" e "como é hoje") e as telas de escala, que não mudaram desde a versão 4 (commit 6ca5779).
 - Lista geral das fontes: [[Fontes]].

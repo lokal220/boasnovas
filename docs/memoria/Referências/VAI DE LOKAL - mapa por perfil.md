@@ -15,6 +15,7 @@ fontes:
   - "mapa da VAI DE LOKAL por perfil (arquivo enviado pelo Yan, fora do repositório), seções 1 a 4 e 7, como citado nas notas Moderação do app, Pastores Presidentes, Escalas e Líder de ministério"
   - "rascunhos de perfis, rodada parada (workflows/wf_bb305543-d07-journal.jsonl): desenhos A, B e C"
   - "registro-25-11-2026 (Decisões do Yan; Ministérios)"
+  - "protótipo, versão 5 (16/12/2026): tela 'mais', etapa 'funções e acessos' e capa 'quem é quem no app' (proposta)"
 ---
 
 # VAI DE LOKAL - mapa por perfil
@@ -103,14 +104,14 @@ Como as outras notas citam o mapa:
 7. Um ministério pode ter dezenas de pessoas, sem o teto de 10.
 8. Até dentro da moderação há dois tipos, "porque o secretário não precisa ler pedido de oração".
 
-**No protótipo** (proposta, a confirmar): o perfil mostra "nível moderador" ou "conta comum" e as "suas funções", "ligadas pela moderação"; e "Toda mudança de acesso fica registrada." Ver [[Moderação do app]] e [[Protótipo]].
+**No protótipo** (proposta, a confirmar): na tela "mais", o perfil mostra "nível moderador" ou "conta comum" e as "suas funções", "ligadas pela moderação"; na etapa "funções e acessos", "Toda mudança de acesso fica registrada." Na versão 5, publicada em 16/12/2026, o perfil da moderação aparece como "pastores (moderação)", e a capa, em "quem é quem no app", mostra quatro papéis: Visitante, Membro, Funções e "Pastores (moderação)". Ver [[Moderação do app]] e [[Protótipo]].
 
 ## O que está superado nos rascunhos
 
-Os rascunhos são de uma rodada parada antes da apostila Ekballo chegar. Os três desenhos (A, "fiel ao mapa"; B, "a igreja no domingo"; C, "o que pode dar errado") ficaram prontos, mas os juízes não terminaram, e nenhum foi escolhido.
+Os rascunhos são de uma rodada parada antes da apostila Ekballo chegar (eles escrevem "Kelly" e não citam a apostila). Os três desenhos (A, "fiel ao mapa"; B, "a igreja no domingo"; C, "o que pode dar errado") ficaram prontos, mas os juízes não terminaram, e nenhum foi escolhido.
 - **A grafia:** os rascunhos escrevem "Kelly"; o certo é Pra. Kelle, como nas apostilas (decisão do Yan em 25/11/2026). Ver [[Pastores Presidentes]].
 - **O Pastor de Rede:** os rascunhos o põem "acima dos líderes de ministério e abaixo da moderação", "desenhado e desligado até o PDF chegar". A decisão mais nova: "Pastores de Rede ficam só na rede de home churches." (registro de 25/11/2026). Ver [[Pastor de Rede]].
-- **"O PDF" que os rascunhos esperavam** já chegou: a apostila Ekballo, com a [[Hierarquia da rede]].
+- **"O PDF" que os rascunhos esperavam:** eles não dizem qual é (o desenho C cita à parte "o PDF da cultura"). A hierarquia com os Pastores de Rede veio na apostila Ekballo, que já chegou; ver [[Hierarquia da rede]]. Que "o PDF" era a apostila é leitura nossa (a confirmar).
 
 ## O que não se sabe
 
@@ -144,5 +145,6 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `.claude/skills/metodo-lokal/references/licoes.md`: seção 6, a chave Pix do parceiro no celular do cliente.
 - `.claude/skills/metodo-lokal/references/tela-e-identidade.md`: seção 3, "O mesmo ajuste nos dois painéis".
 - Mapa da VAI DE LOKAL por perfil (arquivo enviado pelo Yan, fora do repositório): seções 1 a 4 e 7, pelas citações em [[Moderação do app]], [[Pastores Presidentes]], [[Escalas]] e [[Líder de ministério]].
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 (proposta): tela "mais" (cartão do perfil e "suas funções"), etapa "funções e acessos" e capa, "quem é quem no app".
 - `docs/_trabalho/workflows/wf_bb305543-d07-journal.jsonl`: rascunhos de perfis (rodada parada). Desenho A: "PEÇA POR PEÇA (VAI DE LOKAL → igreja)", "ONDE O UM PARA UM NÃO SERVE", regras de escopo (as cinco camadas), privacidade ("ocultar telefones"); desenhos B e C: resumos.
 - Lista geral das fontes: [[Fontes]].

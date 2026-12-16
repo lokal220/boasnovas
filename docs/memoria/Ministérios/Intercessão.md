@@ -8,12 +8,12 @@ tags:
   - app
   - site
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "registro-25-11-2026 (Ministérios)"
   - "site atual, textos-pt.txt (pedido de oração)"
   - "print do app atual, 01-menu-mais.jpg"
-  - "protótipo, telas de oração e seção do site"
+  - "protótipo publicado, versão 5 de 16/12/2026 (telas de oração e seção do site)"
   - "apostila Ekballo 2026-1, p. 41, 42, 48 e 61 impressas"
 ---
 
@@ -119,15 +119,14 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/contexto-da-conversa.md`: "Quem e o quê" (pedidos de oração entre as partes do app); "Decisões de produto" (função "intercessão"); "Ministérios citados".
 - `docs/_trabalho/site-atual/textos-pt.txt`: `submit-anonymously` (linha 5), `footer.copyright` (linha 55), `request-types.*` (linhas 59-66), `home.components.register.text` (linha 113), `navigation.pray-request.*` (linhas 239-240), `live.channel-details.pray-request.title` (linha 369) e `pray-request.*` (linhas 854-869).
 - `docs/referencias/app-bnc/01-menu-mais.jpg`: "Pedidos de oração" e "Testemunhos" no "Menu mais".
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta):
-  - linha 1014: etapa "pedidos de oração";
-  - linhas 1268-1273: tela do pedido no app;
-  - linhas 1275-1278: tela da equipe de intercessão;
-  - linha 1333: o caminho do pedido no mapa dos processos;
-  - linha 1342: fase "Pedidos de oração" do plano;
-  - linha 1378: os motivos do site;
-  - linhas 1515-1528 e 1754-1756: seção "pedido de oração" do site;
-  - linha 1716: a mensagem depois de enviar no app.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta):
+  - etapa "pedidos de oração", da parte "o app para todos" (notas, "para que serve" e "quem usa");
+  - tela do pedido no app;
+  - tela da equipe de intercessão ("pedidos de hoje"), aberta pela função "intercessão";
+  - o caminho do pedido na tela "mapa dos processos";
+  - fase "Pedidos de oração" na tela "ordem de construção";
+  - os motivos do site e a seção "pedido de oração" do site, com a mensagem depois de enviar;
+  - a mensagem depois de enviar no app.
 - `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt` (apostila Ekballo 2026-1; página impressa = página do PDF menos 1): p. 41-42 impressas (intercessão, "Orai sem cessar", o tripé); p. 48 impressa (intercessão constante pelos membros); p. 61 impressa (checklist).
 - `.claude/skills/metodo-lokal/SKILL.md`: seção "Segredo e dado pessoal".
 - Lista geral das fontes: [[Fontes]].

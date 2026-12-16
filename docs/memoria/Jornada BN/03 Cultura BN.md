@@ -6,12 +6,12 @@ tags:
   - cultura-bn
   - membresia
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 1 a 56 (passo na p. 7)"
   - "prints 01-menu-mais, 02-menu-mais-perfil e 04-agenda-lista (app atual)"
-  - "protótipo (agenda e fluxos)"
+  - "protótipo, versão 5 de 16/12/2026 (agenda, mapa dos processos e 'quem somos' do site)"
 ---
 
 # 03 Cultura BN
@@ -51,7 +51,7 @@ O material não diz se é usado no passo 3. A transcrição registra isso como d
 
 - No mapa dos processos, os passos 2 e 3 aparecem juntos, num quadro só: "Tudo sobre Jesus e Cultura BN", com a legenda "passos 2 e 3".
 - Na agenda do app, o item "Cultura BN · Jornada BN, passo 3" (ver acima).
-- A versão local do site traz missão, visão, valores e chamado no "quem somos", tirados da CULTURA BN (registro de 25/11/2026; ainda não publicada). Ver [[Site Boas Novas]] e [[Protótipo]].
+- O "quem somos" do site traz missão, visão, valores e chamado, tirados da CULTURA BN. Em 25/11/2026 isso estava só na versão local (registro de 25/11/2026); foi publicado na versão 4 e continua na versão 5, publicada em 16/12/2026. Ver [[Site Boas Novas]] e [[Protótipo]].
 
 ## Em aberto
 
@@ -77,4 +77,4 @@ O material não diz se é usado no passo 3. A transcrição registra isso como d
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 18 impressa (Fundamentos BN na Jornada).
 - **Prints do app atual:** `docs/referencias/app-bnc/01-menu-mais.jpg` e `02-menu-mais-perfil.jpg` (item "BN Culture"); `04-agenda-lista.jpg` (Fundamentos BN Estoril - Novembro).
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md`, "Onde está cada coisa" (versão local do site com missão, visão, valores e chamado).
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1233 (agenda: "Cultura BN · Jornada BN, passo 3") e linha 1328 (mapa dos processos).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "agenda" (item "Cultura BN · Jornada BN, passo 3"); tela "mapa dos processos" (processo "jornada bn"); etapa "o site" (seção "quem somos"). A publicação do "quem somos" desde a versão 4 está em [[Protótipo]] (as versões).

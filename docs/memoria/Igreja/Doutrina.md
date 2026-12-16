@@ -7,12 +7,13 @@ tags:
   - reino
   - cultura-bn
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apresentação CULTURA BN, p. 28 a 56 (seção 'sobre doutrina')"
   - "apresentação CULTURA BN, p. 41 e 42 (citação de Ronaldo Lidório)"
   - "apostila Ekballo 2026-1, p. 9, 10, 32, 56 e 60 impressas"
   - "site atual, textos-pt.txt (slogan)"
+  - "transcrição do curso Imersão É Tudo Sobre Ele (notas por módulo)"
 ---
 
 # Doutrina
@@ -83,7 +84,7 @@ A seção "sobre doutrina" da apresentação CULTURA BN (p. 28 a 56) é a parte 
 - O slogan do site, "Pregando a Graça e o Reino de Deus", fala dos mesmos temas dos dois primeiros blocos; o material não liga os dois expressamente. Ver [[Boas Novas Church]].
 - O passo 8 da Jornada BN se chama "Graça e Reino" ("Entenda a nossa visão"). O material não diz se esse passo usa esta seção. Ver [[08 Graça e Reino]].
 - O valor "Quebra da Religiosidade" (p. 26) e a missão das home churches ("libertar as pessoas da religiosidade") tratam do mesmo tema. Ver [[Missão, visão e valores]].
-- O curso do passo 2 da Jornada, [[Imersão É Tudo Sobre Ele]] (149 slides), deve trazer mais conteúdo de fé. A leitura dele ainda está em andamento, e as notas entram depois.
+- O curso do passo 2 da Jornada, [[Imersão É Tudo Sobre Ele]] (149 slides), traz mais conteúdo de fé. A transcrição completa ficou pronta em 25/11/2026, e o conteúdo, módulo por módulo, está nas notas ligadas à nota do curso. A salvação pela graça e a Trindade, por exemplo, estão em [[Jesus é único]] (p. 62 a 78 do curso).
 
 ## O que falta ou está estranho
 
@@ -100,7 +101,7 @@ A seção "sobre doutrina" da apresentação CULTURA BN (p. 28 a 56) é a parte 
 - [[Missão, visão e valores]]: valores e as 7 áreas de influência.
 - [[Boas Novas Church]]: slogan e manifesto.
 - [[08 Graça e Reino]] e [[Jornada BN]]: o passo com o mesmo tema.
-- [[Imersão É Tudo Sobre Ele]] e [[02 Tudo sobre Jesus]]: o curso do passo 2, ainda em leitura.
+- [[Imersão É Tudo Sobre Ele]] e [[02 Tudo sobre Jesus]]: o curso do passo 2, com o conteúdo por módulo.
 - [[Apresentação Cultura BN]]: o material de origem.
 - [[Home churches]]: a missão das home churches.
 - [[Vocabulário BN]]: graça, Reino, libertadores, igreja profética.
@@ -110,5 +111,5 @@ A seção "sobre doutrina" da apresentação CULTURA BN (p. 28 a 56) é a parte 
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`, p. 28 (divisor), p. 29 a 35 (Evangelho da Graça), p. 36 a 44 (Evangelho do Reino; Ronaldo Lidório nas p. 41 e 42), p. 45 a 50 (Somos Libertadores), p. 51 a 56 (Uma Igreja Profética); p. 4 (valor Evangelho da Graça) e p. 26 (Quebra da Religiosidade). As observações de estrutura, repetição e referências que faltam estão nas dúvidas da transcrição.
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 9 impressa (visão), p. 9 e 10 impressas (missão das home churches), p. 32 impressa (evangelho e 1 Coríntios 15:1-4), p. 56 impressa ("para as nações"), p. 60 impressa (versões da Bíblia). A página do PDF é a impressa + 1.
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt`, chave `home.meta.description`.
-- **Curso Imersão É Tudo Sobre Ele:** PDF de 149 slides enviado pelo Yan; leitura em andamento (registro de 25/11/2026).
+- **Curso Imersão É Tudo Sobre Ele:** PDF de 149 slides enviado pelo Yan; transcrição completa em `docs/_trabalho/tudo-sobre-ele/imersao-tudo-sobre-ele-transcricao.json` (o registro de 25/11/2026 dizia que a leitura tinha parado no meio). Graça e Trindade: p. 62 a 78, resumidas na nota [[Jesus é único]].
 - Lista geral das fontes: [[Fontes]].

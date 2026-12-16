@@ -7,7 +7,7 @@ tags:
   - lider
   - relatorio
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, anexo I, p. 61 impressa"
   - "apostila Ekballo 2026-1, p. 20, 25 e 28-31 impressas"
@@ -78,7 +78,7 @@ Os testemunhos só aparecem no capítulo 2. Não é uma regra contra a outra: a 
 ## No app novo (proposta, a confirmar)
 
 - **O que o protótipo já mostra:** o líder abre a lista de presença no dia, e quem chega toca em "Estou aqui"; o líder confirma as primeiras visitas, vê os pedidos para participar e a média de presença das últimas semanas. Ver [[Protótipo]].
-- **Diferença:** hoje a lista de presença é puxada no grupo do WhatsApp, na véspera (p. 61 e 20 impressas). O protótipo trata a presença como um check-in no próprio dia. Se o app vai ter também a lista da véspera é proposta, a confirmar.
+- **Diferença:** hoje a lista de presença é puxada no grupo do WhatsApp, na véspera (p. 61 e 20 impressas). A versão 5 do protótipo registra isso no "como é hoje" da etapa "participar e marcar presença": "Hoje o secretário de cada home church manda a lista da semana pelo WhatsApp (apostila Ekballo)." O protótipo trata a presença como um check-in no próprio dia. Se o app vai ter também a lista da véspera é proposta, a confirmar.
 - **O que não aparece no protótipo:** o relatório, a foto oficial, a mensagem para quem faltou e os contatos enviados pela Consolidação. **Aberto.**
 - Se o app mandar mensagens sozinho (por exemplo, para quem faltou), valem as regras de mensagem automática do método: "Mensagem que não é aviso de serviço precisa de consentimento e saída registrados." Ver [[Método de trabalho]].
 - Ver [[Home churches no app]] e [[Perguntas abertas]].
@@ -105,5 +105,5 @@ Os testemunhos só aparecem no capítulo 2. Não é uma regra contra a outra: a 
   - p. 29-30 impressas: estudos da Coordenação;
   - p. 57 impressa: regra das 3 faltas.
 - `docs/_trabalho/registro-25-11-2026.md`: resumo do checklist; a Consolidação como "quem recebe as pessoas no altar".
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: telas do líder e da lista de presença (linhas 1160-1176).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "líder de home church", com a tela do líder e a tela de presença; o "como é hoje" da etapa "participar e marcar presença".
 - `.claude/skills/metodo-lokal/SKILL.md`: seção "Mensagem automática".

@@ -7,7 +7,7 @@ tags:
   - relatorios
   - visitas
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 17-24 impressas"
   - "apostila Ekballo 2026-1, p. 27-28 e 42-43 impressas"
@@ -167,6 +167,6 @@ A apostila cita várias vezes a [[Coordenação de Home Churches]]: ela envia os
 - `docs/_trabalho/cultura/cultura-bn-transcricao.json`, slide p. 7 (Jornada BN), e a arte da Jornada BN enviada pelo Yan (imagem fora do repositório): passos 10 e 11.
 - `docs/_trabalho/registro-25-11-2026.md`: tabela da hierarquia, grafia "Pra. Kelle", decisão sobre os ministérios.
 - `docs/_trabalho/contexto-da-conversa.md`: decisões de produto sobre login, níveis de acesso e funções.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: lista de funções (linhas 958-965) e nota do fluxo "líder de home church" (linha 1006).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): lista de funções e notas da etapa "líder de home church".
 - `docs/_trabalho/workflows/wf_bb305543-d07-journal.jsonl`: rascunhos antigos de perfis, ainda com a grafia "Kelly".
 - `docs/referencias/app-bnc/04-agenda-lista.jpg`: o evento "Fundamentos BN Estoril - Novembro" na Agenda do app atual.

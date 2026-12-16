@@ -17,7 +17,8 @@ fontes:
   - "registro-25-11-2026 (Decisões do Yan; onde está cada coisa; skills do open-design)"
   - "SPEC.md, .replit e package.json (raiz do repositório)"
   - "git log --oneline --all e mensagens dos commits, conferidos em 16/12/2026"
-  - "protótipo, plano de construção"
+  - "protótipo, versão 5 com os ajustes de 16/12/2026: ordem de construção"
+  - "consulta ao artefato publicado em 16/12/2026"
 ---
 
 # Método de trabalho
@@ -51,7 +52,7 @@ Os modelos em `assets/`: `CLAUDE.md.modelo`, `MENTALIDADE.md.modelo`, `verificar
 
 ## As regras deste projeto
 
-O contexto da conversa resume as regras de trabalho em seis pontos:
+O contexto da conversa resume as regras de trabalho em cinco itens (aqui, o terceiro foi separado em dois):
 
 1. **"Português claro, sem jargão. Nunca inventar dado. Opinião honesta."** A skill explica: "responda no idioma do negócio ('o cliente vai ver X', não 'o endpoint retorna Y')"; "Número sem fonte não entra em tela, copy, prévia nem roteiro de teste"; e "Quando ele estiver errado, discorde e explique o porquê."
 2. **"A IA não publica o app nem mexe no banco. Quem roda o `db:push` é o dono."** O porquê, na skill: "Publicar é decisão de negócio. Comando no banco pode apagar dado sem volta".
@@ -94,7 +95,7 @@ Resumo da skill (detalhes em `references/ciclo-de-entrega.md`):
 ## A prévia: o protótipo
 
 - **A fase 1 do projeto:** "só o protótipo visual clicável, sem nada conectado ('o fundamento da casa'), em um link para mostrar à liderança", no padrão "nível Instagram, Google, iFood", sempre dentro da referência visual da igreja (contexto da conversa).
-- **Onde está:** o link publicado (https://claude.ai/artifact/DnQbJ9Lq4iPqTjoezaQFvs) e a versão local `docs/_trabalho/prototipo/prototipo-boasnovas.html`. O registro de 25/11/2026 chama o link de "versão 2, já com o site"; o commit 6ca5779 guarda "a versão 4 do protótipo, com a fase 1 das escalas do Staff"; e o commit 7b32031, de 16/12/2026, a versão 5, "Para apresentar à liderança sem precisar explicar o jeito de usar". Ver [[Protótipo]].
+- **Onde está:** o link publicado (https://claude.ai/artifact/DnQbJ9Lq4iPqTjoezaQFvs) e a versão local `docs/_trabalho/prototipo/prototipo-boasnovas.html`. O registro de 25/11/2026 chama o link de "versão 2, já com o site"; o commit 6ca5779 guarda "a versão 4 do protótipo, com a fase 1 das escalas do Staff"; e o commit 7b32031, de 16/12/2026, a versão 5, "Para apresentar à liderança sem precisar explicar o jeito de usar". A versão 5, com dois ajustes do mesmo dia (commits ea9ff7f e 90cec68), foi publicada no mesmo link, aberto a qualquer pessoa que o tenha. Ver [[Protótipo]].
 - **O plano de construção, dentro do próprio protótipo** (proposta, a confirmar): "Primeiro o fundamento: esta prévia clicável, sem nada conectado. Depois, cada fase é uma entrega pequena e completa, construída, testada e publicada antes da próxima. A prévia aprovada de cada tela é a especificação."
 
 | Fase do plano | O que traz | "A liderança decide antes" |
@@ -108,14 +109,14 @@ Resumo da skill (detalhes em `references/ciclo-de-entrega.md`):
 | Pedidos de oração | "Pedido com ou sem nome, fila da intercessão, 'orei' e testemunhos." | "Quem faz parte da intercessão." |
 | Unidades, contribua e o resto do app atual | "Unidades no mapa, Pix da igreja, trilhas, leituras, bíblia, BN Culture e o que mais existe hoje." | "Quando o app novo substitui o atual." |
 
-Até a versão 4, a fase de home churches falava em "2 visitas"; a versão 5 passou para "3 visitas seguidas", a decisão de 25/11/2026. Algumas telas de home church ainda dizem "2 visitas". Ver [[Decisões]].
+Até a versão 4, a fase de home churches falava em "2 visitas"; a versão 5 passou para "3 visitas seguidas", a decisão de 25/11/2026, e o ajuste do mesmo dia (commit ea9ff7f) levou a regra a todas as telas de home church. Ver [[Decisões]].
 
 ## Identidade antes da primeira tela
 
 - A skill pede: "Identidade antes da primeira tela. Cores (claro e escuro), fonte, logo e tom de voz vão numa prévia, e o dono aprova."
 - Aqui, a identidade vem da referência visual oficial, `docs/marca/referencia-visual-boas-novas.html`, que o `SPEC.md` chama de "Fonte da verdade" do desenho (medida no Instagram da igreja em 23/11/2026). Ver [[Identidade visual]].
 - As skills de design já usadas estão em `docs/skills/`: brand-extract e frontend-design (registro de 25/11/2026: "Já usadas: brand-extract e frontend-design").
-- Para refinar o site, o Yan decidiu usar as skills do open-design, com um limite: "a referência visual da igreja manda, e nenhum conteúdo é inventado." Ver [[Open Design]] e [[Site Boas Novas]].
+- Para refinar o site, o Yan decidiu usar as skills do open-design. A recomendação do registro põe um limite em todas as etapas: "a referência visual da igreja manda, e nenhum conteúdo é inventado." Ver [[Open Design]] e [[Site Boas Novas]].
 
 ## Onde o app vai rodar: Replit
 
@@ -141,7 +142,7 @@ Até a versão 4, a fase de home churches falava em "2 visitas"; a versão 5 pas
   - `wip/escalas-agentes` (no GitHub): o código parcial dos agentes, num commit à parte (1826257, ver abaixo);
   - `wip/salvamento-25-11` (no GitHub): um ponto de salvamento que para no commit do contexto da conversa (6f79ee4);
   - `memoria/cofre` (no GitHub): os mesmos 5 e mais 10, com o registro, o contexto, a proposta do Staff, as notas da memória e o protótipo versão 4;
-  - a branch desta sessão de 16/12/2026 tem, além desses, os commits do dia: a versão 5 do protótipo (7b32031) e mais notas da memória (b65a4ed e ad61781);
+  - a branch desta sessão de 16/12/2026 (também no GitHub) tem, além desses, os commits do dia: a versão 5 do protótipo (7b32031), dois ajustes nela (ea9ff7f e 90cec68, que também trazem notas) e mais notas da memória (b65a4ed, ad61781 e b0536cb);
   - uma consulta à API do GitHub em 16/12/2026 não mostrou nenhum pull request no repositório.
 
 ## O estado do código
@@ -158,7 +159,7 @@ Até a versão 4, a fase de home churches falava em "2 visitas"; a versão 5 pas
 | 5e4c61e | "Adiciona a skill metodo-lokal em .claude/skills" | o método |
 | c10c959 a 6ca5779 | 10 commits de documentação | registro, contexto, proposta do Staff, memória e protótipo |
 
-Em 16/12/2026 vieram mais três commits, só de documentação e do protótipo (7b32031, b65a4ed e ad61781). O código não mudou desde 25/11/2026.
+Em 16/12/2026 vieram mais seis commits, até esta conferência, só de documentação e do protótipo (7b32031, b65a4ed, ad61781, b0536cb, ea9ff7f e 90cec68). O código não mudou desde 25/11/2026.
 
 **O `SPEC.md`** ("SPEC — Escalas · Boas Novas Church"):
 - "Contrato do projeto para todo mundo que mexe no código (pessoas e agentes)."
@@ -184,7 +185,9 @@ Em 16/12/2026 vieram mais três commits, só de documentação e do protótipo (
 
 **Onde o código se afasta da pilha da skill.** A skill usa testes com `node --test` e `tsx` e "Tailwind só como base"; o `SPEC.md` usa vitest e CSS próprio sem Tailwind. A skill pede: "Troque a pilha só com motivo concreto [...] Diga o motivo numa frase e peça o OK." O `SPEC.md` não registra o motivo. Registrar o motivo, ou voltar à pilha da skill, antes de retomar o código é proposta, a confirmar.
 
-**Os arquivos-base que ainda não existem.** A skill manda ler `references/dia-zero.md` "antes de qualquer código num projeto novo, ou quando entrar num projeto que ainda não tem `CLAUDE.md`". Em 16/12/2026 o repositório não tem `CLAUDE.md`, `MENTALIDADE-<SISTEMA>.md`, `verificar.sh`, `.claude/settings.json` nem `scripts/post-merge.sh`. Criá-los antes de retomar o código é proposta, a confirmar.
+**Onde o código se afasta da regra do banco.** Na skill, "O `db:push` é manual, do dono." No `SPEC.md`, as migrações ficam em `server/db/migracoes`, "aplicadas no boot", e quem muda o schema roda `npm run db:generate` e faz commit da migração; o `package.json` não tem `db:push`. Decidir qual dos dois caminhos vale antes de retomar o código é proposta, a confirmar.
+
+**Os arquivos-base que ainda não existem.** A skill manda ler `references/dia-zero.md` "antes de qualquer código num projeto novo", e o próprio arquivo acrescenta: "ou quando entrar num projeto que ainda não tem `CLAUDE.md`". Em 16/12/2026 o repositório não tem `CLAUDE.md`, `MENTALIDADE-<SISTEMA>.md`, `verificar.sh`, `.claude/settings.json` nem `scripts/post-merge.sh`. Criá-los antes de retomar o código é proposta, a confirmar.
 
 ## A entrevista do dia zero, com o que já se sabe (proposta, a confirmar)
 
@@ -242,5 +245,6 @@ Com essas respostas, as regras da skill que mais pesam são as de dinheiro ("Val
 - `.replit` e `package.json`: módulos, porta, publicação e scripts.
 - `server/rotas/index.ts`, `client/src/telas/lider/TelaPainel.tsx` e `tests/api/`: o estado do código.
 - Histórico do git (`git log --oneline --all`), mensagens dos commits aa60890, 0aae98f, fe54cbb, f718cb6, 1826257, 5e4c61e, 6ca5779 e 7b32031; branches `main`, `memoria/cofre`, `wip/escalas-agentes` e `wip/salvamento-25-11`; arquivos da branch `wip/escalas-agentes` (`git show --stat 1826257`); consulta à lista de pull requests do repositório em 16/12/2026.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (versão 5, proposta): linhas 1482 e 1483 (plano de construção) e 1079 (registro de entrega do Kids); mensagem do commit 7b32031.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (versão 5 com os ajustes de 16/12/2026, proposta): tela "ordem de construção" (plano) e etapa "kids · balcão" (registro de entrega do Kids); mensagens dos commits 7b32031, ea9ff7f e 90cec68; consulta ao artefato publicado em 16/12/2026.
+- `SPEC.md`, seção 2, e `package.json`: migrações "aplicadas no boot", `db:generate` e nenhum script `db:push`.
 - Lista geral das fontes: [[Fontes]].

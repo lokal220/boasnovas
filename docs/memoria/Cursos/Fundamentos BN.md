@@ -7,12 +7,12 @@ tags:
   - lideranca
   - jornada-bn
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 18 impressa"
   - "print 04-agenda-lista (Fundamentos BN Estoril - Novembro)"
   - "apresentação CULTURA BN, p. 7 e arte da Jornada BN 2026"
-  - "protótipo (agenda)"
+  - "protótipo, versão 5 de 16/12/2026 (agenda e função de líder)"
 ---
 
 # Fundamentos BN
@@ -82,5 +82,5 @@ O Fundamentos BN é uma imersão da BN School, "oferecida na 'Jornada BN', pela 
 - **Print do app atual:** `docs/referencias/app-bnc/04-agenda-lista.jpg` (card "Fundamentos BN Estoril - Novembro"; a linha pequena foi ampliada ao escrever esta nota e continuou ilegível).
 - **Arte da Jornada BN 2026:** upload `cd5a0a73-image.jpg`, fora do repositório (nenhum passo se chama Fundamentos BN).
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`, p. 7 (os 12 passos e os três blocos).
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1006 (função ligada para quem passou pelo Ekballo) e linha 1233 (agenda: "Cultura BN · Jornada BN, passo 3").
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "líder de home church" (função ligada para quem passou pelo Ekballo) e etapa "agenda" (item "Cultura BN · Jornada BN, passo 3").
 - **Calendário:** 01/10/2026 foi uma quinta-feira (conferido ao escrever esta nota).

@@ -6,12 +6,12 @@ tags:
   - proposito
   - cursos
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7 e 13"
   - "print 04-agenda-lista (Curso Vida com Propósito - Sábado)"
-  - "protótipo (agenda e eventos do site)"
+  - "protótipo, versão 5 de 16/12/2026 (agenda e eventos do site)"
 ---
 
 # 07 Vida com Propósitos
@@ -65,5 +65,5 @@ O sétimo passo da Jornada BN é "Vida com Propósitos", com a frase "Entenda o 
 - **Arte da Jornada BN 2026:** upload `cd5a0a73-image.jpg`, fora do repositório (bloco 07 e cor medida).
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`, p. 7 (passo 7) e p. 13 ("viver com propósito").
 - **Print do app atual:** `docs/referencias/app-bnc/04-agenda-lista.jpg` (card "Curso Vida com Propósito - Sábado").
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1233 (agenda) e linha 1489 (card do site).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "agenda" (lista "cursos e eventos") e etapa "o site" (seção "agenda", card "Curso Vida com Propósito").
 - **Calendário:** 21/02/2026 foi sábado; 21/02/2027 é domingo (conferido ao escrever esta nota).

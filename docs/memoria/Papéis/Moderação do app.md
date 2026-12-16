@@ -7,11 +7,11 @@ tags:
   - acessos
   - funcoes
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "contexto-da-conversa (decisões de produto)"
   - "registro-25-11-2026"
-  - "protótipo, etapas moderação e acessos e telas da moderação"
+  - "protótipo publicado, versão 5 de 16/12/2026 (etapas moderação e acessos, telas da moderação e capa)"
   - "mapa da VAI DE LOKAL por perfil"
 ---
 
@@ -82,6 +82,7 @@ Das respostas do Yan sobre as escalas (25/11/2026):
 - Nas unidades: "A moderação cadastra cada unidade com endereço e horários, e ela aparece no mapa." Ver [[Unidades]].
 - O menu do painel: Painel, Pessoas e funções, Jornada BN, Home churches, Escalas, Kids, Agenda e palavras, Pedidos de oração, Registro de acessos, Mapa dos processos e Plano de construção.
 - "A moderação liga e desliga funções em qualquer conta."
+- **Na versão 5** (16/12/2026), o perfil de exemplo aparece como "pastores (moderação)". A capa, em "quem é quem no app", explica: "Os pastores presidentes e quem eles autorizarem, como um secretário. Ligam e desligam funções e acompanham tudo pelo computador." Na etapa "funções e acessos", o "para que serve" diz: "Define quem pode o quê. Os pastores ligam funções nas contas: líder de home church, líder de escala, equipe do Kids, intercessão e comunicação."
 
 ## O que vem da VAI DE LOKAL (referência)
 
@@ -97,7 +98,7 @@ Levar essas regras para o app é proposta, a confirmar. Ver [[VAI DE LOKAL - map
 ## Pontos de atenção
 
 1. **A moderação vê tudo?** No protótipo, quem tem a moderação abre todas as áreas. Mas o próprio protótipo diz, sobre os pedidos de oração: "Só a equipe de intercessão e os pastores leem." E a recomendação do Kids diz que "dado de criança só aparece para a equipe do kids em serviço naquele culto" (registro de 25/11/2026). Se o secretário receber a moderação inteira, ele leria pedidos de oração e veria dados das crianças. Falta decidir.
-2. **Uma conta por pastor:** no protótipo, a moderação aparece como uma conta "Moderação", com a legenda "pastores presidentes". Pela lição da VAI DE LOKAL, cada pastor teria a própria conta (proposta, a confirmar).
+2. **Uma conta por pastor:** no protótipo, a moderação aparece como uma conta "Moderação", com a legenda "pastores presidentes", no menu do computador; na versão 5, o perfil se chama "pastores (moderação)". Pela lição da VAI DE LOKAL, cada pastor teria a própria conta (proposta, a confirmar).
 3. **Os níveis da rede:** Discipulador, Ministro e Pastor de Rede ainda não existem como funções. Ver [[Hierarquia da rede]].
 4. **A Coordenação de Home Churches:** a apostila Ekballo diz que ela faz o "controle geral" pelo cadastro no app (p. 57 impressa), mas não se sabe se ela vai usar a moderação ou ter uma função própria. Ver [[Coordenação de Home Churches]].
 
@@ -126,13 +127,14 @@ Essas perguntas também estão em [[Perguntas abertas]].
 
 - `docs/_trabalho/contexto-da-conversa.md`: decisões de produto (login, dois níveis, funções, pastores presidentes, VAI DE LOKAL); respostas sobre as escalas.
 - `docs/_trabalho/registro-25-11-2026.md`: "Ainda não construir nada"; moderação e secretário; "Fica em branco" (Ainda abertas, item 4); pergunta 3; cuidados com os dados do Kids.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`:
-  - linhas 949-965: perfis de exemplo e lista de funções;
-  - linha 1014: pedidos de oração ("Só a equipe de intercessão e os pastores leem.");
-  - linhas 1017-1018: etapas moderação e acessos;
-  - linha 1034: a moderação abre todas as áreas;
-  - linhas 1284-1290: unidades e o perfil com as funções;
-  - linhas 1296-1323: menu, painel, pessoas e funções, Jornada, home churches e registro de acessos da moderação;
-  - linhas 1326-1341: mapa dos processos e plano de construção.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta):
+  - perfis de exemplo (o da moderação, "pastores (moderação)") e lista de funções;
+  - capa: "quem é quem no app";
+  - etapa "pedidos de oração" ("Só a equipe de intercessão e os pastores leem.");
+  - etapas "moderação" e "funções e acessos", da parte "liderança e pastores" (notas, "para que serve" e "quem usa");
+  - a regra de acesso: a moderação passa por todas as travas;
+  - tela de unidades e tela "mais", com o perfil e as funções;
+  - telas da moderação no computador: menu, painel, pessoas e funções, Jornada BN, home churches e registro de acessos;
+  - telas "mapa dos processos" e "ordem de construção".
 - `docs/_trabalho/workflows/wf_bb305543-d07-journal.jsonl`: rascunhos de perfis (rodada parada) sobre o secretário e o registro de poderes.
 - Mapa da VAI DE LOKAL por perfil (arquivo enviado pelo Yan, fora do repositório): seções 1 a 4 e 7. Resumo em [[VAI DE LOKAL - mapa por perfil]].

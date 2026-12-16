@@ -8,13 +8,14 @@ tags:
   - requisitos
   - ekballo
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 17-18 impressas (quem é e requisitos)"
   - "apostila Ekballo 2026-1, p. 25-31 impressas (bom pastor, compromissos, reunião)"
   - "apostila Ekballo 2026-1, p. 21, 41-45, 57 e 61 impressas"
   - "contexto-da-conversa e registro-25-11-2026"
-  - "protótipo, etapa líder de home church"
+  - "protótipo publicado, versão 5 de 16/12/2026, com os ajustes do mesmo dia (etapa líder de home church)"
+  - "protótipo, versão 4 (commit 6ca5779): a frase antiga das 2 visitas"
 ---
 
 # Líder de Home Church
@@ -110,13 +111,14 @@ Ver [[Cuidado pastoral]].
 - "líder de home church" é uma das funções que a moderação liga nas contas comuns. Ver [[Moderação do app]].
 
 **No protótipo** (proposta, a confirmar):
-- é "uma conta comum com a função 'líder de home church', ligada pela moderação para quem passou pelo Ekballo, o passo 11 da Jornada";
+- é "uma conta comum com a função 'líder de home church', ligada pela moderação para quem passou pelo Ekballo, o passo 11 da Jornada"; na apresentação da versão 5, quem usa são os "Líderes de home church: uma função que os pastores ligam para quem fez o Ekballo.";
 - o líder "aprova pedidos, confirma as primeiras visitas e abre a lista de presença", e "também marca quem esqueceu o celular";
+- ao aprovar um pedido, o líder vê: "Pedido de [nome] aprovado. Depois de 3 visitas seguidas, vira participante da HC Buritis.";
 - a home church acontece "Na minha casa" ou na "Casa de anfitrião";
 - "Cada líder tem uma home church."
 
 **Pontos de atenção:**
-1. O protótipo ainda mostra a regra antiga ("Depois de 2 visitas confirmadas, a pessoa faz check-in direto"). Vale a de 3 visitas seguidas (apostila, p. 57 impressa, e decisão de 25/11/2026).
+1. Até a versão 4, o protótipo mostrava a regra antiga ("Depois de 2 visitas confirmadas, a pessoa faz check-in direto"). Desde 16/12/2026, com a versão 5 e um ajuste do mesmo dia, todas as telas de home church usam a de 3 visitas seguidas (apostila, p. 57 impressa, e decisão de 25/11/2026). Na lista de presença do líder: "Depois de 3 visitas seguidas confirmadas, a pessoa vira participante e faz check-in direto."
 2. No protótipo, ter feito o Ekballo basta para ligar a função. Pela apostila, o Ekballo é só um dos sete requisitos. Para seguir a apostila, a moderação conferiria todos antes de ligar a função (proposta, a confirmar).
 
 Mais em [[Home churches no app]] e [[Protótipo]].
@@ -126,7 +128,7 @@ Mais em [[Home churches no app]] e [[Protótipo]].
 ## Discordâncias e pontos de atenção
 
 1. **6 meses e 3 meses:** a pessoa vira membro no Batismo "com pelo menos 3 meses de igreja" (contexto da conversa), e para liderar precisa ser membro há pelo menos 6 meses (p. 18 impressa). Não se contradizem: são marcos diferentes.
-2. **2 ou 3 visitas:** vale 3 visitas seguidas (ver acima).
+2. **2 ou 3 visitas:** vale 3 visitas seguidas, e o protótipo já usa essa regra desde 16/12/2026 (ver acima).
 3. **"Discipulador" na Jornada:** o passo 11 diz "Torne-se um discipulador", mas na apostila Discipulador é quem já multiplicou 3 vezes. Ver [[Discipulador]].
 4. **"Célula" e "Home Church":** a apostila pede que se diga sempre Home Church (p. 9 impressa), mas usa "célula" em vários trechos, como o bloco "LÍDER DE CÉLULA" do desenho da p. 21 impressa e a regra das faltas da p. 57 impressa. Ver [[Vocabulário BN]].
 
@@ -167,5 +169,6 @@ Mais em [[Home churches no app]] e [[Protótipo]].
 - `docs/_trabalho/contexto-da-conversa.md`: o Yan é líder de home church; decisões da home church no app; membro no Batismo com 3 meses de igreja.
 - `docs/_trabalho/registro-25-11-2026.md`: 3 visitas seguidas substituem as 2; requisitos resumidos.
 - `docs/_trabalho/cultura/cultura-bn-transcricao.json`, slide p. 7, e a arte da Jornada BN enviada pelo Yan (fora do repositório): passos 10 e 11.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: etapa líder de home church (linha 1006); "Depois de 2 visitas confirmadas" e "O líder também marca quem esqueceu o celular" (linha 1174); "Casa de anfitrião" e "Cada líder tem uma home church." (linhas 1177-1185).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026, com os ajustes do mesmo dia (proposta): etapa "líder de home church" (notas, "para que serve" e "quem usa"); "Depois de 3 visitas seguidas confirmadas" e "O líder também marca quem esqueceu o celular" (tela de presença do líder); "Casa de anfitrião" e "Cada líder tem uma home church." (tela editar home church); a mensagem ao aprovar um pedido.
+- Versão 4 do protótipo (commit 6ca5779): a frase antiga "Depois de 2 visitas confirmadas, a pessoa faz check-in direto". Commits ea9ff7f (3 visitas seguidas em todas as telas) e 90cec68 (a mensagem ao aprovar um pedido), de 16/12/2026.
 - `docs/_trabalho/site-atual/textos-pt.txt`, linhas 958-975: detalhe da célula no site atual.

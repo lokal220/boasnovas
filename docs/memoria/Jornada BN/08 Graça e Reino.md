@@ -7,7 +7,7 @@ tags:
   - reino
   - visao
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 3, 4, 7, 29 a 44"
@@ -73,4 +73,4 @@ O protótipo mostra o passo 8 só na lista dos 12 passos, sem nada específico.
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`: p. 3 (visão), p. 4 (quadro de valores), p. 7 (passo 8), p. 29 (Evangelho da Graça), p. 36 e 37 (Evangelho do Reino); lista de dúvidas da parte "organizado" (ligação do passo 8 com esses blocos).
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 9 impressa (visão da Boas Novas Church) e p. 9 e 10 impressas (missão das home churches). A página do PDF é a impressa + 1.
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt`, chaves `home.meta.description` e `home.components.about-us.text.part_1`.
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1110 (lista dos passos).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026: etapa "jornada bn" (lista dos 12 passos).

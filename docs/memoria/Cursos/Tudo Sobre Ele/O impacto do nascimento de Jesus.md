@@ -17,7 +17,7 @@ fontes:
 
 # O impacto do nascimento de Jesus
 
-Esta nota junta duas seções seguidas do curso. "O Impacto do nascimento de Jesus no mundo" (p. 115 a 119) mostra o peso de Jesus na cultura ocidental e no calendário, que conta os anos a partir do seu nascimento. "O Nascimento de Jesus e o Reino inaugurado" (p. 120 a 130) fala da Igreja como Corpo de Cristo, de um Reino baseado no amor sacrificial e no serviço, e do que, segundo o curso, esse Reino inspirou na sociedade, nas universidades, nas artes e na ciência. Termina com a manjedoura de Belém como "o ponto focal da história humana" (p. 129).
+Esta nota junta duas seções seguidas do curso. "O Impacto do nascimento de Jesus no mundo" (p. 115 a 119) mostra o peso de Jesus na cultura ocidental e no calendário, que conta os anos a partir do seu nascimento. "O Nascimento de Jesus e o Reino inaugurado" (p. 120 a 130) fala da Igreja como Corpo de Cristo, de um Reino baseado no amor sacrificial e no serviço, e do que, segundo o curso, esse Reino inspirou na sociedade, nas universidades, nas artes e na ciência. Termina com a manjedoura de Belém como "o ponto focal da história humana" (p. 129) e, no último slide, uma frase de John Donne (p. 130).
 
 ## O Impacto do nascimento de Jesus no mundo (p. 115 a 119)
 
@@ -69,7 +69,7 @@ Esta nota junta duas seções seguidas do curso. "O Impacto do nascimento de Jes
 - [[A plenitude dos tempos]]: a parte anterior do curso, com Gálatas 4:4.
 - [[Evidências históricas e arqueológicas]]: a próxima parte do curso.
 - [[A Encarnação de Deus conosco]]: "o eterno encontra o temporal" (p. 52), ideia que volta na p. 129.
-- [[04 Batismo]]: o passo da Jornada sobre o batismo, citado na p. 122.
+- [[04 Batismo]]: o passo da Jornada sobre o batismo. A p. 122 fala do batismo, mas não da Jornada BN.
 - [[Doutrina]]: o "Evangelho do Reino" da CULTURA BN.
 - [[Perguntas abertas]]: a data do nascimento.
 

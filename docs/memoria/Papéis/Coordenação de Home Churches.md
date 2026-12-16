@@ -7,12 +7,12 @@ tags:
   - estudos
   - app
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 17, 29-30, 51, 55, 56 e 57 impressas"
   - "apostila Ekballo 2026-1, p. 21 e 24 impressas (desenhos, sem a Coordenação)"
   - "CULTURA BN (não cita coordenação)"
-  - "protótipo, painel de home churches da moderação"
+  - "protótipo publicado, versão 5 de 16/12/2026 (painel de home churches da moderação)"
 ---
 
 # Coordenação de Home Churches
@@ -83,4 +83,4 @@ Notas de leitura:
   - p. 57 impressa: controle geral pelo cadastro no app.
 - `docs/_trabalho/cultura/cultura-bn-transcricao.json`: campo "estruturaDaIgreja" (sem coordenador).
 - `docs/referencias/app-bnc/01-menu-mais.jpg` a `06-home.jpg`: prints do app atual; o botão "Home Church" aparece no menu "Mais" (`01-menu-mais.jpg`), sem nenhuma tela de dentro dele.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: painel da moderação (linha 1297) e tela de home churches da moderação (linha 1319).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): painel da moderação (etapa "moderação") e tela "home churches" da moderação, no menu do computador.

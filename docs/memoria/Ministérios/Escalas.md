@@ -8,13 +8,13 @@ tags:
   - whatsapp
   - app
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "registro-25-11-2026 (decisões, Ministérios, Ainda abertas, proposta do Staff e Voluts)"
   - "contexto-da-conversa (escala e respostas do Yan)"
   - "lista do WhatsApp do altar, nov-dez 2026 (só o formato)"
   - "proposta do Staff para as escalas, 25/11/2026"
-  - "protótipo, etapas minha escala e montar a escala"
+  - "protótipo publicado, versão 5 de 16/12/2026 (etapas minha escala e montar a escala; as telas de escala são as da versão 4)"
 ---
 
 # Escalas
@@ -75,11 +75,14 @@ Ver [[Líder de ministério]], [[Modelo Jetro]], [[Unidades]] e [[Decisões]].
 - até a escala ser publicada, a troca é direta, entre voluntários habilitados e sem conflito de horário, e o líder é avisado;
 - depois de publicada, a troca precisa de aprovação;
 - "Ainda falta o Yan confirmar."
+- O protótipo já mostra esse meio-termo desde a versão 4, e a versão 5 manteve: "Troca: antes de a escala ser publicada, é direta; depois de publicada, a liderança aprova." (etapa "minha escala"). Isso vai contra a decisão registrada, "troca direta, sem aprovação do líder", até o Yan confirmar.
 
-**No protótipo** (proposta, a confirmar): cada pessoa vê a sua escala e tem três respostas, "Confirmar presença", "Não consigo dessa vez" e "Pedir troca".
-- Ao pedir troca: "A equipe da recepção vê o pedido e quem puder assume a sua escala."
-- Ao dizer que não consegue: "Tudo bem. Obrigado por avisar com antecedência; seu líder já foi avisado."
+**No protótipo** (proposta, a confirmar): cada pessoa vê a sua escala (no exemplo, "Recepção · porta principal · chegar às 9h") e tem três respostas, "Confirmar presença", "Não consigo dessa vez" e "Pedir substituição". Depois de responder, aparece "Mudar minha resposta".
+- Ao pedir substituição, abre a lista de "Quem está habilitado na recepção e marcou esse dia como livre", com o aviso "Esta escala já foi publicada: a troca vai para a liderança aprovar." Escolhida a pessoa: "Pedido enviado para [nome]. Quando a liderança aprovar, a escala se atualiza."
+- A lista só mostra gente da mesma equipe, como na proposta "quem serve no altar substitui no altar", que ainda está a confirmar.
+- Ao dizer que não consegue: "Tudo bem. O líder fica sabendo e procura outra pessoa.", com um recado opcional e o botão "Avisar o líder". Depois: "Tudo bem. Obrigado por avisar com antecedência; seu líder já foi avisado."
 - Os estados aparecem sempre com cor, ícone e nome: confirmado, aguardando você, não pode e troca pedida.
+- Antes da versão 4, o botão era "Pedir troca", e o pedido ia para a equipe: "A equipe da recepção vê o pedido e quem puder assume a sua escala."
 
 ## Montar a escala
 
@@ -90,14 +93,22 @@ Ver [[Líder de ministério]], [[Modelo Jetro]], [[Unidades]] e [[Decisões]].
 
 Para o registro de 25/11/2026, isso "Responde à pergunta da 'vaga aberta': a escala nasce da disponibilidade de cada um". A pergunta continua aberta até o Yan confirmar.
 
-**No protótipo** (proposta, a confirmar):
-- **Quem serve:** tem "quero servir mais", com os cultos "onde falta gente" e o botão "Quero servir", e as "datas que não posso", com o aviso "O líder não escala você nesses dias."
+**No protótipo** (proposta, a confirmar). Desde a versão 4, as telas seguem esse modelo: "Base: a proposta de 105 itens do Staff. Isto é a fase 1; a parte inteligente completa vem depois." (etapa "montar a escala").
+- **Quem serve:**
+  - marca a "disponibilidade de dezembro" num calendário que mostra só os dias de culto, até o prazo ("até sáb, 28 nov"): "Toque uma vez para 'posso' e de novo para bloquear a data."; escolhe os "turnos que prefiro" (Manhã, Tarde e Noite) e toca em "Enviar disponibilidade";
+  - o aviso da tela: "A escala nunca coloca você numa data bloqueada ou que você não marcou.";
+  - tem ainda "quero servir mais", com os cultos "onde falta gente" e o botão "Quero servir", e as "datas que não posso", com o aviso "O líder não escala você nesses dias."
 - **O líder** (função "líder de escala"):
-  - "Um bloco por culto: quantos confirmaram e quantas vagas faltam.";
-  - "Vaga aberta aparece tracejada.";
-  - para mexer num culto: "Toque para colocar ou tirar da escala. Quem entra recebe o convite no app.";
+  - o painel "escala de dezembro" mostra quantos já marcaram a disponibilidade e as "posições ainda sem gente", com o botão "Lembrar os 6 que faltam";
+  - "Sugerir escala": "A sugestão usa só os dias que cada um marcou, faz rodízio entre as posições e não repete a mesma posição em dois cultos seguidos.";
+  - "Revisar e publicar". Publicada: "a escala travou. Troca agora só com a sua aprovação, e toda mudança fica registrada com quem fez.";
+  - o "pedido de troca" chega para ele com "Aprovar" e "Recusar" (no exemplo, "Felipe está habilitado e marcou o dia como livre");
+  - a "frequência de novembro", sem ranking: "o painel mostra quem precisa de atenção, e o líder conversa.";
+  - embaixo, um bloco por culto, com quantos confirmaram e as vagas abertas em contorno tracejado; para mexer num culto: "Toque para colocar ou tirar da escala. Quem entra recebe o convite no app.";
   - os botões "Lembrar pendentes", "Texto para o grupo" e "Importar lista" ("Cole a lista do WhatsApp e o app entende os nomes e as datas.").
-- **O caminho, no mapa dos processos:** "Fez o Epicentro" → "Líder monta", com as vagas por culto → "Convite", "no app e aviso no WhatsApp" → "A pessoa responde": "confirma, não consegue ou pede troca" → "Lembrete", "para quem não respondeu" → "Serve no culto", e "fica no histórico".
+- **O caminho, no mapa dos processos:** "Marca a disponibilidade", "dias, turnos e bloqueios, com prazo" → "App sugere a escala", "só dias marcados, com rodízio" → "Líder revisa e publica", "a escala trava" → "Aviso e confirmação", "no app; WhatsApp depois" → "Troca", "direta antes de publicar; aprovação depois" → "Serve no culto", e a "presença fica no histórico".
+- **Na apresentação da versão 5,** o "para que serve" da etapa "minha escala": "O voluntário diz em que dias pode servir, confirma a escala e, se não puder, pede para alguém substituir." Quem usa: "Voluntários dos ministérios: altar, Staff e os demais."
+- Antes da versão 4, o caminho começava em "Fez o Epicentro", e o passo seguinte era "Líder monta", com as vagas por culto.
 
 **Três regras que nunca se quebram** (registro de 25/11/2026, tiradas dos problemas do Voluts; proposta, a confirmar):
 - "a escala nunca inclui uma data bloqueada ou não marcada pelo voluntário";
@@ -163,8 +174,8 @@ Lições que valem de qualquer jeito, segundo o mapa: "poucos papéis no banco",
 ## Discordâncias entre as fontes
 
 - **Ferramenta separada ou dentro do app.** A referência visual (coleta de 23/11/2026) sugeria "o sistema de escala como ferramenta de bastidor para voluntários e líderes (app web instalável), com um atalho 'servir' no App BNC". Depois, o projeto virou a reconstrução do app inteiro, e em 25/11/2026 ficou decidido que "tudo fica dentro do app". Vale o mais novo.
-- **Epicentro.** O protótipo diz que "Quem passou pelo Epicentro, o passo 6 da Jornada, pode servir nas escalas", o que funciona como uma trava. A pergunta "trava ou só avisa?" continua aberta, e a recomendação é só avisar no lançamento (proposta, a confirmar). Ver [[06 Epicentro]].
-- **O nome da função.** "Líder de escala" no protótipo e na lista de funções; "líder do ministério" nas respostas de 25/11/2026. Ver [[Líder de ministério]].
+- **Epicentro.** O protótipo diz que "O Epicentro (passo 6) é para quem deseja servir e libera as escalas." (etapa "jornada bn"), e o mapa dos processos põe no Epicentro "libera servir nas escalas", o que funciona como uma trava. A pergunta "trava ou só avisa?" continua aberta, e a recomendação é só avisar no lançamento (proposta, a confirmar). Ver [[06 Epicentro]].
+- **O nome da função.** "Líder de escala" no protótipo e na lista de funções; "líder do ministério" nas respostas de 25/11/2026. Desde a versão 4, a etapa "montar a escala" já usa "líder do ministério" no subtítulo, e o "quem usa" da versão 5 diz "O líder de cada ministério."; a função e a tela continuam "líder de escala". Ver [[Líder de ministério]].
 - **O primeiro desenho do sistema.** O arquivo `SPEC.md` e o código começado antes das decisões de 25/11/2026 deixavam o voluntário entrar sem senha, por um link do grupo, e tratavam o altar como um ministério. As decisões de 25/11/2026 mudaram as duas coisas. Detalhes em [[Escala do altar]].
 
 ## Aberto
@@ -205,12 +216,14 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/contexto-da-conversa.md`: "Quem e o quê" (o começo pelo altar; escalas, "a maior dor"); "Decisões de produto" (escala, formato, regra da véspera, lista do WhatsApp, respostas do Yan de 25/11).
 - `seed/lista-whatsapp-nov-dez-2026.txt`: o formato da lista do altar. Nenhum nome foi copiado.
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: itens 1 a 9, 53, 58, 59, 62, 63, 64 e 75 a 82, e os itens 86 a 92.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta):
-  - linhas 945 e 1007-1008: estados e etapas "minha escala" e "montar a escala";
-  - linhas 1187-1213: telas de quem serve e do líder;
-  - linha 1330: o caminho das escalas no mapa dos processos;
-  - linha 1342: fase "Escalas" do plano;
-  - linhas 1690-1702: respostas, troca, lembrete e texto para o grupo.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta; as telas de escala não mudaram desde a versão 4, commit 6ca5779):
+  - os estados (confirmado, aguardando você, não pode, troca pedida);
+  - etapas "minha escala" e "montar a escala", da parte "escalas dos voluntários" (notas, "para que serve", "quem usa" e "como é hoje");
+  - etapa "jornada bn": o Epicentro libera as escalas;
+  - telas minha escala, disponibilidade, cultos com vaga e escala do altar (a do líder);
+  - telas "mapa dos processos" (o caminho das escalas) e "ordem de construção" (fase "Escalas");
+  - o que cada botão faz: respostas, pedir substituição, disponibilidade, sugerir, publicar, aprovar a troca, lembrar pendentes e texto para o grupo.
+- Versão anterior à 4 do protótipo (commit c10c959): os textos antigos "Pedir troca", "A equipe da recepção vê o pedido e quem puder assume a sua escala." e o caminho que começava em "Fez o Epicentro".
 - `docs/marca/referencia-visual-boas-novas.html`: seção "Sistema de escala" (princípios, mensagens no tom da igreja, telas do MVP) e "sobre o app que já existe".
 - Mapa da VAI DE LOKAL por perfil (arquivo enviado pelo Yan, fora do repositório): seção 7.
 - `.claude/skills/metodo-lokal/SKILL.md`: seção "Mensagem automática".

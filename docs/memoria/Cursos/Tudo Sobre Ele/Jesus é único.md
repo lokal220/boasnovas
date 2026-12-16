@@ -88,7 +88,7 @@ A seção "Jesus é único." (p. 62 a 78) é a mais longa do curso, com 17 slide
 ## Pontos de atenção
 
 - **Graça:** a apresentação CULTURA BN também ensina que a salvação é presente de Deus, e não esforço humano ("Evangelho da Graça"). Ver [[Doutrina]].
-- **Trindade:** a nota [[Doutrina]] registra que a CULTURA BN não traz uma declaração de fé formal sobre a Trindade. Este curso fala dela na p. 64 e na p. 70.
+- **Trindade:** a nota [[Doutrina]] registra que a CULTURA BN não traz uma declaração de fé formal sobre a Trindade. Este curso fala dela na p. 64 e na p. 70, e chama Deus de "triúno" na p. 65.
 
 ## Ligações
 

@@ -14,10 +14,10 @@ atualizado: 2026-12-16
 fontes:
   - "contexto-da-conversa (Quem e o quê: Kids; Decisões de produto: funções e Kids)"
   - "registro-25-11-2026 (Kids: inspiração no My Kids, seção inteira)"
-  - "protótipo v4, etapas 10 e 11 (linhas 1019-1020)"
-  - "protótipo v4, telas kids e kids-balcao (linhas 1256-1272), etiqueta (linhas 1076-1077), ações do kids (linhas 1754-1758)"
-  - "protótipo v4, home (linhas 1094-1096), Mais (linha 1329), painel da moderação (linhas 1336-1343), registro de acessos (linha 1365)"
-  - "protótipo v4, mapa dos processos (linha 1372) e plano de construção (linha 1383)"
+  - "protótipo v5 de 16/12/2026 (telas do Kids iguais às da v4), etapas kids · família e kids · balcão"
+  - "protótipo v5, telas kids e kids-balcao, etiqueta, mensagens dos botões do kids"
+  - "protótipo v5, home, Mais, painel da moderação, pessoas e funções, registro de acessos"
+  - "protótipo v5, mapa dos processos e ordem de construção"
   - "workflow wf_bb305543 (rascunhos de perfis A, B e C, não aprovados)"
   - "SPEC.md (seção 1, Produto)"
   - "skill metodo-lokal (Mensagem automática; Segredo e dado pessoal)"
@@ -36,28 +36,29 @@ Esta nota mostra como o Kids aparece no app novo, tela por tela. A decisão é c
 
 ## O caminho no protótipo
 
-O mapa dos processos resume o Kids em cinco passos (linha 1372):
+O mapa dos processos resume o Kids em cinco passos (tela "mapa dos processos"):
 
 **Check-in** ("os pais, pelo app") → **Balcão confirma** ("e imprime as etiquetas") → **Na sala** ("alergias à vista da equipe") → **Retirada** ("só com o código do responsável") → **Registro de entrega** ("não se apaga").
 
-As duas etapas do Kids no protótipo trazem estas notas (linhas 1019-1020):
-- **Etapa 10, "kids · família", vista como membro:** "Os pais fazem o check-in dos filhos pelo app."; "Cada entrada gera um código de retirada. Só quem tem o código retira."; "Alergias e cuidados aparecem para a equipe na hora da entrada."
-- **Etapa 11, "kids · balcão", vista como equipe do kids:** "A equipe confirma a entrada e imprime as etiquetas: uma na criança e outra com o responsável, com o mesmo código."; "Na saída, confere o código do responsável."; "Toda entrega fica registrada (a quem, a hora e quem conferiu) e não pode ser apagada."
+Na versão 5, as duas etapas do Kids formam a parte "kids" (etapas 16 e 17 das 21) e trazem estas notas:
+- **Etapa "kids · família", vista como membro:** "Os pais fazem o check-in dos filhos pelo app."; "Cada entrada gera um código de retirada. Só quem tem o código retira."; "Alergias e cuidados aparecem para a equipe na hora da entrada." Para que serve: "Dá segurança aos pais: eles fazem o check-in dos filhos pelo celular, e só quem tem o código retira a criança." Quem usa: "Pais e responsáveis." Como é hoje: "Hoje o Kids usa um app separado, o My Kids, que serviu de inspiração."
+- **Etapa "kids · balcão", vista como equipe do kids:** "A equipe confirma a entrada e imprime as etiquetas: uma na criança e outra com o responsável, com o mesmo código."; "Na saída, confere o código do responsável."; "Toda entrega fica registrada (a quem, a hora e quem conferiu) e não pode ser apagada." Para que serve: "A tela da equipe na entrada da sala: confirma a chegada, imprime as etiquetas e confere o código na saída." Quem usa: "Equipe do Kids."
+- **Na capa da versão 5**, em "o que muda para a igreja": hoje, "O Kids usa um app separado, o My Kids."; no app, "Check-in pelos pais, etiqueta impressa e retirada só com o código, dentro do app da igreja."
 
 O passo "Na sala" não tem tela própria: as alergias aparecem no balcão, na hora da entrada.
 
 ## Tela por tela (protótipo, proposta)
 
-Todos os nomes são de exemplo: o protótipo avisa que usa "dados de exemplo (nenhuma pessoa real)" (linha 958). A família é a "Família Prado", e a pessoa da equipe é "Juliana Rocha".
+Todos os nomes são de exemplo: o protótipo avisa, na capa e no painel, "dados de exemplo · nenhuma pessoa real". A família é a "Família Prado", e a pessoa da equipe é "Juliana Rocha".
 
 ### Por onde se chega
 
-- **Quem tem conta:** pelo atalho "Kids" na home, entre Home church, Escala, Oração, Jornada e Contribua (linha 1096), ou pelo item "Kids" no menu do Mais (linha 1329).
-- **Quem é da equipe do kids:** pelo cartão "suas funções" na home, que mostra "Equipe do kids", a área "Balcão de entrada" e o lembrete "domingo · culto das 10h" (linhas 971 e 1094).
-- **A moderação:** pelo item "Kids" do painel no computador, que abre direto o balcão (linha 1336).
-- **Quem não tem a função:** vê o aviso "esta área é de quem tem a função “equipe do kids”" e "A moderação liga as funções em qualquer conta. O login continua o mesmo." (linha 1050)
+- **Quem tem conta:** pelo atalho "Kids" na home, entre Home church, Escala, Oração, Jornada e Contribua, ou pelo item "Kids" no menu do Mais.
+- **Quem é da equipe do kids:** pelo cartão da função na home, que mostra "Equipe do kids · Balcão de entrada" e o lembrete "domingo · culto das 10h"; e pelo bloco "suas funções" do Mais, com "Equipe do kids" e "Balcão de entrada".
+- **A moderação** (no protótipo, o perfil "pastores (moderação)"): pelo item "Kids" do menu do painel no computador, que abre direto o balcão.
+- **Quem não tem a função:** vê o aviso "esta área é de quem tem a função “equipe do kids”" e "A moderação liga as funções em qualquer conta. O login continua o mesmo."
 
-### Os pais: "seus filhos" (linhas 1256-1261)
+### Os pais: "seus filhos" (tela kids · família)
 
 1. **Os filhos:** "Miguel · 4 anos", "Sala Maternal", com o alerta "alergia a amendoim"; e "Alice · 7 anos", "Sala Kids 2".
 2. **O check-in:** um cartão "domingo, 29 nov · culto das 10h" com "Faça antes de chegar e só confirme no balcão." e o botão "Fazer check-in dos dois". Depois do toque: "Check-in feito. Leve as crianças até o balcão do kids."
@@ -65,22 +66,22 @@ Todos os nomes são de exemplo: o protótipo avisa que usa "dados de exemplo (ne
 4. **Quem pode retirar:** "Ana Luiza Prado · você" e "Carlos Prado · pai", os dois marcados como "autorizado".
 5. **Mais uma pessoa:** o botão "Adicionar pessoa autorizada" explica: "Cadastra outra pessoa autorizada, com foto do documento conferida pela equipe."
 
-### A equipe: o balcão de entrada (linhas 1263-1272)
+### A equipe: o balcão de entrada (tela kids · balcão)
 
 1. **O culto:** "kids · balcão de entrada", "domingo, 29 nov", "Culto das 10h · BN Estoril".
 2. **As salas e a lotação:** Maternal "8 de 12", Kids 1 "10 de 15" e Kids 2 "6 de 15". São exemplos: as salas reais ainda não foram informadas.
 3. **A busca:** "Buscar família ou código".
 4. **Chegando agora:** a Família Prado com o selo "check-in feito no app", cada criança com a sala e a alergia à vista, e o botão "Confirmar entrada". Depois do toque: "Entrada confirmada. Miguel na Maternal, Alice na Kids 2.", e o selo muda para "na sala".
 
-### As etiquetas (linhas 1076-1077 e 1268)
+### As etiquetas (tela kids · balcão)
 
 - Depois da entrada, a tela mostra as etiquetas: uma para cada criança e uma para o responsável. Todas têm o mesmo código, "4821", como diz o comentário do código: "a da criança e a do responsável têm o mesmo código".
 - A da criança leva o nome, a sala, o código, a alergia (quando há) e "29/11 · 10h · BN Kids". A do responsável leva "Família Prado", "Responsável" e "Comprovante de retirada".
 - O botão "Imprimir etiquetas" mostra "Imprimindo 3 etiquetas: Miguel, Alice e o comprovante do responsável." e vira "Etiquetas impressas".
-- As etiquetas aparecem sempre em fundo claro, mesmo no tema escuro, porque são "papel impresso" (comentário do estilo, linha 530).
+- As etiquetas aparecem sempre em fundo claro, mesmo no tema escuro, porque são "papel impresso" (comentário do estilo das etiquetas).
 - O protótipo não fala com nenhuma impressora: ele não tem nada conectado. O modelo da impressora é uma das decisões da fase do Kids.
 
-### A retirada (linhas 1269-1272)
+### A retirada (tela kids · balcão)
 
 1. A equipe digita o "Código do responsável" e toca em "Conferir código".
 2. A tela responde: "Código confere. Miguel e Alice · responsável: Ana Luiza Prado."
@@ -90,18 +91,19 @@ Todos os nomes são de exemplo: o protótipo avisa que usa "dados de exemplo (ne
 
 ### Na moderação
 
-- O painel mostra "64" "crianças com check-in no último domingo", com o selo "números de exemplo" (linhas 1338 e 1343).
-- Em "Pessoas e funções", Juliana Rocha aparece com a função de equipe do kids, e o registro de acessos mostra "Ligou “Equipe do kids” para Juliana Rocha" (linhas 999 e 1365, exemplos).
+- O painel mostra "64" "crianças com check-in no último domingo", com o selo "números de exemplo".
+- Em "Pessoas e funções", Juliana Rocha aparece com a função de equipe do kids, e o registro de acessos mostra "Ligou “Equipe do kids” para Juliana Rocha" (exemplos).
+- Na capa da versão 5, em "quem é quem no app", as funções são ligadas "pelos pastores": "Uma conta comum ganha uma função ligada pelos pastores: líder de home church, líder de escala, equipe do Kids, intercessão ou comunicação."
 
 ### No site
 
-A seção do app no site diz: "Home churches no mapa, suas escalas, o check-in do kids, agenda, palavras e a sua Jornada BN num app só." (linha 1583). Ver [[Site Boas Novas]].
+A seção do app no site ("baixe o aplicativo") diz: "Home churches no mapa, suas escalas, o check-in do kids, agenda, palavras e a sua Jornada BN num app só." Ver [[Site Boas Novas]].
 
 ## O que o protótipo tem e o que a recomendação pede
 
 O registro de 25/11/2026 compara o protótipo com o que o site do My Kids diz que faz e recomenda o que trazer e onde ir além. Tudo é proposta, a confirmar. O que o My Kids faz está em [[My Kids]].
 
-| Assunto | Protótipo v4 | Recomendação (registro de 25/11/2026) |
+| Assunto | Protótipo (v4 e v5) | Recomendação (registro de 25/11/2026) |
 |---|---|---|
 | Cadastro da família | os filhos e a lista "quem pode retirar" na tela dos pais | "cadastro único da família com a lista de quem pode retirar" |
 | Saída | confere só o código | "conferir o código e também se a pessoa está na lista" |
@@ -124,7 +126,7 @@ Sobre as boas-vindas: o método diz que "Mensagem que não é aviso de serviço 
 
 É o ponto mais sensível do módulo e ainda não foi decidido.
 
-**No protótipo:** o balcão exige a função "equipe do kids", mas quem tem a moderação passa por todas as travas, inclusive a do balcão (linha 1044). A função é ligada conta por conta e vale sempre, não só no dia em que a pessoa serve.
+**No protótipo:** o balcão exige a função "equipe do kids", mas quem tem a moderação passa por todas as travas, inclusive a do balcão (a regra de acesso do protótipo). A função é ligada conta por conta e vale sempre, não só no dia em que a pessoa serve.
 
 **Na recomendação do registro** (25/11/2026, "Cuidado com os dados (LGPD)"):
 - "dado de criança só aparece para a equipe do kids em serviço naquele culto";
@@ -169,7 +171,7 @@ Nesses rascunhos aparece "Kelly" para a pastora: o nome certo é Pra. Kelle. Ver
 
 ## Aberto
 
-1. As salas, as faixas de idade e o modelo da impressora de etiqueta: é o que o plano pede para a liderança decidir antes da fase do Kids ("Salas, faixas de idade e o modelo da impressora de etiqueta.", linha 1383).
+1. As salas, as faixas de idade e o modelo da impressora de etiqueta: é o que o plano pede para a liderança decidir antes da fase do Kids ("Salas, faixas de idade e o modelo da impressora de etiqueta.", tela "ordem de construção").
 2. Se a saída confere só o código ou também a lista de quem pode retirar.
 3. Quem vê os dados das crianças: só a equipe em serviço naquele culto, também o líder do kids, os pastores, a moderação ou o secretário.
 4. Se a equipe do kids é uma função fixa ou um poder que vem da escala do dia.
@@ -177,6 +179,7 @@ Nesses rascunhos aparece "Kelly" para a pastora: o nome certo é Pra. Kelle. Ver
 6. Se "chamar o responsável" usa o WhatsApp ou um aviso do próprio app.
 7. Quais itens da recomendação entram na primeira versão: visitante por QR, painel em tempo real, relatórios para a Consolidação e boas-vindas no WhatsApp.
 8. A ordem do plano (o Kids como fase 4, depois das escalas) ainda está "para aprovação".
+9. Quem liga a função "equipe do kids" numa conta: os pastores (moderação), como diz a capa da versão 5, ou o líder do Kids, como o líder de cada ministério coloca as pessoas na equipe.
 
 Essas perguntas também estão em [[Perguntas abertas]].
 
@@ -199,24 +202,20 @@ Essas perguntas também estão em [[Perguntas abertas]].
 
 - `docs/_trabalho/contexto-da-conversa.md`: "Quem e o quê" (Kids com check-in, controle dos pais e retirada); "Decisões de produto" (função "equipe do kids"; etiqueta na impressora de etiquetas; My Kids como inspiração).
 - `docs/_trabalho/registro-25-11-2026.md`: seção "Kids: inspiração no My Kids (pedido do Yan, 25/11/2026)" inteira ("Ainda não construir", o que o site do My Kids diz que faz, o que o protótipo já tem, a recomendação para trazer, onde ir além, cuidado com os dados).
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 4 (proposta):
-  - linha 958: aviso de dados de exemplo;
-  - linhas 964, 971 e 999: a equipe do kids nos perfis, nas funções e na lista de pessoas;
-  - linhas 1019-1020: etapas "kids · família" e "kids · balcão";
-  - linha 1044: a moderação passa por todas as travas;
-  - linha 1050: aviso para quem não tem a função;
-  - linhas 1076-1077: a etiqueta;
-  - linhas 1094 e 1096: cartão da função e atalho na home;
-  - linhas 1256-1261: a tela dos pais;
-  - linhas 1263-1272: o balcão de entrada e a retirada;
-  - linha 1329: o item "Kids" no Mais;
-  - linhas 1336-1343: o menu e o painel da moderação;
-  - linha 1365: o registro de acessos;
-  - linha 1372: o caminho do Kids no mapa dos processos;
-  - linha 1383: a fase "Kids" do plano de construção;
-  - linha 1583: a frase do site sobre o app;
-  - linhas 1754-1758: as mensagens de cada botão do Kids;
-  - linha 530: o estilo das etiquetas.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta; as telas do Kids não mudaram desde a versão 4):
+  - capa: aviso de dados de exemplo, "o que muda para a igreja" e "quem é quem no app";
+  - a equipe do kids nos perfis, nas funções e na lista de pessoas;
+  - etapas "kids · família" e "kids · balcão" (notas, "para que serve", "quem usa" e "como é hoje");
+  - a regra de acesso: a moderação passa por todas as travas;
+  - aviso para quem não tem a função;
+  - a etiqueta e o estilo das etiquetas;
+  - cartão da função e atalho na home; o item "Kids" e o bloco "suas funções" no Mais;
+  - telas kids · família e kids · balcão (entrada, etiquetas e retirada);
+  - o menu, o painel e o registro de acessos da moderação;
+  - o caminho do Kids no mapa dos processos;
+  - a fase "Kids" da ordem de construção;
+  - a frase do site sobre o app;
+  - as mensagens de cada botão do Kids.
 - `docs/_trabalho/workflows/wf_bb305543-d07-journal.jsonl`: rascunhos de perfis A, B e C (privacidade dos dados das crianças; o balcão do kids no desenho C; o secretário). Não aprovados.
 - `SPEC.md`: seção 1, "Produto" (o sistema de escalas "já nasce para vários ministérios").
 - `.claude/skills/metodo-lokal/SKILL.md`: seções "Mensagem automática" e "Segredo e dado pessoal".

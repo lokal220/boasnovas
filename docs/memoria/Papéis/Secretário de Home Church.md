@@ -7,7 +7,7 @@ tags:
   - relatorios
   - whatsapp
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1, p. 20 impressa"
   - "apostila Ekballo 2026-1, p. 17, 28, 45, 49, 57 e 61 impressas"
@@ -55,6 +55,7 @@ O checklist completo está em [[Checklist do líder]].
 ## No app
 
 - O protótipo não tem o Secretário como função. No protótipo, quem abre a lista de presença é o líder, e cada pessoa marca "Estou aqui".
+- A versão 5 (16/12/2026) cita o Secretário só para contar como é hoje, na etapa "participar e marcar presença": "Hoje o secretário de cada home church manda a lista da semana pelo WhatsApp (apostila Ekballo)." A capa repete a frase em "o que muda para a igreja", e diz que no app "A pessoa acha a home church mais perto no mapa e pede para participar. O líder aprova e a presença fica registrada."
 - A apostila liga o app ao controle das home churches: é pelo cadastro completo que o líder inclui o participante, "o que é muito importante para o controle geral da Coordenação de Home Churches" (p. 57 impressa). Ver [[Coordenação de Home Churches]].
 - **Aberto:** se o Secretário terá uma função no app para preencher o relatório, cuidar da lista de presença e ver os aniversários; e onde os relatórios são preenchidos hoje, que a apostila não diz. Ver [[Home churches no app]] e [[Perguntas abertas]].
 
@@ -80,4 +81,4 @@ O checklist completo está em [[Checklist do líder]].
   - p. 57 impressa: regra das 3 semanas; cadastro no app e controle da Coordenação;
   - p. 61 impressa: checklist (véspera, dia e dia seguinte).
 - `docs/_trabalho/registro-25-11-2026.md`: o secretário que os Pastores Presidentes podem autorizar, ainda em branco.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, linha 1160 em diante: lista de presença aberta pelo líder ("Estou aqui").
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "líder de home church" e tela de presença do líder (lista aberta pelo líder, "Estou aqui"); o "como é hoje" da etapa "participar e marcar presença" e o quadro "o que muda para a igreja", na capa.

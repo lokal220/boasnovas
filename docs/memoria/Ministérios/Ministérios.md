@@ -7,7 +7,7 @@ tags:
   - servir
   - voluntarios
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "registro-25-11-2026 (decisões, Ministérios e Ainda abertas)"
   - "contexto-da-conversa (escalas: respostas do Yan)"
@@ -158,7 +158,7 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/cultura/cultura-bn-transcricao.json`: p. 7 (Epicentro), p. 21, p. 25 e p. 43 (servir); o tema "ministerios" vazio e a dúvida "o documento não nomeia nenhum ministério nem área de serviço".
 - `docs/_trabalho/proposta-staff-escalas-2026-11-25.md`: itens 71 e 72.
 - `docs/marca/referencia-visual-boas-novas.html`: seção "Sistema de escala" (exemplos de função e o aviso "Nomes, datas e números são exemplos").
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html`: funções (linhas 958-965), seção "sirva" do site (linhas 1504-1512 e 1584-1588) e plano de construção (linhas 1341-1342).
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): a lista de funções; a seção "sirva" do site e a folha do "Quero servir", na etapa "o site"; a tela "ordem de construção".
 - `docs/referencias/app-bnc/02-menu-mais-perfil.jpg`: o item "Kids" no menu do app atual.
 - Arte da Jornada BN (imagem enviada pelo Yan, fora do repositório): passo 6.
 - Lista geral das fontes: [[Fontes]].

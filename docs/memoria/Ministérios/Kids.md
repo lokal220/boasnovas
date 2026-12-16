@@ -8,12 +8,12 @@ tags:
   - check-in
   - lgpd
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "registro-25-11-2026 (Kids: inspiração no My Kids)"
   - "contexto-da-conversa (decisões de produto)"
   - "print do app atual, 02-menu-mais-perfil.jpg"
-  - "protótipo, telas kids, kids-balcão e plano"
+  - "protótipo publicado, versão 5 de 16/12/2026 (telas kids, kids-balcão e plano; as telas do Kids não mudaram desde a versão 4)"
 ---
 
 # Kids
@@ -130,12 +130,12 @@ Essas perguntas também estão em [[Perguntas abertas]].
 - `docs/_trabalho/registro-25-11-2026.md`: seção "Kids: inspiração no My Kids (pedido do Yan, 25/11/2026)" inteira (uso do My Kids por fora, o que o site do My Kids diz que faz, o que o protótipo já tem, a recomendação para trazer, onde ir além, cuidado com os dados); seção "Voluts" (a mesma empresa do My Kids); seção "Ministérios (escalas)" (ministérios citados).
 - `docs/_trabalho/contexto-da-conversa.md`: "Quem e o quê" (Kids com check-in, controle dos pais e retirada); "Decisões de produto" (função "equipe do kids"; etiqueta na impressora).
 - `docs/referencias/app-bnc/02-menu-mais-perfil.jpg`: o item "Kids" no "Menu mais" do app atual.
-- `docs/_trabalho/prototipo/prototipo-boasnovas.html` (proposta):
-  - linhas 1009-1010: etapas "kids · família" e "kids · balcão";
-  - linhas 1215-1220: tela dos pais;
-  - linhas 1222-1229: balcão de entrada e retirada;
-  - linha 1034: quem tem a moderação abre todas as funções;
-  - linha 1331: o caminho do Kids no mapa dos processos;
-  - linha 1342: fase "Kids" do plano.
+- `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta; as telas do Kids não mudaram desde a versão 4, commit 6ca5779):
+  - etapas "kids · família" e "kids · balcão", da parte "kids";
+  - tela kids · família (a dos pais);
+  - tela kids · balcão (entrada e retirada);
+  - a regra de acesso: quem tem a moderação passa por todas as travas;
+  - o caminho do Kids na tela "mapa dos processos";
+  - fase "Kids" na tela "ordem de construção".
 - `.claude/skills/metodo-lokal/SKILL.md`: seções "Mensagem automática" e "Segredo e dado pessoal".
 - Lista geral das fontes: [[Fontes]].

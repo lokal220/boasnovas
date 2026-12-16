@@ -7,14 +7,14 @@ tags:
   - cursos
   - cores
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026 (marca BNC//26), enviada pelo Yan em 25/11/2026"
   - "apresentação CULTURA BN, p. 7"
   - "apostila Ekballo 2026-1, p. 18 impressa"
   - "contexto-da-conversa e registro-25-11-2026"
   - "print 04-agenda-lista (app atual)"
-  - "protótipo (listas JORNADA, JVIV e JCOR)"
+  - "protótipo, versão 5 de 16/12/2026 (listas JORNADA, JVIV e JCOR)"
 ---
 
 # Jornada BN
@@ -179,4 +179,4 @@ Estas perguntas também vão para [[Perguntas abertas]].
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md`, "Ainda abertas", item 5 (Epicentro).
 - **Prints do app atual:** `docs/referencias/app-bnc/04-agenda-lista.jpg` (eventos da agenda), `01-menu-mais.jpg` e `02-menu-mais-perfil.jpg` (itens do menu).
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt` (busca por "jornada": só a frase genérica "nessa nova jornada", do formulário "Aceitar Jesus").
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`: linha 295 (comentário das cores), linhas 1107 a 1121 (listas JORNADA, JVIV, JCOR e JANOT e a tela da Jornada, com a frase completada com "fé"), linha 1003 (notas do roteiro), linha 1079 (cadastro), linha 1097 (barra na home), linhas 1314 a 1316 (quadro da moderação), linha 1328 (fluxo), linha 1379 (anotações no site), linhas 1453 a 1457 (seção do site), linha 1722 ("Confirmar batismo").
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): os comentários das cores no código; etapa "jornada bn" (notas da etapa, listas JORNADA, JVIV, JCOR e JANOT e a tela "jornada bn", com a frase completada com "fé"); etapa "entrar no app" (cadastro, passo 4, "sua chegada"); etapa "home" (barra da Jornada); etapa "moderação" (tela "Jornada BN" da moderação, com "Confirmar batismo"); tela "mapa dos processos" (processo "jornada bn"); etapa "o site" (seção "jornada bn", com as anotações da lista SITE_JNOTA, e os cards da seção "agenda").

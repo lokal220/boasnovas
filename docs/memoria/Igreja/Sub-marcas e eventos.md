@@ -6,7 +6,7 @@ tags:
   - sub-marcas
   - pix
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "referência visual oficial, seções 'Marca e tom', 'Cores' e 'Galeria'"
   - "prints do app atual, 04-agenda-lista.jpg e 05-agenda-destaque.jpg"
@@ -131,5 +131,5 @@ A apostila pede que o líder de home church participe dos "eventos-chave (Imers�
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`, p. 18 impressa (Fundamentos BN), p. 27 impressa (eventos-chave), p. 43 impressa (S.O.S). A página do PDF é a impressa + 1.
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt`, chaves `event-payment.tickets-resume.pix.*` (Pix de eventos), `mattooltip-administrative-fee-message` (taxa por ingresso), `ticket-per-user` e `ticket-per-CPF`, `my-tickets.*`, `donations.static.*` (formas de contribuir); sobras de outra igreja em `services-section`, `extra-components` e `donations.text.part_1`.
 - **Contexto:** `docs/_trabalho/contexto-da-conversa.md` (eventos pagos e fluxograma).
-- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, etapas `eventos` e `contribua`, lista `FLUXOS`, rodapé do site e plano de fases (proposta).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, etapas `eventos` e `contribua`, lista `FLUXOS`, rodapé do site e a etapa "ordem de construção" (proposta).
 - Lista geral das fontes: [[Fontes]].

@@ -5,7 +5,7 @@ tags:
   - vocabulario
   - glossario
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "apostila Ekballo 2026-1 (páginas indicadas em cada termo)"
   - "apresentação CULTURA BN (páginas indicadas em cada termo)"
@@ -50,7 +50,7 @@ Como ler as fontes: "p. N" sem outra indicação é página da apresentação CU
 - **BN School.** A escola da igreja, que oferece cursos e imersões: o Fundamentos BN, "mensal e gratuitamente à toda igreja", e o Ekballo, "também oferecido gratuitamente" (p. 18 impressa). Os líderes de home church são "capacitados pela BN School" (p. 11 impressa). O site atual tem uma área "BN School" com planos de assinatura. Ver [[BN School]].
 - **Fundamentos BN.** Imersão "oferecida na 'Jornada BN', pela BN School, mensal e gratuitamente à toda igreja"; é requisito para ser líder de home church (p. 18 impressa). Na agenda do app: "Fundamentos BN Estoril - Novembro". Ver [[Fundamentos BN]].
 - **Imersão.** Formato de curso que a igreja usa: o líder deve "Fazer os cursos e imersões oferecidos pela BN School" (p. 27 impressa). Exemplos: Fundamentos BN e Imersão É Tudo Sobre Ele. Ver [[BN School]].
-- **Imersão É Tudo Sobre Ele.** O curso do passo 2 da Jornada, com 149 slides. A leitura ainda está em andamento, e as notas dele entram depois. Ver [[Imersão É Tudo Sobre Ele]] e [[02 Tudo sobre Jesus]].
+- **Imersão É Tudo Sobre Ele.** O curso do passo 2 da Jornada, com 149 slides. A transcrição está completa, e o conteúdo, módulo por módulo, está nas notas ligadas à nota do curso. Ver [[Imersão É Tudo Sobre Ele]] e [[02 Tudo sobre Jesus]].
 - **Cultura BN e BN Culture.** "Cultura BN" é o passo 3 da Jornada e o título da apresentação de cultura, de 56 páginas. "BN Culture" é um item do menu do app atual. Ver [[03 Cultura BN]], [[Apresentação Cultura BN]] e [[App atual (InChurch)]].
 - **Seminário BN.** Passo 12 (p. 7). A igreja também tem o Seminário Teológico Boas Novas, com turma 2027; as fontes não dizem se são a mesma coisa. Ver [[12 Seminário BN]] e [[Sub-marcas e eventos]].
 - **Classe de Batismo.** Item da agenda do app atual ("Classe de Batismo - Estoril"). Ver [[04 Batismo]].
@@ -88,7 +88,7 @@ Como ler as fontes: "p. N" sem outra indicação é página da apresentação CU
 - **Escala.** A lista de quem serve em cada culto, no formato "Função · BN Unidade · Dia | hora". Fora dos dias fixos, "a escala será feita um dia antes". Ver [[Escalas]].
 - **Escala do altar.** A escala dos homens que servem no altar; hoje é uma lista no WhatsApp em que cada um põe o nome no dia em que pode servir. Ver [[Escala do altar]].
 - **Pedaço.** Palavra usada nas decisões de 25/11/2026 para uma equipe dentro do ministério, "com alguém que cuida só dele" (exemplo: a escala dos homens do altar). "O pedaço pode ser ministério e unidade juntos." Ver [[Escalas]] e [[Unidades]].
-- **Troca e pedido de substituição.** Por enquanto, a troca de escala é direta, sem aprovação do líder; quem não puder servir no dia que confirmou pede a outro membro que serve na igreja para ficar no lugar (decisão de 25/11/2026). Ver [[Escalas]] e [[Decisões]].
+- **Troca e pedido de substituição.** Por enquanto, a troca de escala é direta, sem aprovação do líder; quem não puder servir no dia que confirmou pede a outro membro que serve na igreja para ficar no lugar (decisão de 25/11/2026). O mesmo registro propõe um meio-termo, por causa da proposta do Staff: troca direta até a escala ser publicada e, depois, com aprovação. O protótipo usa esse meio-termo desde a versão 4, e lá o botão se chama "Pedir substituição"; falta o Yan confirmar (proposta, a confirmar). Ver [[Escalas]] e [[Decisões]].
 - **Moderação.** O nível de acesso que liga funções nas contas comuns. Os Pastores Presidentes são a moderação e podem autorizar um secretário, cujas permissões ainda não foram definidas (contexto e registro). Ver [[Moderação do app]] e [[Perfis e permissões]].
 - **Kids.** O cuidado das crianças. O app atual tem um item "Kids", mas a igreja usa o app My Kids por fora para o controle das crianças (registro de 25/11/2026). Ver [[Kids]], [[Kids no app]] e [[My Kids]].
 - **App BNC (App Boas Novas Church).** O app atual da igreja, feito na plataforma InChurch. Ver [[App atual (InChurch)]].
@@ -138,7 +138,8 @@ Como ler as fontes: "p. N" sem outra indicação é página da apresentação CU
 - **Apostila Ekballo 2026-1:** `docs/_trabalho/ekballo/apostila-ekballo-2026-1.txt`. Páginas impressas citadas: 5 e 6 (igreja em células), 7 (modelo Jetro), 8 e 9 (Ekballo), 9 (home church, célula, multiplicação, missão das home churches), 10 (culto, estratégia, missão), 11 (o que são as home churches), 16 e 17 (tipos), 17 (líder, Coordenação), 18 e 19 (requisitos, BN School, Fundamentos BN, LT), 19 e 20 (anfitrião), 20 (secretário, membros), 21 e 22 (discipulador, rede), 22 (ministro), 23 (Pastor de Rede, Pastores Presidentes), 24 (organograma, sigla BNC), 27 (compromissos, cultos, reunião mensal, eventos-chave, imersões), 29 (estudos da Coordenação), 32 ("boa notícia"), 43 (S.O.S.), 49 (consolidação), 57 (regras), 61 (checklist). A página do PDF é a impressa + 1.
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`, p. 4, 5, 6, 7, 8, 10, 11, 13, 14, 24, 26, 27, 29, 36, 37, 41 a 43, 45, 51 e 53, além da lista "vocabulario" da transcrição.
 - **Arte da Jornada BN de 2026:** imagem enviada pelo Yan em 25/11/2026 (upload `cd5a0a73-image.jpg`, fora do repositório): nomes e frases dos passos, texto de apresentação cortado, marca "BNC//26".
-- **Decisões e contexto:** `docs/_trabalho/registro-25-11-2026.md` (ministérios, Staff e Uleica, pedaço, troca, moderação, Epicentro, Kids e My Kids) e `docs/_trabalho/contexto-da-conversa.md` (membro com 3 meses, moderação, formato da escala).
+- **Decisões e contexto:** `docs/_trabalho/registro-25-11-2026.md` (ministérios, Staff e Uleica, pedaço, troca e o meio-termo da proposta do Staff, moderação, Epicentro, Kids e My Kids) e `docs/_trabalho/contexto-da-conversa.md` (membro com 3 meses, moderação, formato da escala).
+- **Protótipo:** `docs/_trabalho/prototipo/prototipo-boasnovas.html`, versão 5 de 16/12/2026 (proposta): etapa "minha escala" (troca e "pedir substituição").
 - **Prints do app atual:** `docs/referencias/app-bnc/01-menu-mais.jpg` e `02-menu-mais-perfil.jpg` (BN Culture, Kids, Trilhas, Pedidos de oração), `04-agenda-lista.jpg` e `05-agenda-destaque.jpg` (agenda), `06-home.jpg` (cultos fixos).
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt`, chaves `home.meta.description`, `navigation.subscriptions.label` (BN School), `cells.search.network` (filtro "Rede"), `request-types.*` (categorias de pedido de oração), `preaches-series.*` (séries de palavras) e `donations.static.*` (contribua).
 - **Referência visual oficial:** `docs/marca/referencia-visual-boas-novas.html`, seções "Marca e tom" e "Cores" (sub-marcas, burst, wordmark, BN Estoril).
