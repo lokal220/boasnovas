@@ -6,18 +6,34 @@ tags:
   - jornada-bn
   - passo-02
   - jesus
-status: aberto
-atualizado: 2026-11-25
+status: confirmado
+atualizado: 2026-12-16
 fontes:
   - "PDF Imersão É Tudo Sobre Ele (149 slides): dados do arquivo e capa"
   - "transcrição do curso (imersao-tudo-sobre-ele-transcricao.json), resumo geral e módulos"
+  - "transcrição do curso, texto dos slides p. 1 a 149 (base das notas de conteúdo, pasta Tudo Sobre Ele)"
   - "apresentação CULTURA BN, p. 7 (passo 2, 'TUDO SOBRE ELE')"
   - "registro-25-11-2026"
 ---
 
 # Imersão É Tudo Sobre Ele
 
-Registro inicial. A Imersão É Tudo Sobre Ele é o curso do passo 2 da Jornada BN, o passo que a arte de 2026 chama de "Tudo sobre Jesus" e a apresentação CULTURA BN chama de "Tudo sobre Ele" (p. 7). O material é um PDF de 149 slides enviado pelo Yan, e o fio de todo ele é que Jesus é o centro de tudo ("cristocentrismo"). A leitura estava em andamento quando esta memória começou; a transcrição completa ficou pronta no fim da tarde de 25/11/2026. As notas detalhadas sobre o conteúdo entram depois. Por isso esta nota fica como aberta: aqui está só o que identifica o curso e um índice dos módulos.
+A Imersão É Tudo Sobre Ele é o curso do passo 2 da Jornada BN, o passo que a arte de 2026 chama de "Tudo sobre Jesus" e a apresentação CULTURA BN chama de "Tudo sobre Ele" (p. 7). O material é um PDF de 149 slides enviado pelo Yan, e o fio de todo ele é que Jesus é o centro de tudo ("cristocentrismo"). A leitura estava em andamento quando esta memória começou; a transcrição completa ficou pronta no fim da tarde de 25/11/2026. Esta nota traz o que identifica o curso e o índice dos módulos; o conteúdo, com as citações e a página de cada slide, está nas dez notas da pasta "Tudo Sobre Ele", listadas logo abaixo.
+
+## Notas do conteúdo
+
+Na ordem do curso (a encarnação tem dois blocos, e a nota dela cobre os dois):
+
+1. [[A Bíblia, a importância da palavra]] (p. 1 a 10): o cristocentrismo e a Bíblia como "a revelação de Cristo em cada página" (p. 5), com 66 livros, mais de 40 autores, 3 idiomas e cerca de 1.600 anos.
+2. [[A queda do homem]] (p. 11 a 17): a queda como "ruptura existencial" (p. 12) e cinco versículos de Romanos e 2 Coríntios.
+3. [[A Encarnação de Deus conosco]] (p. 18 a 29 e 42 a 52): a concepção virginal e suas três implicações, Emanuel, Calcedônia, João 1:14 em três pontos, Atanásio e "o começo do começo" (p. 52).
+4. [[Narrativas e profecias do nascimento]] (p. 30 a 41): o que Lucas e Mateus destacam e três profecias (Miqueias 5:2, Isaías 7:14 e 2 Samuel 7:12-16).
+5. [[A juventude de Jesus]] (p. 53 a 61): Lucas 2:52 em quatro crescimentos, o Templo aos doze anos e os anos de silêncio.
+6. [[Jesus é único]] (p. 62 a 78): "Eu sou o caminho" e "Quem me vê, vê o Pai", a Trindade e a salvação pela graça.
+7. [[Profecias da cruz e da ressurreição]] (p. 79 a 94): Isaías 53, o Salmo 22, Zacarias 11, o Salmo 16, Jonas e o cálculo que o curso atribui a Peter Stoner.
+8. [[A plenitude dos tempos]] (p. 95 a 114): por que Jesus nasceu naquele momento, pelas condições política, de estradas, de língua e espiritual.
+9. [[O impacto do nascimento de Jesus]] (p. 115 a 130): o calendário, a Igreja, o Reino e a cultura.
+10. [[Evidências históricas e arqueológicas]] (p. 131 a 149): Josefo, Tácito, Plínio, os Manuscritos do Mar Morto, seis descobertas arqueológicas e a genealogia do último slide.
 
 ## O que identifica o curso
 
@@ -66,7 +82,7 @@ A transcrição organiza os 149 slides em 20 módulos. As páginas são as do PD
 | 20. Confirmações arqueológicas de lugares mencionados nos evangelhos | 142 a 149 |
 
 - O último slide (p. 149) é um gráfico em inglês da genealogia de Adão a Cristo.
-- A transcrição lista 24 dúvidas (grafias, referências bíblicas a conferir, números que não batem entre si e termos sem explicação). Elas entram nas notas de conteúdo.
+- A transcrição lista 24 dúvidas (grafias, referências bíblicas a conferir, números que não batem entre si e termos sem explicação). Elas estão nas notas de conteúdo, na seção "Dúvidas da transcrição" de cada uma.
 
 ## Ligação com outros cursos
 
@@ -75,7 +91,6 @@ A transcrição organiza os 149 slides em 20 módulos. As páginas são as do PD
 
 ## O que ainda falta
 
-- **As notas de conteúdo:** os módulos explicados, os pontos de fé e de doutrina, as frases marcantes e as dúvidas da transcrição.
 - **Sobre o curso:** quem dá o curso, quantos encontros tem e com que frequência acontece.
 - **Sobre o passo:** se o curso é o passo 2 inteiro ou só uma parte dele, e se faz parte do Fundamentos BN.
 - Ver [[Perguntas abertas]].
@@ -83,6 +98,7 @@ A transcrição organiza os 149 slides em 20 módulos. As páginas são as do PD
 ## Ligações
 
 - [[02 Tudo sobre Jesus]] e [[Jornada BN]]: o passo deste curso.
+- As dez notas do conteúdo: ver "Notas do conteúdo", no começo desta nota.
 - [[Fundamentos BN]] e [[BN School]]: a outra imersão e a escola da igreja.
 - [[Doutrina]]: o que a igreja ensina, pela CULTURA BN.
 - [[Apresentação Cultura BN]]: o outro material de ensino, do mesmo autor nos dados do arquivo.
@@ -91,7 +107,7 @@ A transcrição organiza os 149 slides em 20 módulos. As páginas são as do PD
 ## Fontes
 
 - **PDF Imersão É Tudo Sobre Ele:** upload `f00909fe-TUDO_SOBRE_ELE_ATUALIZADO_leve.pdf`, fora do repositório (número de páginas, tamanho, título e datas nos dados do arquivo; capa no slide 1).
-- **Transcrição do curso:** `docs/_trabalho/tudo-sobre-ele/imersao-tudo-sobre-ele-transcricao.json`, parte "organizado": resumo geral (o fio do curso, a ordem dos temas, a p. 149 e "Os slides não citam o nome da igreja"), módulos (títulos e páginas), ligação com a igreja (observação final) e lista de dúvidas.
+- **Transcrição do curso:** `docs/_trabalho/tudo-sobre-ele/imersao-tudo-sobre-ele-transcricao.json`, parte "organizado": resumo geral (o fio do curso, a ordem dos temas, a p. 149 e "Os slides não citam o nome da igreja"), módulos (títulos e páginas), ligação com a igreja (observação final) e lista de dúvidas. A parte "slides" (texto de cada página) é a base das notas de conteúdo.
 - **Apresentação CULTURA BN:** `docs/_trabalho/cultura/cultura-bn-transcricao.json`, p. 7 ("2 TUDO SOBRE ELE"); lista de dúvidas da parte "organizado" (autor e data nos dados do PDF).
 - **Registro de 25/11/2026:** `docs/_trabalho/registro-25-11-2026.md`, "Onde está cada coisa" (a leitura que tinha parado no meio).
 - **Site atual:** `docs/_trabalho/site-atual/textos-pt.txt`, chave `home.meta.description`.

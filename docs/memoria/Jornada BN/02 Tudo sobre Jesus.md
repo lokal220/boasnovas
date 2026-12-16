@@ -6,7 +6,7 @@ tags:
   - jesus
   - imersao
 status: confirmado
-atualizado: 2026-11-25
+atualizado: 2026-12-16
 fontes:
   - "arte da Jornada BN 2026"
   - "apresentação CULTURA BN, p. 7"
@@ -18,7 +18,7 @@ fontes:
 
 # 02 Tudo sobre Jesus
 
-O segundo passo da Jornada BN é "Tudo sobre Jesus", com a frase "Conheça profundamente sobre Jesus". Na apresentação CULTURA BN o mesmo passo se chama "Tudo sobre Ele" (p. 7), que é também o nome do curso deste passo, a [[Imersão É Tudo Sobre Ele]]: um material de 149 slides cujo fio é que Jesus é o centro de tudo. A transcrição do curso ficou pronta em 25/11/2026, e as notas sobre o conteúdo entram depois. É o segundo dos "4 passos para ser membro".
+O segundo passo da Jornada BN é "Tudo sobre Jesus", com a frase "Conheça profundamente sobre Jesus". Na apresentação CULTURA BN o mesmo passo se chama "Tudo sobre Ele" (p. 7), que é também o nome do curso deste passo, a [[Imersão É Tudo Sobre Ele]]: um material de 149 slides cujo fio é que Jesus é o centro de tudo. O conteúdo do curso está resumido, módulo por módulo, nas notas ligadas à [[Imersão É Tudo Sobre Ele]]. É o segundo dos "4 passos para ser membro".
 
 ## O passo na Jornada
 
@@ -38,7 +38,7 @@ O segundo passo da Jornada BN é "Tudo sobre Jesus", com a frase "Conheça profu
 
 - **O que se sabe:** é um PDF de 149 slides enviado pelo Yan ("TUDO_SOBRE_ELE_ATUALIZADO_leve.pdf"). O título gravado no arquivo é "IMERSÃO É TUDO SOBRE ELE". Na capa, "imersão" em letras pequenas no alto e, no meio, "é tudo" e "sobre Ele", com o símbolo da BN embaixo.
 - **O fio do curso:** "Jesus Cristo é o centro absoluto de toda a revelação divina, da teologia, da história da salvação e da vida cristã" (slide 2). Os 20 módulos vão da Bíblia como revelação de Cristo, passando pelo nascimento, pela vida, pelas profecias e pela ressurreição, até as evidências históricas e arqueológicas.
-- **A leitura:** o registro de 25/11/2026 dizia que a leitura tinha parado no meio. A transcrição completa ficou pronta no mesmo dia. As notas sobre o conteúdo entram depois, na nota [[Imersão É Tudo Sobre Ele]], que já traz o índice dos módulos.
+- **A leitura:** o registro de 25/11/2026 dizia que a leitura tinha parado no meio. A transcrição completa ficou pronta no mesmo dia, e as notas do conteúdo, módulo por módulo, estão ligadas na nota [[Imersão É Tudo Sobre Ele]].
 - **O que os slides não dizem:** não citam a Boas Novas Church nem a Jornada BN. Nenhuma fonte diz quantos encontros tem a imersão, quem dá o curso nem com que frequência ele acontece.
 
 ## Ligação possível com o Fundamentos BN
@@ -58,7 +58,6 @@ O segundo passo da Jornada BN é "Tudo sobre Jesus", com a frase "Conheça profu
 - O nome oficial do passo ("Tudo sobre Jesus" ou "Tudo sobre Ele").
 - Formato, duração e frequência da imersão; quem ensina.
 - Se este passo faz parte do Fundamentos BN.
-- As notas sobre o conteúdo do curso (a transcrição já está pronta).
 - Ver [[Perguntas abertas]].
 
 ## Ligações

@@ -27,7 +27,7 @@ Esta nota junta três seções seguidas do curso. "Profecias sobre o sofrimento 
 | Mãos e pés traspassados (p. 81) | Salmo 22:16 | "aproximadamente 1000 anos antes de Cristo" | João 20:25 |
 | Os ossos (p. 81) | Salmo 22:17 | (o mesmo salmo) | o slide não cita versículo |
 | As vestes (p. 82) | Salmo 22:18 | (o mesmo salmo) | João 19:23-24 |
-| "Por que me desamparaste?" (p. 82) | Salmo 22:1 | (o mesmo salmo) | Mateus 27:46 |
+| "Meu Deus, meu Deus, por que me desamparaste?" (p. 82) | Salmo 22:1 | (o mesmo salmo) | Mateus 27:46 |
 | Trinta moedas (p. 83) | Zacarias 11:12-13 | "aproximadamente 500 anos antes de Cristo" | Mateus 26:15 e 27:3-10 |
 
 ### O Servo Sofredor (p. 80)
@@ -62,7 +62,7 @@ Esta seção é um argumento de probabilidade. Tudo o que segue é o que o curso
 - **O título (p. 87):** "100 Quatrilhões de Chances Porque Yeshua é Deus, e é o messias."
 - **As profecias (p. 88):** "Recentemente, estudos da bíblia indicam que: há mais de 456 profecias referentes ao Messias." O slide não diz quais estudos.
 - **Peter Stoner (p. 89):** "Peter Stoner escreveu um artigo em Science Speaks no qual ele considerava apenas 8 dessas 456 profecias ocorrendo em uma única pessoa simultaneamente, ou seja, qual é a probabilidade de 7 profecias ocorrerem em uma pessoa nos últimos dois mil anos?"
-- **As sete profecias e a "probabilidade sem Deus" (p. 90 e 91).** A p. 90 traz a lista sem referências; a p. 91 repete a lista com as referências, copiada abaixo:
+- **As sete profecias e a "Probabilidade sem Deus" (p. 90 e 91).** A p. 90 traz a lista sem referências; a p. 91 repete a lista com as referências, copiada abaixo:
 
 | | Profecia Messiânica | Referência Profética (AT) | Cumprimento em Jesus (NT) | Probabilidade sem Deus |
 |---|---|---|---|---|

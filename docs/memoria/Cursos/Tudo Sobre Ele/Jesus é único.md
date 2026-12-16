@@ -17,7 +17,7 @@ fontes:
 
 # Jesus é único
 
-A seção "Jesus é único." (p. 62) é a mais longa sobre quem Jesus é. Ela parte de duas frases de Jesus no Evangelho de João, "Eu sou o caminho, a verdade e a vida" (João 14:6) e "Quem me vê a mim, vê o Pai" (João 14:9), liga a divindade de Cristo à Trindade e depois enumera pontos que distinguem a fé cristã: um Deus pessoal, a autoridade de Jesus, a revelação numa pessoa, a mediação, os sinais, o cumprimento da lei e dos profetas e a salvação pela graça. Os slides não seguem uma ordem por tema; abaixo, os pontos estão agrupados, sempre com a página.
+A seção "Jesus é único." (p. 62 a 78) é a mais longa do curso, com 17 slides. Ela parte de duas frases de Jesus no Evangelho de João, "Eu sou o caminho, a verdade e a vida" (João 14:6) e "Quem me vê a mim, vê o Pai" (João 14:9), liga a divindade de Cristo à Trindade e depois enumera pontos que distinguem a fé cristã: um Deus pessoal, a autoridade de Jesus, a revelação numa pessoa, a mediação, os sinais, o cumprimento da lei e dos profetas e a salvação pela graça. Os slides não seguem uma ordem por tema; abaixo, os pontos estão agrupados, sempre com a página.
 
 ## "Eu sou o Caminho, a Verdade e a Vida" (p. 63 e 64)
 
